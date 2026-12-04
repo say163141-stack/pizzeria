@@ -1,5 +1,5 @@
 {
- "updated": "03.12.2026 09:48 UTC",
+ "updated": "04.12.2026 16:38 UTC",
  "book": "1xBet",
  "football": [
   {
@@ -11,9 +11,9 @@
    "market": "Меньше 3.5",
    "grp": "Тотал",
    "our": 51,
-   "odds": 2.31,
+   "odds": 2.32,
    "val": 18,
-   "stake": 1.47,
+   "stake": 1.5,
    "homeOut": 0,
    "awayOut": 0,
    "adj": 0.393,
@@ -88,27 +88,6 @@
   },
   {
    "sport": "football",
-   "ev": "Napoli — Lecce",
-   "when": "2026-12-05 19:45",
-   "iso": "2026-12-05T19:45:00Z",
-   "league": "Серия A",
-   "market": "Меньше 2.5",
-   "grp": "Тотал",
-   "our": 46,
-   "odds": 2.43,
-   "val": 12,
-   "stake": 0.85,
-   "homeOut": 0,
-   "awayOut": 0,
-   "adj": 0.693,
-   "homeKey": [],
-   "awayKey": [],
-   "midweek": false,
-   "coinflip": false,
-   "caution": false
-  },
-  {
-   "sport": "football",
    "ev": "Fiorentina — Cagliari",
    "when": "2026-12-07 19:45",
    "iso": "2026-12-07T19:45:00Z",
@@ -151,6 +130,27 @@
   },
   {
    "sport": "football",
+   "ev": "Napoli — Lecce",
+   "when": "2026-12-05 19:45",
+   "iso": "2026-12-05T19:45:00Z",
+   "league": "Серия A",
+   "market": "Меньше 3.5",
+   "grp": "Тотал",
+   "our": 66,
+   "odds": 1.65,
+   "val": 9,
+   "stake": 1.5,
+   "homeOut": 0,
+   "awayOut": 0,
+   "adj": 0.693,
+   "homeKey": [],
+   "awayKey": [],
+   "midweek": false,
+   "coinflip": false,
+   "caution": false
+  },
+  {
+   "sport": "football",
    "ev": "Sevilla — Málaga",
    "when": "2026-12-07 20:00",
    "iso": "2026-12-07T20:00:00Z",
@@ -164,27 +164,6 @@
    "homeOut": 0,
    "awayOut": 0,
    "adj": 0.657,
-   "homeKey": [],
-   "awayKey": [],
-   "midweek": false,
-   "coinflip": false,
-   "caution": false
-  },
-  {
-   "sport": "football",
-   "ev": "Bologna — AS Roma",
-   "when": "2026-12-04 19:45",
-   "iso": "2026-12-04T19:45:00Z",
-   "league": "Серия A",
-   "market": "Меньше 2.5",
-   "grp": "Тотал",
-   "our": 47,
-   "odds": 2.29,
-   "val": 8,
-   "stake": 0.65,
-   "homeOut": 0,
-   "awayOut": 0,
-   "adj": 0.647,
    "homeKey": [],
    "awayKey": [],
    "midweek": false,
@@ -214,27 +193,6 @@
   },
   {
    "sport": "football",
-   "ev": "Villarreal — Real Sociedad",
-   "when": "2026-12-05 17:30",
-   "iso": "2026-12-05T17:30:00Z",
-   "league": "Ла Лига",
-   "market": "Больше 3.5",
-   "grp": "Тотал",
-   "our": 51,
-   "odds": 2.11,
-   "val": 7,
-   "stake": 0.81,
-   "homeOut": 0,
-   "awayOut": 0,
-   "adj": 0.809,
-   "homeKey": [],
-   "awayKey": [],
-   "midweek": false,
-   "coinflip": false,
-   "caution": false
-  },
-  {
-   "sport": "football",
    "ev": "Everton — Fulham",
    "when": "2026-12-06 14:00",
    "iso": "2026-12-06T14:00:00Z",
@@ -256,37 +214,16 @@
   },
   {
    "sport": "football",
-   "ev": "CA Osasuna — Elche CF",
-   "when": "2026-12-06 13:00",
-   "iso": "2026-12-06T13:00:00Z",
-   "league": "Ла Лига",
-   "market": "Больше 2.5",
-   "grp": "Тотал",
-   "our": 51,
-   "odds": 2.07,
-   "val": 6,
-   "stake": 0.63,
-   "homeOut": 0,
-   "awayOut": 0,
-   "adj": 0.366,
-   "homeKey": [],
-   "awayKey": [],
-   "midweek": false,
-   "coinflip": false,
-   "caution": false
-  },
-  {
-   "sport": "football",
    "ev": "Newcastle United — Sunderland",
    "when": "2026-12-06 14:00",
    "iso": "2026-12-06T14:00:00Z",
    "league": "АПЛ",
    "market": "Больше 2.5",
    "grp": "Тотал",
-   "our": 57,
-   "odds": 1.84,
-   "val": 6,
-   "stake": 0.79,
+   "our": 56,
+   "odds": 1.9,
+   "val": 7,
+   "stake": 0.94,
    "homeOut": 0,
    "awayOut": 0,
    "adj": 0.485,
@@ -305,12 +242,54 @@
    "market": "Меньше 3.5",
    "grp": "Тотал",
    "our": 62,
-   "odds": 1.71,
-   "val": 6,
-   "stake": 1.24,
+   "odds": 1.72,
+   "val": 7,
+   "stake": 1.34,
    "homeOut": 0,
    "awayOut": 0,
    "adj": 0.538,
+   "homeKey": [],
+   "awayKey": [],
+   "midweek": false,
+   "coinflip": false,
+   "caution": false
+  },
+  {
+   "sport": "football",
+   "ev": "Villarreal — Real Sociedad",
+   "when": "2026-12-05 17:30",
+   "iso": "2026-12-05T17:30:00Z",
+   "league": "Ла Лига",
+   "market": "Больше 3.5",
+   "grp": "Тотал",
+   "our": 52,
+   "odds": 2.06,
+   "val": 6,
+   "stake": 0.82,
+   "homeOut": 0,
+   "awayOut": 0,
+   "adj": 0.809,
+   "homeKey": [],
+   "awayKey": [],
+   "midweek": false,
+   "coinflip": false,
+   "caution": false
+  },
+  {
+   "sport": "football",
+   "ev": "CA Osasuna — Elche CF",
+   "when": "2026-12-06 13:00",
+   "iso": "2026-12-06T13:00:00Z",
+   "league": "Ла Лига",
+   "market": "Больше 2.5",
+   "grp": "Тотал",
+   "our": 51,
+   "odds": 2.07,
+   "val": 6,
+   "stake": 0.63,
+   "homeOut": 0,
+   "awayOut": 0,
+   "adj": 0.366,
    "homeKey": [],
    "awayKey": [],
    "midweek": false,
@@ -382,27 +361,6 @@
   },
   {
    "sport": "football",
-   "ev": "Bournemouth — Hull City",
-   "when": "2026-12-05 15:00",
-   "iso": "2026-12-05T15:00:00Z",
-   "league": "АПЛ",
-   "market": "Меньше 2.5",
-   "grp": "Тотал",
-   "our": 43,
-   "odds": 2.45,
-   "val": 5,
-   "stake": 0.38,
-   "homeOut": 0,
-   "awayOut": 0,
-   "adj": 0.655,
-   "homeKey": [],
-   "awayKey": [],
-   "midweek": false,
-   "coinflip": false,
-   "caution": false
-  },
-  {
-   "sport": "football",
    "ev": "Leeds United — Ipswich Town",
    "when": "2026-12-05 15:00",
    "iso": "2026-12-05T15:00:00Z",
@@ -445,24 +403,66 @@
   },
   {
    "sport": "football",
-   "ev": "Tottenham Hotspur — Fulham",
-   "when": "2026-12-03 20:00",
-   "iso": "2026-12-03T20:00:00Z",
+   "ev": "Bologna — AS Roma",
+   "when": "2026-12-04 19:45",
+   "iso": "2026-12-04T19:45:00Z",
+   "league": "Серия A",
+   "market": "Меньше 2.5",
+   "grp": "Тотал",
+   "our": 50,
+   "odds": 2.07,
+   "val": 4,
+   "stake": 0.4,
+   "homeOut": 0,
+   "awayOut": 0,
+   "adj": 0.647,
+   "homeKey": [],
+   "awayKey": [],
+   "midweek": false,
+   "coinflip": false,
+   "caution": false
+  },
+  {
+   "sport": "football",
+   "ev": "Barcelona — Celta Vigo",
+   "when": "2026-12-05 20:00",
+   "iso": "2026-12-05T20:00:00Z",
+   "league": "Ла Лига",
+   "market": "Больше 3.5",
+   "grp": "Тотал",
+   "our": 62,
+   "odds": 1.67,
+   "val": 4,
+   "stake": 0.79,
+   "homeOut": 0,
+   "awayOut": 0,
+   "adj": 0.879,
+   "homeKey": [],
+   "awayKey": [],
+   "midweek": false,
+   "coinflip": false,
+   "caution": false
+  },
+  {
+   "sport": "football",
+   "ev": "Bournemouth — Hull City",
+   "when": "2026-12-05 15:00",
+   "iso": "2026-12-05T15:00:00Z",
    "league": "АПЛ",
    "market": "Меньше 2.5",
    "grp": "Тотал",
-   "our": 53,
-   "odds": 1.97,
-   "val": 4,
-   "stake": 0.58,
+   "our": 44,
+   "odds": 2.34,
+   "val": 3,
+   "stake": 0.24,
    "homeOut": 0,
    "awayOut": 0,
-   "adj": 0.371,
+   "adj": 0.655,
    "homeKey": [],
    "awayKey": [],
-   "midweek": true,
+   "midweek": false,
    "coinflip": false,
-   "caution": true
+   "caution": false
   },
   {
    "sport": "football",
@@ -473,9 +473,9 @@
    "market": "Меньше 3.5",
    "grp": "Тотал",
    "our": 61,
-   "odds": 1.69,
+   "odds": 1.68,
    "val": 3,
-   "stake": 0.66,
+   "stake": 0.54,
    "homeOut": 0,
    "awayOut": 0,
    "adj": 0.455,
@@ -556,10 +556,10 @@
    "league": "АПЛ",
    "market": "Меньше 3.5",
    "grp": "Тотал",
-   "our": 58,
-   "odds": 1.75,
+   "our": 59,
+   "odds": 1.74,
    "val": 2,
-   "stake": 0.29,
+   "stake": 0.52,
    "homeOut": 0,
    "awayOut": 0,
    "adj": 0.655,
@@ -619,10 +619,10 @@
    "league": "Бундеслига",
    "market": "Победа Bayern Munich",
    "grp": "Исход",
-   "our": 85,
-   "odds": 1.18,
+   "our": 84,
+   "odds": 1.2,
    "val": 1,
-   "stake": 0.35,
+   "stake": 0.83,
    "homeOut": 0,
    "awayOut": 0,
    "adj": 0.894,
@@ -640,10 +640,10 @@
    "league": "АПЛ",
    "market": "Больше 3.5",
    "grp": "Тотал",
-   "our": 45,
-   "odds": 2.27,
+   "our": 44,
+   "odds": 2.29,
    "val": 1,
-   "stake": 0.19,
+   "stake": 0.06,
    "homeOut": 0,
    "awayOut": 0,
    "adj": 0.431,
@@ -718,27 +718,6 @@
   },
   {
    "sport": "football",
-   "ev": "Nottingham Forest — Brighton and Hove Albion",
-   "when": "2026-12-05 17:30",
-   "iso": "2026-12-05T17:30:00Z",
-   "league": "АПЛ",
-   "market": "Меньше 2.5",
-   "grp": "Тотал",
-   "our": 49,
-   "odds": 2.08,
-   "val": 1,
-   "stake": 0.21,
-   "homeOut": 0,
-   "awayOut": 0,
-   "adj": 0.407,
-   "homeKey": [],
-   "awayKey": [],
-   "midweek": false,
-   "coinflip": false,
-   "caution": false
-  },
-  {
-   "sport": "football",
    "ev": "Eintracht Frankfurt — Werder Bremen",
    "when": "2026-12-05 17:30",
    "iso": "2026-12-05T17:30:00Z",
@@ -783,186 +762,6 @@
  "football_pool": [
   {
    "sport": "football",
-   "ev": "Tottenham Hotspur — Fulham",
-   "when": "2026-12-03 20:00",
-   "iso": "2026-12-03T20:00:00Z",
-   "league": "АПЛ",
-   "fav": "Tottenham Hotspur",
-   "modeled": true,
-   "topscore": "1–1",
-   "markets": [
-    {
-     "grp": "Исход",
-     "name": "Победа Tottenham Hotspur",
-     "our": 37,
-     "odds": 1.81,
-     "val": -2
-    },
-    {
-     "grp": "Исход",
-     "name": "Ничья",
-     "our": 29,
-     "odds": 3.88,
-     "val": 1
-    },
-    {
-     "grp": "Исход",
-     "name": "Победа Fulham",
-     "our": 33,
-     "odds": 4.88,
-     "val": 4
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "Tottenham Hotspur не проиграет (1X)",
-     "our": 67,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "Fulham не проиграет (X2)",
-     "our": 63,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "без ничьей (12)",
-     "our": 71,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 1.5",
-     "our": 63,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 1.5",
-     "our": 37,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 2.5",
-     "our": 37,
-     "odds": 1.97,
-     "val": -5
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 2.5",
-     "our": 63,
-     "odds": 1.97,
-     "val": 4
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 3.5",
-     "our": 17,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 3.5",
-     "our": 83,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Обе забьют",
-     "name": "Да",
-     "our": 44,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Обе забьют",
-     "name": "Нет",
-     "our": 56,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "1–1",
-     "our": 13,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "1–0",
-     "our": 13,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "0–1",
-     "our": 12,
-     "odds": null,
-     "val": null
-    }
-   ],
-   "safe": {
-    "name": "Tottenham Hotspur не проиграет (1X)",
-    "grp": "Двойной шанс",
-    "our": 67,
-    "odds": null
-   },
-   "bestval": {
-    "name": "Меньше 2.5",
-    "grp": "Тотал",
-    "our": 53,
-    "odds": 1.97,
-    "val": 4,
-    "coinflip": false
-   }
-  },
-  {
-   "sport": "football",
-   "ev": "FC Dynamo Makhachkala — Kryliya Sovetov",
-   "when": "2026-12-04 16:30",
-   "iso": "2026-12-04T16:30:00Z",
-   "league": "РПЛ",
-   "fav": "FC Dynamo Makhachkala",
-   "modeled": false,
-   "topscore": null,
-   "markets": [
-    {
-     "grp": "Исход",
-     "name": "Победа FC Dynamo Makhachkala",
-     "our": 37,
-     "odds": 2.64,
-     "val": 0
-    },
-    {
-     "grp": "Исход",
-     "name": "Ничья",
-     "our": 29,
-     "odds": 3.35,
-     "val": 0
-    },
-    {
-     "grp": "Исход",
-     "name": "Победа Kryliya Sovetov",
-     "our": 33,
-     "odds": 2.97,
-     "val": 0
-    }
-   ],
-   "safe": null,
-   "bestval": null
-  },
-  {
-   "sport": "football",
    "ev": "SC Telstar — Groningen",
    "when": "2026-12-04 19:00",
    "iso": "2026-12-04T19:00:00Z",
@@ -975,21 +774,21 @@
      "grp": "Исход",
      "name": "Победа SC Telstar",
      "our": 32,
-     "odds": 3.01,
-     "val": 0
+     "odds": 3.23,
+     "val": 1
     },
     {
      "grp": "Исход",
      "name": "Ничья",
      "our": 25,
-     "odds": 3.79,
+     "odds": 3.69,
      "val": -1
     },
     {
      "grp": "Исход",
      "name": "Победа Groningen",
      "our": 43,
-     "odds": 2.24,
+     "odds": 2.17,
      "val": -1
     },
     {
@@ -1113,21 +912,21 @@
      "grp": "Исход",
      "name": "Победа Bayern Munich",
      "our": 89,
-     "odds": 1.18,
+     "odds": 1.2,
      "val": 1
     },
     {
      "grp": "Исход",
      "name": "Ничья",
      "our": 7,
-     "odds": 10.3,
-     "val": -3
+     "odds": 9.45,
+     "val": -4
     },
     {
      "grp": "Исход",
      "name": "Победа SC Paderborn",
      "our": 3,
-     "odds": 14.5,
+     "odds": 13.7,
      "val": -6
     },
     {
@@ -1233,13 +1032,13 @@
     "name": "Победа Bayern Munich",
     "grp": "Исход",
     "our": 89,
-    "odds": 1.18
+    "odds": 1.2
    },
    "bestval": {
     "name": "Победа Bayern Munich",
     "grp": "Исход",
-    "our": 85,
-    "odds": 1.18,
+    "our": 84,
+    "odds": 1.2,
     "val": 1,
     "coinflip": false
    }
@@ -1258,22 +1057,22 @@
      "grp": "Исход",
      "name": "Победа Bologna",
      "our": 14,
-     "odds": 4.99,
+     "odds": 4.92,
      "val": -4
     },
     {
      "grp": "Исход",
      "name": "Ничья",
      "our": 22,
-     "odds": 4.22,
-     "val": -1
+     "odds": 3.96,
+     "val": -2
     },
     {
      "grp": "Исход",
      "name": "Победа AS Roma",
      "our": 65,
-     "odds": 1.73,
-     "val": 1
+     "odds": 1.79,
+     "val": 2
     },
     {
      "grp": "Двойной шанс",
@@ -1314,15 +1113,15 @@
      "grp": "Тотал",
      "name": "Больше 2.5",
      "our": 47,
-     "odds": 1.73,
-     "val": -7
+     "odds": 1.88,
+     "val": -4
     },
     {
      "grp": "Тотал",
      "name": "Меньше 2.5",
      "our": 53,
-     "odds": 2.29,
-     "val": 8
+     "odds": 2.07,
+     "val": 4
     },
     {
      "grp": "Тотал",
@@ -1378,14 +1177,14 @@
     "name": "Победа AS Roma",
     "grp": "Исход",
     "our": 65,
-    "odds": 1.73
+    "odds": 1.79
    },
    "bestval": {
     "name": "Меньше 2.5",
     "grp": "Тотал",
-    "our": 47,
-    "odds": 2.29,
-    "val": 8,
+    "our": 50,
+    "odds": 2.07,
+    "val": 4,
     "coinflip": false
    }
   },
@@ -1403,22 +1202,22 @@
      "grp": "Исход",
      "name": "Победа Toulouse",
      "our": 20,
-     "odds": 6.11,
-     "val": 2
+     "odds": 6.96,
+     "val": 4
     },
     {
      "grp": "Исход",
      "name": "Ничья",
      "our": 21,
-     "odds": 5.03,
-     "val": 1
+     "odds": 5.43,
+     "val": 2
     },
     {
      "grp": "Исход",
      "name": "Победа Paris Saint Germain",
      "our": 59,
-     "odds": 1.53,
-     "val": -1
+     "odds": 1.45,
+     "val": -2
     },
     {
      "grp": "Двойной шанс",
@@ -1540,22 +1339,22 @@
     {
      "grp": "Исход",
      "name": "Победа Alavés",
-     "our": 48,
-     "odds": 2.04,
+     "our": 50,
+     "odds": 1.99,
      "val": 0
     },
     {
      "grp": "Исход",
      "name": "Ничья",
      "our": 28,
-     "odds": 3.58,
+     "odds": 3.56,
      "val": 0
     },
     {
      "grp": "Исход",
      "name": "Победа Espanyol",
-     "our": 24,
-     "odds": 4.09,
+     "our": 23,
+     "odds": 4.32,
      "val": 0
     }
    ],
@@ -1576,22 +1375,22 @@
      "grp": "Исход",
      "name": "Победа Sheffield United",
      "our": 23,
-     "odds": 3.08,
-     "val": -3
+     "odds": 2.89,
+     "val": -4
     },
     {
      "grp": "Исход",
      "name": "Ничья",
      "our": 20,
-     "odds": 3.48,
+     "odds": 3.4,
      "val": -4
     },
     {
      "grp": "Исход",
      "name": "Победа West Ham United",
      "our": 57,
-     "odds": 2.18,
-     "val": 3
+     "odds": 2.33,
+     "val": 4
     },
     {
      "grp": "Двойной шанс",
@@ -1784,21 +1583,21 @@
      "grp": "Исход",
      "name": "Победа Chelsea",
      "our": 35,
-     "odds": 3.33,
-     "val": 2
+     "odds": 3.54,
+     "val": 3
     },
     {
      "grp": "Исход",
      "name": "Ничья",
      "our": 22,
-     "odds": 3.94,
+     "odds": 3.96,
      "val": -1
     },
     {
      "grp": "Исход",
      "name": "Победа Liverpool",
      "our": 43,
-     "odds": 2.17,
+     "odds": 2.08,
      "val": -1
     },
     {
@@ -1854,14 +1653,14 @@
      "grp": "Тотал",
      "name": "Больше 3.5",
      "our": 45,
-     "odds": 2.27,
+     "odds": 2.29,
      "val": 1
     },
     {
      "grp": "Тотал",
      "name": "Меньше 3.5",
      "our": 55,
-     "odds": 1.74,
+     "odds": 1.73,
      "val": -2
     },
     {
@@ -1909,8 +1708,8 @@
    "bestval": {
     "name": "Больше 3.5",
     "grp": "Тотал",
-    "our": 45,
-    "odds": 2.27,
+    "our": 44,
+    "odds": 2.29,
     "val": 1,
     "coinflip": false
    }
@@ -2059,7 +1858,7 @@
    "when": "2026-12-05 12:30",
    "iso": "2026-12-05T12:30:00Z",
    "league": "Чемпионшип",
-   "fav": "Bristol City",
+   "fav": "Swansea City",
    "modeled": true,
    "topscore": "1–1",
    "markets": [
@@ -2067,8 +1866,8 @@
      "grp": "Исход",
      "name": "Победа Bristol City",
      "our": 31,
-     "odds": 2.5,
-     "val": -3
+     "odds": 2.62,
+     "val": -2
     },
     {
      "grp": "Исход",
@@ -2081,7 +1880,7 @@
      "grp": "Исход",
      "name": "Победа Swansea City",
      "our": 42,
-     "odds": 2.62,
+     "odds": 2.5,
      "val": 1
     },
     {
@@ -2923,7 +2722,7 @@
      "grp": "Исход",
      "name": "Ничья",
      "our": 14,
-     "odds": 6.5,
+     "odds": 6.45,
      "val": -1
     },
     {
@@ -3075,7 +2874,7 @@
      "grp": "Исход",
      "name": "Победа FSV Mainz 05",
      "our": 27,
-     "odds": 5.44,
+     "odds": 5.39,
      "val": 6
     },
     {
@@ -3495,26 +3294,31 @@
     {
      "grp": "Исход",
      "name": "Победа Zenit St Petersburg",
-     "our": 60,
-     "odds": 1.63,
+     "our": 63,
+     "odds": 1.57,
      "val": 0
     },
     {
      "grp": "Исход",
      "name": "Ничья",
-     "our": 24,
-     "odds": 4.15,
+     "our": 23,
+     "odds": 4.31,
      "val": 0
     },
     {
      "grp": "Исход",
      "name": "Победа FC Baltika Kaliningrad",
-     "our": 16,
-     "odds": 6.2,
+     "our": 14,
+     "odds": 6.82,
      "val": 0
     }
    ],
-   "safe": null,
+   "safe": {
+    "name": "Победа Zenit St Petersburg",
+    "grp": "Исход",
+    "our": 63,
+    "odds": 1.57
+   },
    "bestval": null
   },
   {
@@ -3531,22 +3335,22 @@
      "grp": "Исход",
      "name": "Победа Aston Villa",
      "our": 56,
-     "odds": 1.72,
+     "odds": 1.69,
      "val": -1
     },
     {
      "grp": "Исход",
      "name": "Ничья",
      "our": 22,
-     "odds": 4.3,
+     "odds": 4.37,
      "val": -1
     },
     {
      "grp": "Исход",
      "name": "Победа Crystal Palace",
      "our": 23,
-     "odds": 4.92,
-     "val": 1
+     "odds": 5.18,
+     "val": 2
     },
     {
      "grp": "Двойной шанс",
@@ -3587,29 +3391,29 @@
      "grp": "Тотал",
      "name": "Больше 2.5",
      "our": 61,
-     "odds": 1.64,
-     "val": 0
+     "odds": null,
+     "val": null
     },
     {
      "grp": "Тотал",
      "name": "Меньше 2.5",
      "our": 39,
-     "odds": 2.47,
-     "val": -1
+     "odds": null,
+     "val": null
     },
     {
      "grp": "Тотал",
      "name": "Больше 3.5",
      "our": 38,
-     "odds": null,
-     "val": null
+     "odds": 2.46,
+     "val": -2
     },
     {
      "grp": "Тотал",
      "name": "Меньше 3.5",
      "our": 62,
-     "odds": null,
-     "val": null
+     "odds": 1.64,
+     "val": 0
     },
     {
      "grp": "Обе забьют",
@@ -3669,7 +3473,7 @@
      "grp": "Исход",
      "name": "Победа Bournemouth",
      "our": 66,
-     "odds": 1.44,
+     "odds": 1.43,
      "val": -1
     },
     {
@@ -3683,7 +3487,7 @@
      "grp": "Исход",
      "name": "Победа Hull City",
      "our": 14,
-     "odds": 8.0,
+     "odds": 8.3,
      "val": 2
     },
     {
@@ -3725,15 +3529,15 @@
      "grp": "Тотал",
      "name": "Больше 2.5",
      "our": 53,
-     "odds": 1.65,
-     "val": -4
+     "odds": 1.7,
+     "val": -3
     },
     {
      "grp": "Тотал",
      "name": "Меньше 2.5",
      "our": 47,
-     "odds": 2.45,
-     "val": 5
+     "odds": 2.34,
+     "val": 3
     },
     {
      "grp": "Тотал",
@@ -3789,14 +3593,14 @@
     "name": "Победа Bournemouth",
     "grp": "Исход",
     "our": 66,
-    "odds": 1.44
+    "odds": 1.43
    },
    "bestval": {
     "name": "Меньше 2.5",
     "grp": "Тотал",
-    "our": 43,
-    "odds": 2.45,
-    "val": 5,
+    "our": 44,
+    "odds": 2.34,
+    "val": 3,
     "coinflip": false
    }
   },
@@ -3814,21 +3618,21 @@
      "grp": "Исход",
      "name": "Победа Manchester United",
      "our": 66,
-     "odds": 1.54,
+     "odds": 1.57,
      "val": 0
     },
     {
      "grp": "Исход",
      "name": "Ничья",
      "our": 19,
-     "odds": 4.88,
+     "odds": 4.82,
      "val": -1
     },
     {
      "grp": "Исход",
      "name": "Победа Coventry City",
      "our": 15,
-     "odds": 6.21,
+     "odds": 5.78,
      "val": -1
     },
     {
@@ -3884,14 +3688,14 @@
      "grp": "Тотал",
      "name": "Больше 3.5",
      "our": 40,
-     "odds": 2.25,
+     "odds": 2.27,
      "val": -4
     },
     {
      "grp": "Тотал",
      "name": "Меньше 3.5",
      "our": 60,
-     "odds": 1.75,
+     "odds": 1.74,
      "val": 2
     },
     {
@@ -3934,13 +3738,13 @@
     "name": "Победа Manchester United",
     "grp": "Исход",
     "our": 66,
-    "odds": 1.54
+    "odds": 1.57
    },
    "bestval": {
     "name": "Меньше 3.5",
     "grp": "Тотал",
-    "our": 58,
-    "odds": 1.75,
+    "our": 59,
+    "odds": 1.74,
     "val": 2,
     "coinflip": false
    }
@@ -4242,22 +4046,22 @@
      "grp": "Исход",
      "name": "Победа Cardiff City",
      "our": 53,
-     "odds": 1.67,
+     "odds": 1.72,
      "val": -1
     },
     {
      "grp": "Исход",
      "name": "Ничья",
      "our": 28,
-     "odds": 4.25,
-     "val": 3
+     "odds": 4.15,
+     "val": 2
     },
     {
      "grp": "Исход",
      "name": "Победа Lincoln City",
      "our": 19,
-     "odds": 4.26,
-     "val": -2
+     "odds": 4.07,
+     "val": -3
     },
     {
      "grp": "Двойной шанс",
@@ -4656,21 +4460,21 @@
      "grp": "Исход",
      "name": "Победа Stoke City",
      "our": 44,
-     "odds": 2.42,
+     "odds": 2.43,
      "val": 1
     },
     {
      "grp": "Исход",
      "name": "Ничья",
      "our": 26,
-     "odds": 3.3,
+     "odds": 3.24,
      "val": -2
     },
     {
      "grp": "Исход",
      "name": "Победа Queens Park Rangers",
      "our": 31,
-     "odds": 2.79,
+     "odds": 2.86,
      "val": -2
     },
     {
@@ -4794,22 +4598,22 @@
      "grp": "Исход",
      "name": "Победа Wolverhampton Wanderers",
      "our": 34,
-     "odds": 1.77,
+     "odds": 1.82,
      "val": -5
     },
     {
      "grp": "Исход",
      "name": "Ничья",
      "our": 23,
-     "odds": 3.82,
+     "odds": 3.78,
      "val": -1
     },
     {
      "grp": "Исход",
      "name": "Победа Southampton",
      "our": 43,
-     "odds": 4.12,
-     "val": 9
+     "odds": 3.9,
+     "val": 8
     },
     {
      "grp": "Двойной шанс",
@@ -5215,22 +5019,22 @@
      "grp": "Исход",
      "name": "Победа Lille",
      "our": 62,
-     "odds": 1.57,
-     "val": 0
+     "odds": 1.53,
+     "val": -1
     },
     {
      "grp": "Исход",
      "name": "Ничья",
      "our": 22,
-     "odds": 4.45,
+     "odds": 4.57,
      "val": 0
     },
     {
      "grp": "Исход",
      "name": "Победа Auxerre",
      "our": 16,
-     "odds": 6.47,
-     "val": 1
+     "odds": 6.98,
+     "val": 2
     },
     {
      "grp": "Двойной шанс",
@@ -5388,21 +5192,21 @@
      "grp": "Исход",
      "name": "Победа Frosinone",
      "our": 36,
-     "odds": 5.35,
-     "val": 11
+     "odds": 5.43,
+     "val": 12
     },
     {
      "grp": "Исход",
      "name": "Ничья",
      "our": 24,
-     "odds": 5.4,
+     "odds": 5.43,
      "val": 4
     },
     {
      "grp": "Исход",
      "name": "Победа Inter Milan",
      "our": 39,
-     "odds": 1.55,
+     "odds": 1.54,
      "val": -5
     },
     {
@@ -5458,14 +5262,14 @@
      "grp": "Тотал",
      "name": "Больше 3.5",
      "our": 34,
-     "odds": 1.72,
+     "odds": 1.71,
      "val": -14
     },
     {
      "grp": "Тотал",
      "name": "Меньше 3.5",
      "our": 66,
-     "odds": 2.31,
+     "odds": 2.32,
      "val": 18
     },
     {
@@ -5514,7 +5318,7 @@
     "name": "Меньше 3.5",
     "grp": "Тотал",
     "our": 51,
-    "odds": 2.31,
+    "odds": 2.32,
     "val": 18,
     "coinflip": false
    }
@@ -5533,21 +5337,21 @@
      "grp": "Исход",
      "name": "Победа Nottingham Forest",
      "our": 34,
-     "odds": 2.93,
+     "odds": 3.07,
      "val": 0
     },
     {
      "grp": "Исход",
      "name": "Ничья",
      "our": 26,
-     "odds": 3.56,
+     "odds": 3.52,
      "val": -1
     },
     {
      "grp": "Исход",
      "name": "Победа Brighton and Hove Albion",
      "our": 41,
-     "odds": 2.55,
+     "odds": 2.47,
      "val": 0
     },
     {
@@ -5589,15 +5393,15 @@
      "grp": "Тотал",
      "name": "Больше 2.5",
      "our": 51,
-     "odds": 1.87,
-     "val": -2
+     "odds": 1.92,
+     "val": -1
     },
     {
      "grp": "Тотал",
      "name": "Меньше 2.5",
      "our": 49,
-     "odds": 2.08,
-     "val": 1
+     "odds": 2.02,
+     "val": 0
     },
     {
      "grp": "Тотал",
@@ -5655,14 +5459,7 @@
     "our": 59,
     "odds": null
    },
-   "bestval": {
-    "name": "Меньше 2.5",
-    "grp": "Тотал",
-    "our": 49,
-    "odds": 2.08,
-    "val": 1,
-    "coinflip": false
-   }
+   "bestval": null
   },
   {
    "sport": "football",
@@ -5678,21 +5475,21 @@
      "grp": "Исход",
      "name": "Победа Villarreal",
      "our": 81,
-     "odds": 1.77,
-     "val": 5
+     "odds": 1.86,
+     "val": 6
     },
     {
      "grp": "Исход",
      "name": "Ничья",
      "our": 12,
-     "odds": 4.51,
+     "odds": 4.41,
      "val": -6
     },
     {
      "grp": "Исход",
      "name": "Победа Real Sociedad",
      "our": 7,
-     "odds": 4.36,
+     "odds": 4.0,
      "val": -8
     },
     {
@@ -5748,15 +5545,15 @@
      "grp": "Тотал",
      "name": "Больше 3.5",
      "our": 57,
-     "odds": 2.11,
-     "val": 7
+     "odds": 2.06,
+     "val": 6
     },
     {
      "grp": "Тотал",
      "name": "Меньше 3.5",
      "our": 43,
-     "odds": 1.84,
-     "val": -8
+     "odds": 1.89,
+     "val": -7
     },
     {
      "grp": "Обе забьют",
@@ -5798,14 +5595,14 @@
     "name": "Победа Villarreal",
     "grp": "Исход",
     "our": 81,
-    "odds": 1.77
+    "odds": 1.86
    },
    "bestval": {
     "name": "Больше 3.5",
     "grp": "Тотал",
-    "our": 51,
-    "odds": 2.11,
-    "val": 7,
+    "our": 52,
+    "odds": 2.06,
+    "val": 6,
     "coinflip": false
    }
   },
@@ -5967,23 +5764,23 @@
     {
      "grp": "Исход",
      "name": "Победа Sparta Rotterdam",
-     "our": 30,
-     "odds": 3.15,
-     "val": 0
+     "our": 29,
+     "odds": 3.3,
+     "val": -1
     },
     {
      "grp": "Исход",
      "name": "Ничья",
      "our": 24,
-     "odds": 3.94,
-     "val": 0
+     "odds": 3.96,
+     "val": -1
     },
     {
      "grp": "Исход",
      "name": "Победа NEC Nijmegen",
-     "our": 45,
-     "odds": 2.13,
-     "val": 0
+     "our": 47,
+     "odds": 2.05,
+     "val": -1
     }
    ],
    "safe": null,
@@ -6002,22 +5799,22 @@
     {
      "grp": "Исход",
      "name": "Победа AZ Alkmaar",
-     "our": 35,
-     "odds": 2.77,
+     "our": 34,
+     "odds": 2.84,
      "val": 0
     },
     {
      "grp": "Исход",
      "name": "Ничья",
      "our": 24,
-     "odds": 3.98,
+     "odds": 3.92,
      "val": 0
     },
     {
      "grp": "Исход",
      "name": "Победа PSV Eindhoven",
-     "our": 41,
-     "odds": 2.33,
+     "our": 42,
+     "odds": 2.3,
      "val": 0
     }
    ],
@@ -6038,21 +5835,21 @@
      "grp": "Исход",
      "name": "Победа Napoli",
      "our": 69,
-     "odds": 1.36,
+     "odds": 1.35,
      "val": -1
     },
     {
      "grp": "Исход",
      "name": "Ничья",
      "our": 20,
-     "odds": 5.7,
+     "odds": 5.79,
      "val": 2
     },
     {
      "grp": "Исход",
      "name": "Победа Lecce",
      "our": 10,
-     "odds": 9.4,
+     "odds": 9.55,
      "val": 0
     },
     {
@@ -6094,29 +5891,29 @@
      "grp": "Тотал",
      "name": "Больше 2.5",
      "our": 45,
-     "odds": 1.66,
-     "val": -9
+     "odds": null,
+     "val": null
     },
     {
      "grp": "Тотал",
      "name": "Меньше 2.5",
      "our": 55,
-     "odds": 2.43,
-     "val": 12
+     "odds": null,
+     "val": null
     },
     {
      "grp": "Тотал",
      "name": "Больше 3.5",
      "our": 24,
-     "odds": null,
-     "val": null
+     "odds": 2.45,
+     "val": -14
     },
     {
      "grp": "Тотал",
      "name": "Меньше 3.5",
      "our": 76,
-     "odds": null,
-     "val": null
+     "odds": 1.65,
+     "val": 9
     },
     {
      "grp": "Обе забьют",
@@ -6158,14 +5955,14 @@
     "name": "Победа Napoli",
     "grp": "Исход",
     "our": 69,
-    "odds": 1.36
+    "odds": 1.35
    },
    "bestval": {
-    "name": "Меньше 2.5",
+    "name": "Меньше 3.5",
     "grp": "Тотал",
-    "our": 46,
-    "odds": 2.43,
-    "val": 12,
+    "our": 66,
+    "odds": 1.65,
+    "val": 9,
     "coinflip": false
    }
   },
@@ -6183,21 +5980,21 @@
      "grp": "Исход",
      "name": "Победа AS Monaco",
      "our": 68,
-     "odds": 1.3,
+     "odds": 1.31,
      "val": -1
     },
     {
      "grp": "Исход",
      "name": "Ничья",
      "our": 19,
-     "odds": 6.27,
-     "val": 3
+     "odds": 6.15,
+     "val": 2
     },
     {
      "grp": "Исход",
      "name": "Победа Angers",
      "our": 12,
-     "odds": 11.7,
+     "odds": 11.4,
      "val": 5
     },
     {
@@ -6303,7 +6100,7 @@
     "name": "Победа AS Monaco",
     "grp": "Исход",
     "our": 68,
-    "odds": 1.3
+    "odds": 1.31
    },
    "bestval": null
   },
@@ -6597,21 +6394,21 @@
      "grp": "Исход",
      "name": "Победа Strasbourg",
      "our": 60,
-     "odds": 2.19,
-     "val": 4
+     "odds": 2.1,
+     "val": 3
     },
     {
      "grp": "Исход",
      "name": "Ничья",
      "our": 20,
-     "odds": 3.53,
+     "odds": 3.57,
      "val": -4
     },
     {
      "grp": "Исход",
      "name": "Победа Lorient",
      "our": 20,
-     "odds": 3.63,
+     "odds": 3.84,
      "val": -3
     },
     {
@@ -6735,22 +6532,22 @@
      "grp": "Исход",
      "name": "Победа Brentford",
      "our": 31,
-     "odds": 3.58,
-     "val": 1
+     "odds": 3.39,
+     "val": 0
     },
     {
      "grp": "Исход",
      "name": "Ничья",
      "our": 24,
-     "odds": 4.05,
-     "val": 0
+     "odds": 4.0,
+     "val": -1
     },
     {
      "grp": "Исход",
      "name": "Победа Manchester City",
      "our": 46,
-     "odds": 2.05,
-     "val": -1
+     "odds": 2.12,
+     "val": 0
     },
     {
      "grp": "Двойной шанс",
@@ -6805,14 +6602,14 @@
      "grp": "Тотал",
      "name": "Больше 3.5",
      "our": 35,
-     "odds": 2.36,
+     "odds": 2.38,
      "val": -6
     },
     {
      "grp": "Тотал",
      "name": "Меньше 3.5",
      "our": 65,
-     "odds": 1.69,
+     "odds": 1.68,
      "val": 3
     },
     {
@@ -6861,7 +6658,7 @@
     "name": "Меньше 3.5",
     "grp": "Тотал",
     "our": 61,
-    "odds": 1.69,
+    "odds": 1.68,
     "val": 3,
     "coinflip": false
    }
@@ -6880,22 +6677,22 @@
      "grp": "Исход",
      "name": "Победа Barcelona",
      "our": 88,
-     "odds": 1.15,
+     "odds": 1.18,
      "val": 0
     },
     {
      "grp": "Исход",
      "name": "Ничья",
      "our": 8,
-     "odds": 10.7,
-     "val": -2
+     "odds": 9.45,
+     "val": -3
     },
     {
      "grp": "Исход",
      "name": "Победа Celta Vigo",
      "our": 4,
-     "odds": 19.0,
-     "val": -2
+     "odds": 16.0,
+     "val": -4
     },
     {
      "grp": "Двойной шанс",
@@ -6950,15 +6747,15 @@
      "grp": "Тотал",
      "name": "Больше 3.5",
      "our": 67,
-     "odds": null,
-     "val": null
+     "odds": 1.67,
+     "val": 4
     },
     {
      "grp": "Тотал",
      "name": "Меньше 3.5",
      "our": 33,
-     "odds": null,
-     "val": null
+     "odds": 2.39,
+     "val": -8
     },
     {
      "grp": "Обе забьют",
@@ -7000,9 +6797,16 @@
     "name": "Победа Barcelona",
     "grp": "Исход",
     "our": 88,
-    "odds": 1.15
+    "odds": 1.18
    },
-   "bestval": null
+   "bestval": {
+    "name": "Больше 3.5",
+    "grp": "Тотал",
+    "our": 62,
+    "odds": 1.67,
+    "val": 4,
+    "coinflip": false
+   }
   },
   {
    "sport": "football",
@@ -7156,22 +6960,22 @@
      "grp": "Исход",
      "name": "Победа Heerenveen",
      "our": 65,
-     "odds": 1.6,
+     "odds": 1.55,
      "val": 0
     },
     {
      "grp": "Исход",
      "name": "Ничья",
      "our": 19,
-     "odds": 4.64,
-     "val": -2
+     "odds": 4.79,
+     "val": -1
     },
     {
      "grp": "Исход",
      "name": "Победа SC Cambuur",
      "our": 17,
-     "odds": 4.96,
-     "val": -2
+     "odds": 5.36,
+     "val": -1
     },
     {
      "grp": "Двойной шанс",
@@ -7276,7 +7080,7 @@
     "name": "Победа Heerenveen",
     "grp": "Исход",
     "our": 65,
-    "odds": 1.6
+    "odds": 1.55
    },
    "bestval": null
   },
@@ -7438,22 +7242,22 @@
     {
      "grp": "Исход",
      "name": "Победа FC Fakel Voronezh",
-     "our": 28,
-     "odds": 3.46,
+     "our": 27,
+     "odds": 3.65,
      "val": 0
     },
     {
      "grp": "Исход",
      "name": "Ничья",
      "our": 30,
-     "odds": 3.32,
+     "odds": 3.31,
      "val": 0
     },
     {
      "grp": "Исход",
      "name": "Победа FK Rostov",
-     "our": 42,
-     "odds": 2.35,
+     "our": 43,
+     "odds": 2.28,
      "val": 0
     }
    ],
@@ -7474,22 +7278,22 @@
      "grp": "Исход",
      "name": "Победа Burnley",
      "our": 59,
-     "odds": 1.62,
-     "val": -1
+     "odds": 1.67,
+     "val": 0
     },
     {
      "grp": "Исход",
      "name": "Ничья",
      "our": 21,
-     "odds": 4.15,
+     "odds": 4.05,
      "val": -2
     },
     {
      "grp": "Исход",
      "name": "Победа Preston North End",
      "our": 20,
-     "odds": 4.74,
-     "val": 0
+     "odds": 4.46,
+     "val": -1
     },
     {
      "grp": "Двойной шанс",
@@ -7895,22 +7699,22 @@
      "grp": "Исход",
      "name": "Победа Go Ahead Eagles",
      "our": 31,
-     "odds": 5.41,
-     "val": 8
+     "odds": 5.05,
+     "val": 7
     },
     {
      "grp": "Исход",
      "name": "Ничья",
      "our": 24,
-     "odds": 4.75,
-     "val": 2
+     "odds": 4.58,
+     "val": 1
     },
     {
      "grp": "Исход",
      "name": "Победа FC Twente Enschede",
      "our": 45,
-     "odds": 1.55,
-     "val": -4
+     "odds": 1.6,
+     "val": -3
     },
     {
      "grp": "Двойной шанс",
@@ -8178,21 +7982,21 @@
      "grp": "Исход",
      "name": "Победа Newcastle United",
      "our": 49,
-     "odds": 1.81,
+     "odds": 1.84,
      "val": -1
     },
     {
      "grp": "Исход",
      "name": "Ничья",
      "our": 23,
-     "odds": 3.98,
-     "val": -1
+     "odds": 3.88,
+     "val": -2
     },
     {
      "grp": "Исход",
      "name": "Победа Sunderland",
      "our": 29,
-     "odds": 4.72,
+     "odds": 4.67,
      "val": 4
     },
     {
@@ -8234,15 +8038,15 @@
      "grp": "Тотал",
      "name": "Больше 2.5",
      "our": 63,
-     "odds": 1.84,
-     "val": 6
+     "odds": 1.9,
+     "val": 7
     },
     {
      "grp": "Тотал",
      "name": "Меньше 2.5",
      "our": 37,
-     "odds": 2.12,
-     "val": -8
+     "odds": 2.05,
+     "val": -9
     },
     {
      "grp": "Тотал",
@@ -8303,9 +8107,9 @@
    "bestval": {
     "name": "Больше 2.5",
     "grp": "Тотал",
-    "our": 57,
-    "odds": 1.84,
-    "val": 6,
+    "our": 56,
+    "odds": 1.9,
+    "val": 7,
     "coinflip": false
    }
   },
@@ -8502,22 +8306,22 @@
     {
      "grp": "Исход",
      "name": "Победа Troyes",
-     "our": 23,
-     "odds": 4.21,
+     "our": 25,
+     "odds": 3.94,
      "val": 0
     },
     {
      "grp": "Исход",
      "name": "Ничья",
      "our": 26,
-     "odds": 3.85,
+     "odds": 3.8,
      "val": 0
     },
     {
      "grp": "Исход",
      "name": "Победа Lyon",
-     "our": 51,
-     "odds": 1.93,
+     "our": 49,
+     "odds": 2.0,
      "val": 0
     }
    ],
@@ -8538,22 +8342,22 @@
      "grp": "Исход",
      "name": "Победа FC Schalke 04",
      "our": 14,
-     "odds": 4.98,
+     "odds": 5.28,
      "val": -3
     },
     {
      "grp": "Исход",
      "name": "Ничья",
      "our": 23,
-     "odds": 4.45,
-     "val": 0
+     "odds": 4.51,
+     "val": 1
     },
     {
      "grp": "Исход",
      "name": "Победа Borussia Dortmund",
      "our": 62,
-     "odds": 1.7,
-     "val": 1
+     "odds": 1.65,
+     "val": 0
     },
     {
      "grp": "Двойной шанс",
@@ -8658,7 +8462,7 @@
     "name": "Победа Borussia Dortmund",
     "grp": "Исход",
     "our": 62,
-    "odds": 1.7
+    "odds": 1.65
    },
    "bestval": {
     "name": "Меньше 2.5",
@@ -8683,22 +8487,22 @@
      "grp": "Исход",
      "name": "Победа Athletic Bilbao",
      "our": 23,
-     "odds": 5.08,
-     "val": 2
+     "odds": 5.34,
+     "val": 3
     },
     {
      "grp": "Исход",
      "name": "Ничья",
      "our": 24,
-     "odds": 4.52,
+     "odds": 4.62,
      "val": 1
     },
     {
      "grp": "Исход",
      "name": "Победа Real Madrid",
      "our": 54,
-     "odds": 1.65,
-     "val": -1
+     "odds": 1.61,
+     "val": -2
     },
     {
      "grp": "Двойной шанс",
@@ -8753,15 +8557,15 @@
      "grp": "Тотал",
      "name": "Больше 3.5",
      "our": 31,
-     "odds": 2.28,
-     "val": -10
+     "odds": 2.24,
+     "val": -11
     },
     {
      "grp": "Тотал",
      "name": "Меньше 3.5",
      "our": 69,
-     "odds": 1.71,
-     "val": 6
+     "odds": 1.72,
+     "val": 7
     },
     {
      "grp": "Обе забьют",
@@ -8809,8 +8613,8 @@
     "name": "Меньше 3.5",
     "grp": "Тотал",
     "our": 62,
-    "odds": 1.71,
-    "val": 6,
+    "odds": 1.72,
+    "val": 7,
     "coinflip": false
    }
   },
@@ -10361,6 +10165,357 @@
     "val": 9,
     "coinflip": false
    }
+  },
+  {
+   "sport": "football",
+   "ev": "Viking FK — Feyenoord",
+   "when": "2026-12-08 17:45",
+   "iso": "2026-12-08T17:45:00Z",
+   "league": "ЛЧ",
+   "fav": "Feyenoord",
+   "modeled": false,
+   "topscore": null,
+   "markets": [
+    {
+     "grp": "Исход",
+     "name": "Победа Viking FK",
+     "our": 36,
+     "odds": 2.7,
+     "val": 0
+    },
+    {
+     "grp": "Исход",
+     "name": "Ничья",
+     "our": 24,
+     "odds": 4.03,
+     "val": 0
+    },
+    {
+     "grp": "Исход",
+     "name": "Победа Feyenoord",
+     "our": 39,
+     "odds": 2.52,
+     "val": 0
+    }
+   ],
+   "safe": null,
+   "bestval": null
+  },
+  {
+   "sport": "football",
+   "ev": "Villarreal — Sabah FK",
+   "when": "2026-12-08 17:45",
+   "iso": "2026-12-08T17:45:00Z",
+   "league": "ЛЧ",
+   "fav": "Villarreal",
+   "modeled": false,
+   "topscore": null,
+   "markets": [
+    {
+     "grp": "Исход",
+     "name": "Победа Villarreal",
+     "our": 81,
+     "odds": 1.21,
+     "val": 0
+    },
+    {
+     "grp": "Исход",
+     "name": "Ничья",
+     "our": 11,
+     "odds": 8.6,
+     "val": 0
+    },
+    {
+     "grp": "Исход",
+     "name": "Победа Sabah FK",
+     "our": 7,
+     "odds": 13.7,
+     "val": 0
+    }
+   ],
+   "safe": {
+    "name": "Победа Villarreal",
+    "grp": "Исход",
+    "our": 81,
+    "odds": 1.21
+   },
+   "bestval": null
+  },
+  {
+   "sport": "football",
+   "ev": "Blackburn Rovers — Norwich City",
+   "when": "2026-12-08 19:45",
+   "iso": "2026-12-08T19:45:00Z",
+   "league": "Чемпионшип",
+   "fav": "Norwich City",
+   "modeled": true,
+   "topscore": "1–1",
+   "markets": [
+    {
+     "grp": "Исход",
+     "name": "Победа Blackburn Rovers",
+     "our": 42,
+     "odds": 3.1,
+     "val": 2
+    },
+    {
+     "grp": "Исход",
+     "name": "Ничья",
+     "our": 23,
+     "odds": 3.54,
+     "val": -1
+    },
+    {
+     "grp": "Исход",
+     "name": "Победа Norwich City",
+     "our": 34,
+     "odds": 2.15,
+     "val": -2
+    },
+    {
+     "grp": "Двойной шанс",
+     "name": "Blackburn Rovers не проиграет (1X)",
+     "our": 66,
+     "odds": null,
+     "val": null
+    },
+    {
+     "grp": "Двойной шанс",
+     "name": "Norwich City не проиграет (X2)",
+     "our": 58,
+     "odds": null,
+     "val": null
+    },
+    {
+     "grp": "Двойной шанс",
+     "name": "без ничьей (12)",
+     "our": 77,
+     "odds": null,
+     "val": null
+    },
+    {
+     "grp": "Тотал",
+     "name": "Больше 1.5",
+     "our": 83,
+     "odds": null,
+     "val": null
+    },
+    {
+     "grp": "Тотал",
+     "name": "Меньше 1.5",
+     "our": 17,
+     "odds": null,
+     "val": null
+    },
+    {
+     "grp": "Тотал",
+     "name": "Больше 2.5",
+     "our": 63,
+     "odds": null,
+     "val": null
+    },
+    {
+     "grp": "Тотал",
+     "name": "Меньше 2.5",
+     "our": 37,
+     "odds": null,
+     "val": null
+    },
+    {
+     "grp": "Тотал",
+     "name": "Больше 3.5",
+     "our": 40,
+     "odds": null,
+     "val": null
+    },
+    {
+     "grp": "Тотал",
+     "name": "Меньше 3.5",
+     "our": 60,
+     "odds": null,
+     "val": null
+    },
+    {
+     "grp": "Обе забьют",
+     "name": "Да",
+     "our": 64,
+     "odds": null,
+     "val": null
+    },
+    {
+     "grp": "Обе забьют",
+     "name": "Нет",
+     "our": 36,
+     "odds": null,
+     "val": null
+    },
+    {
+     "grp": "Точный счёт",
+     "name": "1–1",
+     "our": 10,
+     "odds": null,
+     "val": null
+    },
+    {
+     "grp": "Точный счёт",
+     "name": "2–1",
+     "our": 9,
+     "odds": null,
+     "val": null
+    },
+    {
+     "grp": "Точный счёт",
+     "name": "1–2",
+     "our": 8,
+     "odds": null,
+     "val": null
+    }
+   ],
+   "safe": {
+    "name": "Blackburn Rovers не проиграет (1X)",
+    "grp": "Двойной шанс",
+    "our": 66,
+    "odds": null
+   },
+   "bestval": null
+  },
+  {
+   "sport": "football",
+   "ev": "Swansea City — Bolton Wanderers",
+   "when": "2026-12-08 19:45",
+   "iso": "2026-12-08T19:45:00Z",
+   "league": "Чемпионшип",
+   "fav": "Swansea City",
+   "modeled": true,
+   "topscore": "1–0",
+   "markets": [
+    {
+     "grp": "Исход",
+     "name": "Победа Swansea City",
+     "our": 57,
+     "odds": 1.69,
+     "val": 0
+    },
+    {
+     "grp": "Исход",
+     "name": "Ничья",
+     "our": 24,
+     "odds": 3.92,
+     "val": 0
+    },
+    {
+     "grp": "Исход",
+     "name": "Победа Bolton Wanderers",
+     "our": 20,
+     "odds": 4.5,
+     "val": -1
+    },
+    {
+     "grp": "Двойной шанс",
+     "name": "Swansea City не проиграет (1X)",
+     "our": 80,
+     "odds": null,
+     "val": null
+    },
+    {
+     "grp": "Двойной шанс",
+     "name": "Bolton Wanderers не проиграет (X2)",
+     "our": 43,
+     "odds": null,
+     "val": null
+    },
+    {
+     "grp": "Двойной шанс",
+     "name": "без ничьей (12)",
+     "our": 76,
+     "odds": null,
+     "val": null
+    },
+    {
+     "grp": "Тотал",
+     "name": "Больше 1.5",
+     "our": 74,
+     "odds": null,
+     "val": null
+    },
+    {
+     "grp": "Тотал",
+     "name": "Меньше 1.5",
+     "our": 26,
+     "odds": null,
+     "val": null
+    },
+    {
+     "grp": "Тотал",
+     "name": "Больше 2.5",
+     "our": 49,
+     "odds": null,
+     "val": null
+    },
+    {
+     "grp": "Тотал",
+     "name": "Меньше 2.5",
+     "our": 51,
+     "odds": null,
+     "val": null
+    },
+    {
+     "grp": "Тотал",
+     "name": "Больше 3.5",
+     "our": 27,
+     "odds": null,
+     "val": null
+    },
+    {
+     "grp": "Тотал",
+     "name": "Меньше 3.5",
+     "our": 73,
+     "odds": null,
+     "val": null
+    },
+    {
+     "grp": "Обе забьют",
+     "name": "Да",
+     "our": 49,
+     "odds": null,
+     "val": null
+    },
+    {
+     "grp": "Обе забьют",
+     "name": "Нет",
+     "our": 51,
+     "odds": null,
+     "val": null
+    },
+    {
+     "grp": "Точный счёт",
+     "name": "1–0",
+     "our": 12,
+     "odds": null,
+     "val": null
+    },
+    {
+     "grp": "Точный счёт",
+     "name": "1–1",
+     "our": 11,
+     "odds": null,
+     "val": null
+    },
+    {
+     "grp": "Точный счёт",
+     "name": "2–0",
+     "our": 11,
+     "odds": null,
+     "val": null
+    }
+   ],
+   "safe": {
+    "name": "Swansea City не проиграет (1X)",
+    "grp": "Двойной шанс",
+    "our": 80,
+    "odds": null
+   },
+   "bestval": null
   }
  ],
  "tennis": [],
@@ -10368,12 +10523,12 @@
   {
    "sport": "mma",
    "ev": "Anvarbek Daniyalbekov — Robert Bryczek",
-   "when": "2026-12-05 15:00",
-   "iso": "2026-12-05T15:00:00Z",
+   "when": "2026-12-05 15:15",
+   "iso": "2026-12-05T15:15:00Z",
    "fav": "Anvarbek Daniyalbekov",
-   "odds": 1.37,
-   "ourm": 68,
-   "extm": 68,
+   "odds": 1.33,
+   "ourm": 71,
+   "extm": 71,
    "val": -6,
    "modeled": false,
    "rec": false,
@@ -10385,7 +10540,7 @@
    "when": "2026-12-05 15:30",
    "iso": "2026-12-05T15:30:00Z",
    "fav": "Marco Tulio Silva",
-   "odds": 1.55,
+   "odds": 1.54,
    "ourm": 61,
    "extm": 61,
    "val": -6,
@@ -10399,10 +10554,10 @@
    "when": "2026-12-05 15:55",
    "iso": "2026-12-05T15:55:00Z",
    "fav": "Pavel Andrusca",
-   "odds": 1.69,
-   "ourm": 56,
-   "extm": 56,
-   "val": -6,
+   "odds": 1.71,
+   "ourm": 55,
+   "extm": 55,
+   "val": -7,
    "modeled": false,
    "rec": false,
    "caution": false
@@ -10455,9 +10610,9 @@
    "when": "2026-12-05 17:20",
    "iso": "2026-12-05T17:20:00Z",
    "fav": "Abdul Hussein",
-   "odds": 1.54,
-   "ourm": 61,
-   "extm": 61,
+   "odds": 1.51,
+   "ourm": 62,
+   "extm": 62,
    "val": -6,
    "modeled": false,
    "rec": false,
@@ -10469,9 +10624,9 @@
    "when": "2026-12-05 17:40",
    "iso": "2026-12-05T17:40:00Z",
    "fav": "Uran Satybaldiev",
-   "odds": 1.75,
-   "ourm": 55,
-   "extm": 55,
+   "odds": 1.72,
+   "ourm": 56,
+   "extm": 56,
    "val": -4,
    "modeled": false,
    "rec": false,
@@ -10486,7 +10641,7 @@
    "odds": 1.55,
    "ourm": 62,
    "extm": 62,
-   "val": -4,
+   "val": -5,
    "modeled": false,
    "rec": false,
    "caution": false
@@ -10525,10 +10680,10 @@
    "when": "2026-12-05 19:45",
    "iso": "2026-12-05T19:45:00Z",
    "fav": "Luke Riley",
-   "odds": 1.73,
+   "odds": 1.75,
    "ourm": 55,
-   "extm": 55,
-   "val": -5,
+   "extm": 54,
+   "val": -4,
    "modeled": true,
    "rec": false,
    "caution": false
@@ -10539,7 +10694,7 @@
    "when": "2026-12-05 20:15",
    "iso": "2026-12-05T20:15:00Z",
    "fav": "Ian Garry",
-   "odds": 1.58,
+   "odds": 1.59,
    "ourm": 60,
    "extm": 60,
    "val": -5,
@@ -10553,10 +10708,10 @@
    "when": "2026-12-05 20:45",
    "iso": "2026-12-05T20:45:00Z",
    "fav": "Israel Adesanya",
-   "odds": 1.7,
-   "ourm": 56,
-   "extm": 57,
-   "val": -4,
+   "odds": 1.54,
+   "ourm": 60,
+   "extm": 62,
+   "val": -8,
    "modeled": true,
    "rec": false,
    "caution": false
@@ -10567,10 +10722,10 @@
    "when": "2026-12-13 00:00",
    "iso": "2026-12-13T00:00:00Z",
    "fav": "Brandon Moreno",
-   "odds": 1.47,
+   "odds": 1.46,
    "ourm": 63,
    "extm": 66,
-   "val": -7,
+   "val": -8,
    "modeled": true,
    "rec": false,
    "caution": false
@@ -10581,9 +10736,9 @@
    "when": "2026-12-13 00:00",
    "iso": "2026-12-13T00:00:00Z",
    "fav": "Ethyn Ewing",
-   "odds": 1.35,
-   "ourm": 71,
-   "extm": 71,
+   "odds": 1.36,
+   "ourm": 70,
+   "extm": 70,
    "val": -4,
    "modeled": false,
    "rec": false,
@@ -10592,28 +10747,28 @@
  ],
  "calib": {
   "all": {
-   "n": 329,
-   "hits": 184,
-   "exp": 184.3,
+   "n": 334,
+   "hits": 186,
+   "exp": 186.5,
    "brier": 0.229
   },
   "1x2": {
-   "n": 56,
+   "n": 57,
    "hits": 28,
-   "exp": 28.4,
-   "brier": 0.24
+   "exp": 28.9,
+   "brier": 0.241
   },
   "ou": {
-   "n": 155,
-   "hits": 87,
-   "exp": 85.9,
-   "brier": 0.215
+   "n": 158,
+   "hits": 88,
+   "exp": 87.2,
+   "brier": 0.214
   },
   "btts": {
-   "n": 53,
-   "hits": 32,
-   "exp": 28.7,
-   "brier": 0.253
+   "n": 54,
+   "hits": 33,
+   "exp": 29.1,
+   "brier": 0.255
   },
   "tennis": {
    "n": 19,
@@ -10628,7 +10783,7 @@
    "brier": 0.256
   },
   "clv": {
-   "n": 1297,
+   "n": 1300,
    "avg": 0.6,
    "pos": 367
   }

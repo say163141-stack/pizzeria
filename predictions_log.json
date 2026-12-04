@@ -54407,7 +54407,7 @@
   "odds": 1.6,
   "iso": "2026-12-05T17:00:00Z",
   "open_odds": 1.6,
-  "close_odds": 1.58,
+  "close_odds": 1.59,
   "match": {
    "a": "Ian Garry",
    "b": "Yaroslav Amosov",
@@ -65517,7 +65517,7 @@
   "odds": 1.53,
   "iso": "2026-12-05T15:00:00Z",
   "open_odds": 1.53,
-  "close_odds": 1.54,
+  "close_odds": 1.51,
   "match": {
    "a": "Abdul Hussein",
    "b": "Enrique Hecher Sosa",
@@ -68839,7 +68839,7 @@
   "odds": 1.68,
   "iso": "2026-12-05T15:00:00Z",
   "open_odds": 1.68,
-  "close_odds": 1.73,
+  "close_odds": 1.75,
   "match": {
    "a": "Gabriel Santos",
    "b": "Luke Riley",
@@ -68883,7 +68883,7 @@
   "odds": 1.54,
   "iso": "2026-12-05T15:00:00Z",
   "open_odds": 1.54,
-  "close_odds": 1.55,
+  "close_odds": 1.54,
   "match": {
    "a": "Jun Yong Park",
    "b": "Marco Tulio Silva",
@@ -68927,7 +68927,7 @@
   "odds": 1.72,
   "iso": "2026-12-05T15:00:00Z",
   "open_odds": 1.72,
-  "close_odds": 1.69,
+  "close_odds": 1.71,
   "match": {
    "a": "Mehemmedeli Osmanli",
    "b": "Pavel Andrusca",
@@ -69411,7 +69411,7 @@
   "odds": 1.84,
   "iso": "2026-12-05T15:00:00Z",
   "open_odds": 1.84,
-  "close_odds": 1.75,
+  "close_odds": 1.72,
   "match": {
    "a": "Ivan Gnizditskiy",
    "b": "Uran Satybaldiev",
@@ -72366,9 +72366,9 @@
    "fav": "Tottenham Hotspur",
    "key": "1x2"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": false,
+  "actual": "Tottenham Hotspur 1-1 Fulham"
  },
  {
   "id": "football|Tottenham Hotspur — Fulham|Больше 1.5|2026-12-03",
@@ -72388,9 +72388,9 @@
    "fav": "Tottenham Hotspur",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": true,
+  "actual": "Tottenham Hotspur 1-1 Fulham"
  },
  {
   "id": "football|Tottenham Hotspur — Fulham|Больше 2.5|2026-12-03",
@@ -72410,9 +72410,9 @@
    "fav": "Tottenham Hotspur",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": false,
+  "actual": "Tottenham Hotspur 1-1 Fulham"
  },
  {
   "id": "football|Tottenham Hotspur — Fulham|Больше 3.5|2026-12-03",
@@ -72432,9 +72432,9 @@
    "fav": "Tottenham Hotspur",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": false,
+  "actual": "Tottenham Hotspur 1-1 Fulham"
  },
  {
   "id": "football|Tottenham Hotspur — Fulham|Да|2026-12-03",
@@ -72454,9 +72454,9 @@
    "fav": "Tottenham Hotspur",
    "key": "btts"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": true,
+  "actual": "Tottenham Hotspur 1-1 Fulham"
  },
  {
   "id": "football|FC Dynamo Makhachkala — Kryliya Sovetov|Победа FC Dynamo Makhachkala|2026-12-04",
@@ -72491,7 +72491,7 @@
   "odds": 2.24,
   "iso": "2026-12-04T19:00:00Z",
   "open_odds": 2.24,
-  "close_odds": 2.24,
+  "close_odds": 2.17,
   "match": {
    "home": "SC Telstar",
    "away": "Groningen",
@@ -72601,7 +72601,7 @@
   "odds": 1.19,
   "iso": "2026-12-04T19:30:00Z",
   "open_odds": 1.19,
-  "close_odds": 1.18,
+  "close_odds": 1.2,
   "match": {
    "home": "Bayern Munich",
    "away": "SC Paderborn",
@@ -72711,7 +72711,7 @@
   "odds": 1.78,
   "iso": "2026-12-04T19:45:00Z",
   "open_odds": 1.78,
-  "close_odds": 1.73,
+  "close_odds": 1.79,
   "match": {
    "home": "Bologna",
    "away": "AS Roma",
@@ -72755,7 +72755,7 @@
   "odds": 1.74,
   "iso": "2026-12-04T19:45:00Z",
   "open_odds": 1.74,
-  "close_odds": 1.73,
+  "close_odds": 1.88,
   "match": {
    "home": "Bologna",
    "away": "AS Roma",
@@ -72821,7 +72821,7 @@
   "odds": 1.53,
   "iso": "2026-12-04T19:45:00Z",
   "open_odds": 1.53,
-  "close_odds": 1.53,
+  "close_odds": 1.45,
   "match": {
    "home": "Toulouse",
    "away": "Paris Saint Germain",
@@ -72931,7 +72931,7 @@
   "odds": 2.04,
   "iso": "2026-12-04T20:00:00Z",
   "open_odds": 2.04,
-  "close_odds": 2.04,
+  "close_odds": 1.99,
   "match": {
    "home": "Alavés",
    "away": "Espanyol",
@@ -72953,7 +72953,7 @@
   "odds": 2.18,
   "iso": "2026-12-04T20:00:00Z",
   "open_odds": 2.18,
-  "close_odds": 2.18,
+  "close_odds": 2.33,
   "match": {
    "home": "Sheffield United",
    "away": "West Ham United",
@@ -73107,7 +73107,7 @@
   "odds": 2.17,
   "iso": "2026-12-05T12:30:00Z",
   "open_odds": 2.17,
-  "close_odds": 2.17,
+  "close_odds": 2.08,
   "match": {
    "home": "Chelsea",
    "away": "Liverpool",
@@ -73173,7 +73173,7 @@
   "odds": 2.27,
   "iso": "2026-12-05T12:30:00Z",
   "open_odds": 2.27,
-  "close_odds": 2.27,
+  "close_odds": 2.29,
   "match": {
    "home": "Chelsea",
    "away": "Liverpool",
@@ -74427,7 +74427,7 @@
   "odds": 1.59,
   "iso": "2026-12-05T14:30:00Z",
   "open_odds": 1.59,
-  "close_odds": 1.63,
+  "close_odds": 1.57,
   "match": {
    "home": "Zenit St Petersburg",
    "away": "FC Baltika Kaliningrad",
@@ -74449,7 +74449,7 @@
   "odds": 1.68,
   "iso": "2026-12-05T15:00:00Z",
   "open_odds": 1.68,
-  "close_odds": 1.72,
+  "close_odds": 1.69,
   "match": {
    "home": "Aston Villa",
    "away": "Crystal Palace",
@@ -74515,7 +74515,7 @@
   "odds": 2.45,
   "iso": "2026-12-05T15:00:00Z",
   "open_odds": 2.45,
-  "close_odds": 2.45,
+  "close_odds": 2.46,
   "match": {
    "home": "Aston Villa",
    "away": "Crystal Palace",
@@ -74559,7 +74559,7 @@
   "odds": 1.44,
   "iso": "2026-12-05T15:00:00Z",
   "open_odds": 1.44,
-  "close_odds": 1.44,
+  "close_odds": 1.43,
   "match": {
    "home": "Bournemouth",
    "away": "Hull City",
@@ -74603,7 +74603,7 @@
   "odds": 1.65,
   "iso": "2026-12-05T15:00:00Z",
   "open_odds": 1.65,
-  "close_odds": 1.65,
+  "close_odds": 1.7,
   "match": {
    "home": "Bournemouth",
    "away": "Hull City",
@@ -74669,7 +74669,7 @@
   "odds": 1.5,
   "iso": "2026-12-05T15:00:00Z",
   "open_odds": 1.5,
-  "close_odds": 1.54,
+  "close_odds": 1.57,
   "match": {
    "home": "Manchester United",
    "away": "Coventry City",
@@ -74735,7 +74735,7 @@
   "odds": 2.23,
   "iso": "2026-12-05T15:00:00Z",
   "open_odds": 2.23,
-  "close_odds": 2.25,
+  "close_odds": 2.27,
   "match": {
    "home": "Manchester United",
    "away": "Coventry City",
@@ -74999,7 +74999,7 @@
   "odds": 1.67,
   "iso": "2026-12-05T15:00:00Z",
   "open_odds": 1.67,
-  "close_odds": 1.67,
+  "close_odds": 1.72,
   "match": {
    "home": "Cardiff City",
    "away": "Lincoln City",
@@ -75329,7 +75329,7 @@
   "odds": 2.42,
   "iso": "2026-12-05T15:00:00Z",
   "open_odds": 2.42,
-  "close_odds": 2.42,
+  "close_odds": 2.43,
   "match": {
    "home": "Stoke City",
    "away": "Queens Park Rangers",
@@ -75439,7 +75439,7 @@
   "odds": 1.71,
   "iso": "2026-12-05T15:00:00Z",
   "open_odds": 1.71,
-  "close_odds": 1.77,
+  "close_odds": 1.82,
   "match": {
    "home": "Wolverhampton Wanderers",
    "away": "Southampton",
@@ -75769,7 +75769,7 @@
   "odds": 1.57,
   "iso": "2026-12-05T16:15:00Z",
   "open_odds": 1.57,
-  "close_odds": 1.57,
+  "close_odds": 1.53,
   "match": {
    "home": "Lille",
    "away": "Auxerre",
@@ -75901,7 +75901,7 @@
   "odds": 1.55,
   "iso": "2026-12-05T17:00:00Z",
   "open_odds": 1.55,
-  "close_odds": 1.55,
+  "close_odds": 1.54,
   "match": {
    "home": "Frosinone",
    "away": "Inter Milan",
@@ -75967,7 +75967,7 @@
   "odds": 1.72,
   "iso": "2026-12-05T17:00:00Z",
   "open_odds": 1.72,
-  "close_odds": 1.72,
+  "close_odds": 1.71,
   "match": {
    "home": "Frosinone",
    "away": "Inter Milan",
@@ -76011,7 +76011,7 @@
   "odds": 2.55,
   "iso": "2026-12-05T17:30:00Z",
   "open_odds": 2.55,
-  "close_odds": 2.55,
+  "close_odds": 2.47,
   "match": {
    "home": "Nottingham Forest",
    "away": "Brighton and Hove Albion",
@@ -76055,7 +76055,7 @@
   "odds": 1.87,
   "iso": "2026-12-05T17:30:00Z",
   "open_odds": 1.87,
-  "close_odds": 1.87,
+  "close_odds": 1.92,
   "match": {
    "home": "Nottingham Forest",
    "away": "Brighton and Hove Albion",
@@ -76121,7 +76121,7 @@
   "odds": 1.77,
   "iso": "2026-12-05T17:30:00Z",
   "open_odds": 1.77,
-  "close_odds": 1.77,
+  "close_odds": 1.86,
   "match": {
    "home": "Villarreal",
    "away": "Real Sociedad",
@@ -76187,7 +76187,7 @@
   "odds": 2.11,
   "iso": "2026-12-05T17:30:00Z",
   "open_odds": 2.11,
-  "close_odds": 2.11,
+  "close_odds": 2.06,
   "match": {
    "home": "Villarreal",
    "away": "Real Sociedad",
@@ -76341,7 +76341,7 @@
   "odds": 2.13,
   "iso": "2026-12-05T17:45:00Z",
   "open_odds": 2.13,
-  "close_odds": 2.13,
+  "close_odds": 2.05,
   "match": {
    "home": "Sparta Rotterdam",
    "away": "NEC Nijmegen",
@@ -76363,7 +76363,7 @@
   "odds": 2.33,
   "iso": "2026-12-05T19:00:00Z",
   "open_odds": 2.33,
-  "close_odds": 2.33,
+  "close_odds": 2.3,
   "match": {
    "home": "AZ Alkmaar",
    "away": "PSV Eindhoven",
@@ -76385,7 +76385,7 @@
   "odds": 1.36,
   "iso": "2026-12-05T19:45:00Z",
   "open_odds": 1.36,
-  "close_odds": 1.36,
+  "close_odds": 1.35,
   "match": {
    "home": "Napoli",
    "away": "Lecce",
@@ -76451,7 +76451,7 @@
   "odds": null,
   "iso": "2026-12-05T19:45:00Z",
   "open_odds": null,
-  "close_odds": null,
+  "close_odds": 2.45,
   "match": {
    "home": "Napoli",
    "away": "Lecce",
@@ -76495,7 +76495,7 @@
   "odds": 1.3,
   "iso": "2026-12-05T19:45:00Z",
   "open_odds": 1.3,
-  "close_odds": 1.3,
+  "close_odds": 1.31,
   "match": {
    "home": "AS Monaco",
    "away": "Angers",
@@ -76825,7 +76825,7 @@
   "odds": 2.19,
   "iso": "2026-12-05T19:45:00Z",
   "open_odds": 2.19,
-  "close_odds": 2.19,
+  "close_odds": 2.1,
   "match": {
    "home": "Strasbourg",
    "away": "Lorient",
@@ -76935,7 +76935,7 @@
   "odds": 2.05,
   "iso": "2026-12-05T20:00:00Z",
   "open_odds": 2.05,
-  "close_odds": 2.05,
+  "close_odds": 2.12,
   "match": {
    "home": "Brentford",
    "away": "Manchester City",
@@ -77001,7 +77001,7 @@
   "odds": 2.36,
   "iso": "2026-12-05T20:00:00Z",
   "open_odds": 2.36,
-  "close_odds": 2.36,
+  "close_odds": 2.38,
   "match": {
    "home": "Brentford",
    "away": "Manchester City",
@@ -77045,7 +77045,7 @@
   "odds": 1.13,
   "iso": "2026-12-05T20:00:00Z",
   "open_odds": 1.13,
-  "close_odds": 1.15,
+  "close_odds": 1.18,
   "match": {
    "home": "Barcelona",
    "away": "Celta Vigo",
@@ -77111,7 +77111,7 @@
   "odds": null,
   "iso": "2026-12-05T20:00:00Z",
   "open_odds": null,
-  "close_odds": null,
+  "close_odds": 1.67,
   "match": {
    "home": "Barcelona",
    "away": "Celta Vigo",
@@ -77265,7 +77265,7 @@
   "odds": 1.6,
   "iso": "2026-12-06T11:15:00Z",
   "open_odds": 1.6,
-  "close_odds": 1.6,
+  "close_odds": 1.55,
   "match": {
    "home": "Heerenveen",
    "away": "SC Cambuur",
@@ -77485,7 +77485,7 @@
   "odds": 2.35,
   "iso": "2026-12-06T11:30:00Z",
   "open_odds": 2.35,
-  "close_odds": 2.35,
+  "close_odds": 2.28,
   "match": {
    "home": "FC Fakel Voronezh",
    "away": "FK Rostov",
@@ -77507,7 +77507,7 @@
   "odds": 1.62,
   "iso": "2026-12-06T12:00:00Z",
   "open_odds": 1.62,
-  "close_odds": 1.62,
+  "close_odds": 1.67,
   "match": {
    "home": "Burnley",
    "away": "Preston North End",
@@ -77837,7 +77837,7 @@
   "odds": 1.55,
   "iso": "2026-12-06T13:30:00Z",
   "open_odds": 1.55,
-  "close_odds": 1.55,
+  "close_odds": 1.6,
   "match": {
    "home": "Go Ahead Eagles",
    "away": "FC Twente Enschede",
@@ -78057,7 +78057,7 @@
   "odds": 1.92,
   "iso": "2026-12-06T14:00:00Z",
   "open_odds": 1.92,
-  "close_odds": 1.81,
+  "close_odds": 1.84,
   "match": {
    "home": "Newcastle United",
    "away": "Sunderland",
@@ -78101,7 +78101,7 @@
   "odds": 1.84,
   "iso": "2026-12-06T14:00:00Z",
   "open_odds": 1.84,
-  "close_odds": 1.84,
+  "close_odds": 1.9,
   "match": {
    "home": "Newcastle United",
    "away": "Sunderland",
@@ -78299,7 +78299,7 @@
   "odds": 1.93,
   "iso": "2026-12-06T14:00:00Z",
   "open_odds": 1.93,
-  "close_odds": 1.93,
+  "close_odds": 2.0,
   "match": {
    "home": "Troyes",
    "away": "Lyon",
@@ -78321,7 +78321,7 @@
   "odds": 1.7,
   "iso": "2026-12-06T14:30:00Z",
   "open_odds": 1.7,
-  "close_odds": 1.7,
+  "close_odds": 1.65,
   "match": {
    "home": "FC Schalke 04",
    "away": "Borussia Dortmund",
@@ -78431,7 +78431,7 @@
   "odds": 1.71,
   "iso": "2026-12-06T15:15:00Z",
   "open_odds": 1.71,
-  "close_odds": 1.65,
+  "close_odds": 1.61,
   "match": {
    "home": "Athletic Bilbao",
    "away": "Real Madrid",
@@ -78497,7 +78497,7 @@
   "odds": 2.34,
   "iso": "2026-12-06T15:15:00Z",
   "open_odds": 2.34,
-  "close_odds": 2.28,
+  "close_odds": 2.24,
   "match": {
    "home": "Athletic Bilbao",
    "away": "Real Madrid",
@@ -78915,7 +78915,7 @@
   "odds": 1.44,
   "iso": "2026-12-05T15:00:00Z",
   "open_odds": 1.44,
-  "close_odds": 1.37,
+  "close_odds": 1.33,
   "match": {
    "a": "Anvarbek Daniyalbekov",
    "b": "Robert Bryczek",
@@ -78937,7 +78937,7 @@
   "odds": 1.51,
   "iso": "2026-12-13T02:00:00Z",
   "open_odds": 1.51,
-  "close_odds": 1.47,
+  "close_odds": 1.46,
   "match": {
    "a": "Brandon Moreno",
    "b": "Charles Johnson",
@@ -78959,7 +78959,7 @@
   "odds": 1.35,
   "iso": "2026-12-13T02:00:00Z",
   "open_odds": 1.35,
-  "close_odds": 1.35,
+  "close_odds": 1.36,
   "match": {
    "a": "Ethyn Ewing",
    "b": "Kyler Phillips",
@@ -79773,12 +79773,298 @@
   "odds": 1.7,
   "iso": "2026-12-05T20:45:00Z",
   "open_odds": 1.7,
-  "close_odds": 1.7,
+  "close_odds": 1.54,
   "match": {
    "a": "Israel Adesanya",
    "b": "Roman Kopylov",
    "fav": "Israel Adesanya",
    "key": "ml"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Bristol City — Swansea City|Победа Swansea City|2026-12-05",
+  "built": "2026-12-04T16:38:54.067733+00:00",
+  "sport": "football",
+  "ev": "Bristol City — Swansea City",
+  "market": "Победа Swansea City",
+  "shown": 0.4028,
+  "ext": 0.4,
+  "odds": 2.5,
+  "iso": "2026-12-05T12:30:00Z",
+  "open_odds": 2.5,
+  "close_odds": 2.5,
+  "match": {
+   "home": "Bristol City",
+   "away": "Swansea City",
+   "fav": "Swansea City",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Viking FK — Feyenoord|Победа Feyenoord|2026-12-08",
+  "built": "2026-12-04T16:38:54.067733+00:00",
+  "sport": "football",
+  "ev": "Viking FK — Feyenoord",
+  "market": "Победа Feyenoord",
+  "shown": 0.3964,
+  "ext": 0.3968,
+  "odds": 2.52,
+  "iso": "2026-12-08T17:45:00Z",
+  "open_odds": 2.52,
+  "close_odds": 2.52,
+  "match": {
+   "home": "Viking FK",
+   "away": "Feyenoord",
+   "fav": "Feyenoord",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Villarreal — Sabah FK|Победа Villarreal|2026-12-08",
+  "built": "2026-12-04T16:38:54.067733+00:00",
+  "sport": "football",
+  "ev": "Villarreal — Sabah FK",
+  "market": "Победа Villarreal",
+  "shown": 0.8256,
+  "ext": 0.8264,
+  "odds": 1.21,
+  "iso": "2026-12-08T17:45:00Z",
+  "open_odds": 1.21,
+  "close_odds": 1.21,
+  "match": {
+   "home": "Villarreal",
+   "away": "Sabah FK",
+   "fav": "Villarreal",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Blackburn Rovers — Norwich City|Победа Norwich City|2026-12-08",
+  "built": "2026-12-04T16:38:54.067733+00:00",
+  "sport": "football",
+  "ev": "Blackburn Rovers — Norwich City",
+  "market": "Победа Norwich City",
+  "shown": 0.4579,
+  "ext": 0.4651,
+  "odds": 2.15,
+  "iso": "2026-12-08T19:45:00Z",
+  "open_odds": 2.15,
+  "close_odds": 2.15,
+  "match": {
+   "home": "Blackburn Rovers",
+   "away": "Norwich City",
+   "fav": "Norwich City",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Blackburn Rovers — Norwich City|Больше 1.5|2026-12-08",
+  "built": "2026-12-04T16:38:54.067733+00:00",
+  "sport": "football",
+  "ev": "Blackburn Rovers — Norwich City",
+  "market": "Больше 1.5",
+  "shown": 0.8322,
+  "ext": null,
+  "odds": null,
+  "iso": "2026-12-08T19:45:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Blackburn Rovers",
+   "away": "Norwich City",
+   "fav": "Norwich City",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Blackburn Rovers — Norwich City|Больше 2.5|2026-12-08",
+  "built": "2026-12-04T16:38:54.067733+00:00",
+  "sport": "football",
+  "ev": "Blackburn Rovers — Norwich City",
+  "market": "Больше 2.5",
+  "shown": 0.6255,
+  "ext": null,
+  "odds": null,
+  "iso": "2026-12-08T19:45:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Blackburn Rovers",
+   "away": "Norwich City",
+   "fav": "Norwich City",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Blackburn Rovers — Norwich City|Больше 3.5|2026-12-08",
+  "built": "2026-12-04T16:38:54.067733+00:00",
+  "sport": "football",
+  "ev": "Blackburn Rovers — Norwich City",
+  "market": "Больше 3.5",
+  "shown": 0.4033,
+  "ext": null,
+  "odds": null,
+  "iso": "2026-12-08T19:45:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Blackburn Rovers",
+   "away": "Norwich City",
+   "fav": "Norwich City",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Blackburn Rovers — Norwich City|Да|2026-12-08",
+  "built": "2026-12-04T16:38:54.067733+00:00",
+  "sport": "football",
+  "ev": "Blackburn Rovers — Norwich City",
+  "market": "Да",
+  "shown": 0.6395,
+  "ext": null,
+  "odds": null,
+  "iso": "2026-12-08T19:45:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Blackburn Rovers",
+   "away": "Norwich City",
+   "fav": "Norwich City",
+   "key": "btts"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Swansea City — Bolton Wanderers|Победа Swansea City|2026-12-08",
+  "built": "2026-12-04T16:38:54.067733+00:00",
+  "sport": "football",
+  "ev": "Swansea City — Bolton Wanderers",
+  "market": "Победа Swansea City",
+  "shown": 0.5902,
+  "ext": 0.5917,
+  "odds": 1.69,
+  "iso": "2026-12-08T19:45:00Z",
+  "open_odds": 1.69,
+  "close_odds": 1.69,
+  "match": {
+   "home": "Swansea City",
+   "away": "Bolton Wanderers",
+   "fav": "Swansea City",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Swansea City — Bolton Wanderers|Больше 1.5|2026-12-08",
+  "built": "2026-12-04T16:38:54.067733+00:00",
+  "sport": "football",
+  "ev": "Swansea City — Bolton Wanderers",
+  "market": "Больше 1.5",
+  "shown": 0.7421,
+  "ext": null,
+  "odds": null,
+  "iso": "2026-12-08T19:45:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Swansea City",
+   "away": "Bolton Wanderers",
+   "fav": "Swansea City",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Swansea City — Bolton Wanderers|Больше 2.5|2026-12-08",
+  "built": "2026-12-04T16:38:54.067733+00:00",
+  "sport": "football",
+  "ev": "Swansea City — Bolton Wanderers",
+  "market": "Больше 2.5",
+  "shown": 0.494,
+  "ext": null,
+  "odds": null,
+  "iso": "2026-12-08T19:45:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Swansea City",
+   "away": "Bolton Wanderers",
+   "fav": "Swansea City",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Swansea City — Bolton Wanderers|Больше 3.5|2026-12-08",
+  "built": "2026-12-04T16:38:54.067733+00:00",
+  "sport": "football",
+  "ev": "Swansea City — Bolton Wanderers",
+  "market": "Больше 3.5",
+  "shown": 0.2748,
+  "ext": null,
+  "odds": null,
+  "iso": "2026-12-08T19:45:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Swansea City",
+   "away": "Bolton Wanderers",
+   "fav": "Swansea City",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Swansea City — Bolton Wanderers|Да|2026-12-08",
+  "built": "2026-12-04T16:38:54.067733+00:00",
+  "sport": "football",
+  "ev": "Swansea City — Bolton Wanderers",
+  "market": "Да",
+  "shown": 0.494,
+  "ext": null,
+  "odds": null,
+  "iso": "2026-12-08T19:45:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Swansea City",
+   "away": "Bolton Wanderers",
+   "fav": "Swansea City",
+   "key": "btts"
   },
   "status": "pending",
   "won": null,
