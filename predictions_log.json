@@ -26159,7 +26159,7 @@
   "odds": 1.51,
   "iso": "2026-12-13T03:30:00Z",
   "open_odds": 1.51,
-  "close_odds": 1.52,
+  "close_odds": 1.5,
   "match": {
    "a": "Alex Pereira",
    "b": "Sergey Pavlovich",
@@ -26181,7 +26181,7 @@
   "odds": 1.62,
   "iso": "2026-12-13T04:00:00Z",
   "open_odds": 1.62,
-  "close_odds": 1.67,
+  "close_odds": 1.69,
   "match": {
    "a": "Charles Oliveira",
    "b": "Diego Lopes",
@@ -74456,9 +74456,9 @@
    "fav": "Aston Villa",
    "key": "1x2"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": false,
+  "actual": "Aston Villa 3-3 Crystal Palace"
  },
  {
   "id": "football|Aston Villa — Crystal Palace|Больше 1.5|2026-12-05",
@@ -74478,9 +74478,9 @@
    "fav": "Aston Villa",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": true,
+  "actual": "Aston Villa 3-3 Crystal Palace"
  },
  {
   "id": "football|Aston Villa — Crystal Palace|Больше 2.5|2026-12-05",
@@ -74500,9 +74500,9 @@
    "fav": "Aston Villa",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": true,
+  "actual": "Aston Villa 3-3 Crystal Palace"
  },
  {
   "id": "football|Aston Villa — Crystal Palace|Больше 3.5|2026-12-05",
@@ -74522,9 +74522,9 @@
    "fav": "Aston Villa",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": true,
+  "actual": "Aston Villa 3-3 Crystal Palace"
  },
  {
   "id": "football|Aston Villa — Crystal Palace|Да|2026-12-05",
@@ -74544,9 +74544,9 @@
    "fav": "Aston Villa",
    "key": "btts"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": true,
+  "actual": "Aston Villa 3-3 Crystal Palace"
  },
  {
   "id": "football|Bournemouth — Hull City|Победа Bournemouth|2026-12-05",
@@ -74566,9 +74566,9 @@
    "fav": "Bournemouth",
    "key": "1x2"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": false,
+  "actual": "Bournemouth 0-2 Hull City"
  },
  {
   "id": "football|Bournemouth — Hull City|Больше 1.5|2026-12-05",
@@ -74588,9 +74588,9 @@
    "fav": "Bournemouth",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": true,
+  "actual": "Bournemouth 0-2 Hull City"
  },
  {
   "id": "football|Bournemouth — Hull City|Больше 2.5|2026-12-05",
@@ -74610,9 +74610,9 @@
    "fav": "Bournemouth",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": false,
+  "actual": "Bournemouth 0-2 Hull City"
  },
  {
   "id": "football|Bournemouth — Hull City|Больше 3.5|2026-12-05",
@@ -74632,9 +74632,9 @@
    "fav": "Bournemouth",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": false,
+  "actual": "Bournemouth 0-2 Hull City"
  },
  {
   "id": "football|Bournemouth — Hull City|Да|2026-12-05",
@@ -74654,9 +74654,9 @@
    "fav": "Bournemouth",
    "key": "btts"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": false,
+  "actual": "Bournemouth 0-2 Hull City"
  },
  {
   "id": "football|Manchester United — Coventry City|Победа Manchester United|2026-12-05",
@@ -74676,9 +74676,9 @@
    "fav": "Manchester United",
    "key": "1x2"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": true,
+  "actual": "Manchester United 3-1 Coventry City"
  },
  {
   "id": "football|Manchester United — Coventry City|Больше 1.5|2026-12-05",
@@ -74698,9 +74698,9 @@
    "fav": "Manchester United",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": true,
+  "actual": "Manchester United 3-1 Coventry City"
  },
  {
   "id": "football|Manchester United — Coventry City|Больше 2.5|2026-12-05",
@@ -74720,9 +74720,9 @@
    "fav": "Manchester United",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": true,
+  "actual": "Manchester United 3-1 Coventry City"
  },
  {
   "id": "football|Manchester United — Coventry City|Больше 3.5|2026-12-05",
@@ -74742,9 +74742,9 @@
    "fav": "Manchester United",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": true,
+  "actual": "Manchester United 3-1 Coventry City"
  },
  {
   "id": "football|Manchester United — Coventry City|Да|2026-12-05",
@@ -74764,9 +74764,9 @@
    "fav": "Manchester United",
    "key": "btts"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": true,
+  "actual": "Manchester United 3-1 Coventry City"
  },
  {
   "id": "football|Leeds United — Ipswich Town|Победа Leeds United|2026-12-05",
@@ -74786,9 +74786,9 @@
    "fav": "Leeds United",
    "key": "1x2"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": true,
+  "actual": "Leeds United 2-1 Ipswich Town"
  },
  {
   "id": "football|Leeds United — Ipswich Town|Больше 1.5|2026-12-05",
@@ -74808,9 +74808,9 @@
    "fav": "Leeds United",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": true,
+  "actual": "Leeds United 2-1 Ipswich Town"
  },
  {
   "id": "football|Leeds United — Ipswich Town|Больше 2.5|2026-12-05",
@@ -74830,9 +74830,9 @@
    "fav": "Leeds United",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": true,
+  "actual": "Leeds United 2-1 Ipswich Town"
  },
  {
   "id": "football|Leeds United — Ipswich Town|Больше 3.5|2026-12-05",
@@ -74852,9 +74852,9 @@
    "fav": "Leeds United",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": false,
+  "actual": "Leeds United 2-1 Ipswich Town"
  },
  {
   "id": "football|Leeds United — Ipswich Town|Да|2026-12-05",
@@ -74874,9 +74874,9 @@
    "fav": "Leeds United",
    "key": "btts"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": true,
+  "actual": "Leeds United 2-1 Ipswich Town"
  },
  {
   "id": "football|Charlton Athletic — Birmingham City|Победа Birmingham City|2026-12-05",
@@ -76018,9 +76018,9 @@
    "fav": "Brighton and Hove Albion",
    "key": "1x2"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": false,
+  "actual": "Nottingham Forest 0-0 Brighton and Hove Albion"
  },
  {
   "id": "football|Nottingham Forest — Brighton and Hove Albion|Больше 1.5|2026-12-05",
@@ -76040,9 +76040,9 @@
    "fav": "Brighton and Hove Albion",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": false,
+  "actual": "Nottingham Forest 0-0 Brighton and Hove Albion"
  },
  {
   "id": "football|Nottingham Forest — Brighton and Hove Albion|Больше 2.5|2026-12-05",
@@ -76062,9 +76062,9 @@
    "fav": "Brighton and Hove Albion",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": false,
+  "actual": "Nottingham Forest 0-0 Brighton and Hove Albion"
  },
  {
   "id": "football|Nottingham Forest — Brighton and Hove Albion|Больше 3.5|2026-12-05",
@@ -76084,9 +76084,9 @@
    "fav": "Brighton and Hove Albion",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": false,
+  "actual": "Nottingham Forest 0-0 Brighton and Hove Albion"
  },
  {
   "id": "football|Nottingham Forest — Brighton and Hove Albion|Да|2026-12-05",
@@ -76106,9 +76106,9 @@
    "fav": "Brighton and Hove Albion",
    "key": "btts"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": false,
+  "actual": "Nottingham Forest 0-0 Brighton and Hove Albion"
  },
  {
   "id": "football|Villarreal — Real Sociedad|Победа Villarreal|2026-12-05",
@@ -76942,9 +76942,9 @@
    "fav": "Manchester City",
    "key": "1x2"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": false,
+  "actual": "Brentford 1-1 Manchester City"
  },
  {
   "id": "football|Brentford — Manchester City|Больше 1.5|2026-12-05",
@@ -76964,9 +76964,9 @@
    "fav": "Manchester City",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": true,
+  "actual": "Brentford 1-1 Manchester City"
  },
  {
   "id": "football|Brentford — Manchester City|Больше 2.5|2026-12-05",
@@ -76986,9 +76986,9 @@
    "fav": "Manchester City",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": false,
+  "actual": "Brentford 1-1 Manchester City"
  },
  {
   "id": "football|Brentford — Manchester City|Больше 3.5|2026-12-05",
@@ -77008,9 +77008,9 @@
    "fav": "Manchester City",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": false,
+  "actual": "Brentford 1-1 Manchester City"
  },
  {
   "id": "football|Brentford — Manchester City|Да|2026-12-05",
@@ -77030,9 +77030,9 @@
    "fav": "Manchester City",
    "key": "btts"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": true,
+  "actual": "Brentford 1-1 Manchester City"
  },
  {
   "id": "football|Barcelona — Celta Vigo|Победа Barcelona|2026-12-05",
@@ -77954,9 +77954,9 @@
    "fav": "Everton",
    "key": "1x2"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": false,
+  "actual": "Everton 2-2 Fulham"
  },
  {
   "id": "football|Everton — Fulham|Больше 1.5|2026-12-06",
@@ -77976,9 +77976,9 @@
    "fav": "Everton",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": true,
+  "actual": "Everton 2-2 Fulham"
  },
  {
   "id": "football|Everton — Fulham|Больше 2.5|2026-12-06",
@@ -77998,9 +77998,9 @@
    "fav": "Everton",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": true,
+  "actual": "Everton 2-2 Fulham"
  },
  {
   "id": "football|Everton — Fulham|Больше 3.5|2026-12-06",
@@ -78020,9 +78020,9 @@
    "fav": "Everton",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": true,
+  "actual": "Everton 2-2 Fulham"
  },
  {
   "id": "football|Everton — Fulham|Да|2026-12-06",
@@ -78042,9 +78042,9 @@
    "fav": "Everton",
    "key": "btts"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": true,
+  "actual": "Everton 2-2 Fulham"
  },
  {
   "id": "football|Newcastle United — Sunderland|Победа Newcastle United|2026-12-06",
@@ -78064,9 +78064,9 @@
    "fav": "Newcastle United",
    "key": "1x2"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": false,
+  "actual": "Newcastle United 0-1 Sunderland"
  },
  {
   "id": "football|Newcastle United — Sunderland|Больше 1.5|2026-12-06",
@@ -78086,9 +78086,9 @@
    "fav": "Newcastle United",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": false,
+  "actual": "Newcastle United 0-1 Sunderland"
  },
  {
   "id": "football|Newcastle United — Sunderland|Больше 2.5|2026-12-06",
@@ -78108,9 +78108,9 @@
    "fav": "Newcastle United",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": false,
+  "actual": "Newcastle United 0-1 Sunderland"
  },
  {
   "id": "football|Newcastle United — Sunderland|Больше 3.5|2026-12-06",
@@ -78130,9 +78130,9 @@
    "fav": "Newcastle United",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": false,
+  "actual": "Newcastle United 0-1 Sunderland"
  },
  {
   "id": "football|Newcastle United — Sunderland|Да|2026-12-06",
@@ -78152,9 +78152,9 @@
    "fav": "Newcastle United",
    "key": "btts"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": false,
+  "actual": "Newcastle United 0-1 Sunderland"
  },
  {
   "id": "football|Lazio — Atalanta BC|Победа Lazio|2026-12-06",
@@ -78937,7 +78937,7 @@
   "odds": 1.51,
   "iso": "2026-12-13T02:00:00Z",
   "open_odds": 1.51,
-  "close_odds": 1.49,
+  "close_odds": 1.45,
   "match": {
    "a": "Brandon Moreno",
    "b": "Charles Johnson",
@@ -78959,7 +78959,7 @@
   "odds": 1.35,
   "iso": "2026-12-13T02:00:00Z",
   "open_odds": 1.35,
-  "close_odds": 1.38,
+  "close_odds": 1.37,
   "match": {
    "a": "Ethyn Ewing",
    "b": "Kyler Phillips",
@@ -78981,7 +78981,7 @@
   "odds": 1.46,
   "iso": "2026-12-06T17:00:00Z",
   "open_odds": 1.46,
-  "close_odds": 1.46,
+  "close_odds": 1.48,
   "match": {
    "home": "Juventus",
    "away": "Udinese",
@@ -79025,7 +79025,7 @@
   "odds": 1.86,
   "iso": "2026-12-06T17:00:00Z",
   "open_odds": 1.86,
-  "close_odds": 1.86,
+  "close_odds": 2.19,
   "match": {
    "home": "Juventus",
    "away": "Udinese",
@@ -79091,7 +79091,7 @@
   "odds": 2.48,
   "iso": "2026-12-06T17:30:00Z",
   "open_odds": 2.48,
-  "close_odds": 2.69,
+  "close_odds": 2.85,
   "match": {
    "home": "Getafe",
    "away": "Valencia",
@@ -79113,7 +79113,7 @@
   "odds": 1.6,
   "iso": "2026-12-06T17:30:00Z",
   "open_odds": 1.6,
-  "close_odds": 1.62,
+  "close_odds": 1.67,
   "match": {
    "home": "Getafe",
    "away": "Valencia",
@@ -79201,7 +79201,7 @@
   "odds": 1.23,
   "iso": "2026-12-06T19:45:00Z",
   "open_odds": 1.23,
-  "close_odds": 1.24,
+  "close_odds": 1.31,
   "match": {
    "home": "AC Milan",
    "away": "Parma",
@@ -79245,7 +79245,7 @@
   "odds": null,
   "iso": "2026-12-06T19:45:00Z",
   "open_odds": null,
-  "close_odds": null,
+  "close_odds": 1.66,
   "match": {
    "home": "AC Milan",
    "away": "Parma",
@@ -79311,7 +79311,7 @@
   "odds": 1.98,
   "iso": "2026-12-06T19:45:00Z",
   "open_odds": 1.98,
-  "close_odds": 2.04,
+  "close_odds": 2.08,
   "match": {
    "home": "Marseille",
    "away": "Nice",
@@ -79333,7 +79333,7 @@
   "odds": 1.66,
   "iso": "2026-12-06T20:00:00Z",
   "open_odds": 1.66,
-  "close_odds": 1.66,
+  "close_odds": 1.56,
   "match": {
    "home": "Atlético Madrid",
    "away": "Real Betis",
@@ -79377,7 +79377,7 @@
   "odds": null,
   "iso": "2026-12-06T20:00:00Z",
   "open_odds": null,
-  "close_odds": null,
+  "close_odds": 1.69,
   "match": {
    "home": "Atlético Madrid",
    "away": "Real Betis",
@@ -79443,7 +79443,7 @@
   "odds": 2.28,
   "iso": "2026-12-07T17:30:00Z",
   "open_odds": 2.28,
-  "close_odds": 2.28,
+  "close_odds": 2.26,
   "match": {
    "home": "Venezia",
    "away": "Sassuolo",
@@ -79487,7 +79487,7 @@
   "odds": 1.79,
   "iso": "2026-12-07T17:30:00Z",
   "open_odds": 1.79,
-  "close_odds": 1.79,
+  "close_odds": 1.88,
   "match": {
    "home": "Venezia",
    "away": "Sassuolo",
@@ -79553,7 +79553,7 @@
   "odds": 1.69,
   "iso": "2026-12-07T19:45:00Z",
   "open_odds": 1.69,
-  "close_odds": 1.69,
+  "close_odds": 1.74,
   "match": {
    "home": "Fiorentina",
    "away": "Cagliari",
@@ -79597,7 +79597,7 @@
   "odds": 1.75,
   "iso": "2026-12-07T19:45:00Z",
   "open_odds": 1.75,
-  "close_odds": 1.75,
+  "close_odds": 1.81,
   "match": {
    "home": "Fiorentina",
    "away": "Cagliari",
@@ -79663,7 +79663,7 @@
   "odds": 1.51,
   "iso": "2026-12-07T20:00:00Z",
   "open_odds": 1.51,
-  "close_odds": 1.51,
+  "close_odds": 1.5,
   "match": {
    "home": "Sevilla",
    "away": "Málaga",
@@ -79839,7 +79839,7 @@
   "odds": 1.21,
   "iso": "2026-12-08T17:45:00Z",
   "open_odds": 1.21,
-  "close_odds": 1.21,
+  "close_odds": 1.19,
   "match": {
    "home": "Villarreal",
    "away": "Sabah FK",
@@ -79861,7 +79861,7 @@
   "odds": 2.15,
   "iso": "2026-12-08T19:45:00Z",
   "open_odds": 2.15,
-  "close_odds": 2.15,
+  "close_odds": 2.07,
   "match": {
    "home": "Blackburn Rovers",
    "away": "Norwich City",
@@ -80543,7 +80543,7 @@
   "odds": 1.61,
   "iso": "2026-12-08T20:00:00Z",
   "open_odds": 1.61,
-  "close_odds": 1.61,
+  "close_odds": 1.53,
   "match": {
    "home": "AS Roma",
    "away": "Sporting Lisbon",
@@ -80763,7 +80763,7 @@
   "odds": 1.97,
   "iso": "2026-12-08T20:00:00Z",
   "open_odds": 1.97,
-  "close_odds": 1.97,
+  "close_odds": 2.03,
   "match": {
    "home": "Barcelona",
    "away": "Manchester City",
@@ -81137,7 +81137,7 @@
   "odds": 2.33,
   "iso": "2026-12-08T20:00:00Z",
   "open_odds": 2.33,
-  "close_odds": 2.33,
+  "close_odds": 2.27,
   "match": {
    "home": "West Ham United",
    "away": "Middlesbrough",
@@ -81599,7 +81599,7 @@
   "odds": 2.32,
   "iso": "2026-12-09T19:45:00Z",
   "open_odds": 2.32,
-  "close_odds": 2.32,
+  "close_odds": 2.37,
   "match": {
    "home": "Preston North End",
    "away": "Portsmouth",
@@ -81841,7 +81841,7 @@
   "odds": 2.28,
   "iso": "2026-12-09T20:00:00Z",
   "open_odds": 2.28,
-  "close_odds": 2.28,
+  "close_odds": 2.41,
   "match": {
    "home": "RC Lens",
    "away": "Bodø/Glimt",
@@ -82215,7 +82215,7 @@
   "odds": 1.69,
   "iso": "2026-12-09T20:00:00Z",
   "open_odds": 1.69,
-  "close_odds": 1.69,
+  "close_odds": 1.62,
   "match": {
    "home": "Southampton",
    "away": "Burnley",
@@ -82325,7 +82325,7 @@
   "odds": 1.45,
   "iso": "2026-12-12T23:00:00Z",
   "open_odds": 1.45,
-  "close_odds": 1.45,
+  "close_odds": 1.44,
   "match": {
    "a": "Chase Hooper",
    "b": "Chris Padilla",
@@ -82347,7 +82347,7 @@
   "odds": 1.31,
   "iso": "2026-12-12T23:00:00Z",
   "open_odds": 1.31,
-  "close_odds": 1.31,
+  "close_odds": 1.29,
   "match": {
    "a": "Chris Gutierrez",
    "b": "Cody Haddon",
@@ -82369,7 +82369,7 @@
   "odds": 1.36,
   "iso": "2026-12-13T02:00:00Z",
   "open_odds": 1.36,
-  "close_odds": 1.36,
+  "close_odds": 1.35,
   "match": {
    "a": "Angela Hill",
    "b": "Shanelle Dyer",
@@ -82418,6 +82418,710 @@
    "a": "Junior Tafa",
    "b": "Quentin Pasley",
    "fav": "Quentin Pasley",
+   "key": "ml"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Viking FK — Feyenoord|Победа Viking FK|2026-12-08",
+  "built": "2026-12-06T16:48:53.838032+00:00",
+  "sport": "football",
+  "ev": "Viking FK — Feyenoord",
+  "market": "Победа Viking FK",
+  "shown": 0.3887,
+  "ext": 0.3891,
+  "odds": 2.57,
+  "iso": "2026-12-08T17:45:00Z",
+  "open_odds": 2.57,
+  "close_odds": 2.57,
+  "match": {
+   "home": "Viking FK",
+   "away": "Feyenoord",
+   "fav": "Viking FK",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|AZ Alkmaar — SK Sturm Graz|Победа AZ Alkmaar|2026-12-10",
+  "built": "2026-12-06T16:48:53.838032+00:00",
+  "sport": "football",
+  "ev": "AZ Alkmaar — SK Sturm Graz",
+  "market": "Победа AZ Alkmaar",
+  "shown": 0.698,
+  "ext": 0.6993,
+  "odds": 1.43,
+  "iso": "2026-12-10T17:45:00Z",
+  "open_odds": 1.43,
+  "close_odds": 1.43,
+  "match": {
+   "home": "AZ Alkmaar",
+   "away": "SK Sturm Graz",
+   "fav": "AZ Alkmaar",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Anderlecht — TSG Hoffenheim|Победа TSG Hoffenheim|2026-12-10",
+  "built": "2026-12-06T16:48:53.838032+00:00",
+  "sport": "football",
+  "ev": "Anderlecht — TSG Hoffenheim",
+  "market": "Победа TSG Hoffenheim",
+  "shown": 0.3839,
+  "ext": 0.3846,
+  "odds": 2.6,
+  "iso": "2026-12-10T17:45:00Z",
+  "open_odds": 2.6,
+  "close_odds": 2.6,
+  "match": {
+   "home": "Anderlecht",
+   "away": "TSG Hoffenheim",
+   "fav": "TSG Hoffenheim",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Marseille — Celta Vigo|Победа Marseille|2026-12-10",
+  "built": "2026-12-06T16:48:53.838032+00:00",
+  "sport": "football",
+  "ev": "Marseille — Celta Vigo",
+  "market": "Победа Marseille",
+  "shown": 0.4141,
+  "ext": 0.4149,
+  "odds": 2.41,
+  "iso": "2026-12-10T17:45:00Z",
+  "open_odds": 2.41,
+  "close_odds": 2.41,
+  "match": {
+   "home": "Marseille",
+   "away": "Celta Vigo",
+   "fav": "Marseille",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Omonoia FC — Celtic|Победа Celtic|2026-12-10",
+  "built": "2026-12-06T16:48:53.838032+00:00",
+  "sport": "football",
+  "ev": "Omonoia FC — Celtic",
+  "market": "Победа Celtic",
+  "shown": 0.4476,
+  "ext": 0.4484,
+  "odds": 2.23,
+  "iso": "2026-12-10T17:45:00Z",
+  "open_odds": 2.23,
+  "close_odds": 2.23,
+  "match": {
+   "home": "Omonoia FC",
+   "away": "Celtic",
+   "fav": "Celtic",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Jagiellonia Białystok — Crystal Palace|Победа Crystal Palace|2026-12-10",
+  "built": "2026-12-06T16:48:53.838032+00:00",
+  "sport": "football",
+  "ev": "Jagiellonia Białystok — Crystal Palace",
+  "market": "Победа Crystal Palace",
+  "shown": 0.5941,
+  "ext": 0.5952,
+  "odds": 1.68,
+  "iso": "2026-12-10T17:45:00Z",
+  "open_odds": 1.68,
+  "close_odds": 1.68,
+  "match": {
+   "home": "Jagiellonia Białystok",
+   "away": "Crystal Palace",
+   "fav": "Crystal Palace",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Rennes — Dinamo Zagreb|Победа Rennes|2026-12-10",
+  "built": "2026-12-06T16:48:53.838032+00:00",
+  "sport": "football",
+  "ev": "Rennes — Dinamo Zagreb",
+  "market": "Победа Rennes",
+  "shown": 0.5485,
+  "ext": 0.5495,
+  "odds": 1.82,
+  "iso": "2026-12-10T17:45:00Z",
+  "open_odds": 1.82,
+  "close_odds": 1.82,
+  "match": {
+   "home": "Rennes",
+   "away": "Dinamo Zagreb",
+   "fav": "Rennes",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|FC Ararat-Armenia — NEC Nijmegen|Победа NEC Nijmegen|2026-12-10",
+  "built": "2026-12-06T16:48:53.838032+00:00",
+  "sport": "football",
+  "ev": "FC Ararat-Armenia — NEC Nijmegen",
+  "market": "Победа NEC Nijmegen",
+  "shown": 0.713,
+  "ext": 0.7143,
+  "odds": 1.4,
+  "iso": "2026-12-10T17:45:00Z",
+  "open_odds": 1.4,
+  "close_odds": 1.4,
+  "match": {
+   "home": "FC Ararat-Armenia",
+   "away": "NEC Nijmegen",
+   "fav": "NEC Nijmegen",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Hapoel Be'er Sheva — Juventus|Победа Juventus|2026-12-10",
+  "built": "2026-12-06T16:48:53.838032+00:00",
+  "sport": "football",
+  "ev": "Hapoel Be'er Sheva — Juventus",
+  "market": "Победа Juventus",
+  "shown": 0.7505,
+  "ext": 0.7519,
+  "odds": 1.33,
+  "iso": "2026-12-10T17:45:00Z",
+  "open_odds": 1.33,
+  "close_odds": 1.33,
+  "match": {
+   "home": "Hapoel Be'er Sheva",
+   "away": "Juventus",
+   "fav": "Juventus",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|NK Celje — Olympiakos Piraeus|Победа Olympiakos Piraeus|2026-12-10",
+  "built": "2026-12-06T16:48:53.838032+00:00",
+  "sport": "football",
+  "ev": "NK Celje — Olympiakos Piraeus",
+  "market": "Победа Olympiakos Piraeus",
+  "shown": 0.6277,
+  "ext": 0.6289,
+  "odds": 1.59,
+  "iso": "2026-12-10T17:45:00Z",
+  "open_odds": 1.59,
+  "close_odds": 1.59,
+  "match": {
+   "home": "NK Celje",
+   "away": "Olympiakos Piraeus",
+   "fav": "Olympiakos Piraeus",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|AC Milan — Sunderland|Победа AC Milan|2026-12-10",
+  "built": "2026-12-06T16:48:53.838032+00:00",
+  "sport": "football",
+  "ev": "AC Milan — Sunderland",
+  "market": "Победа AC Milan",
+  "shown": 0.5495,
+  "ext": 0.5495,
+  "odds": 1.82,
+  "iso": "2026-12-10T20:00:00Z",
+  "open_odds": 1.82,
+  "close_odds": 1.82,
+  "match": {
+   "home": "AC Milan",
+   "away": "Sunderland",
+   "fav": "AC Milan",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|AC Milan — Sunderland|Больше 1.5|2026-12-10",
+  "built": "2026-12-06T16:48:53.838032+00:00",
+  "sport": "football",
+  "ev": "AC Milan — Sunderland",
+  "market": "Больше 1.5",
+  "shown": 0.7806,
+  "ext": null,
+  "odds": null,
+  "iso": "2026-12-10T20:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "AC Milan",
+   "away": "Sunderland",
+   "fav": "AC Milan",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|AC Milan — Sunderland|Больше 2.5|2026-12-10",
+  "built": "2026-12-06T16:48:53.838032+00:00",
+  "sport": "football",
+  "ev": "AC Milan — Sunderland",
+  "market": "Больше 2.5",
+  "shown": 0.5471,
+  "ext": null,
+  "odds": null,
+  "iso": "2026-12-10T20:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "AC Milan",
+   "away": "Sunderland",
+   "fav": "AC Milan",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|AC Milan — Sunderland|Больше 3.5|2026-12-10",
+  "built": "2026-12-06T16:48:53.838032+00:00",
+  "sport": "football",
+  "ev": "AC Milan — Sunderland",
+  "market": "Больше 3.5",
+  "shown": 0.3237,
+  "ext": null,
+  "odds": null,
+  "iso": "2026-12-10T20:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "AC Milan",
+   "away": "Sunderland",
+   "fav": "AC Milan",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|AC Milan — Sunderland|Да|2026-12-10",
+  "built": "2026-12-06T16:48:53.838032+00:00",
+  "sport": "football",
+  "ev": "AC Milan — Sunderland",
+  "market": "Да",
+  "shown": 0.5464,
+  "ext": null,
+  "odds": null,
+  "iso": "2026-12-10T20:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "AC Milan",
+   "away": "Sunderland",
+   "fav": "AC Milan",
+   "key": "btts"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Bayer Leverkusen — Besiktas JK|Победа Bayer Leverkusen|2026-12-10",
+  "built": "2026-12-06T16:48:53.838032+00:00",
+  "sport": "football",
+  "ev": "Bayer Leverkusen — Besiktas JK",
+  "market": "Победа Bayer Leverkusen",
+  "shown": 0.6317,
+  "ext": 0.6329,
+  "odds": 1.58,
+  "iso": "2026-12-10T20:00:00Z",
+  "open_odds": 1.58,
+  "close_odds": 1.58,
+  "match": {
+   "home": "Bayer Leverkusen",
+   "away": "Besiktas JK",
+   "fav": "Bayer Leverkusen",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Benfica — OFI Crete|Победа Benfica|2026-12-10",
+  "built": "2026-12-06T16:48:53.838032+00:00",
+  "sport": "football",
+  "ev": "Benfica — OFI Crete",
+  "market": "Победа Benfica",
+  "shown": 0.8755,
+  "ext": 0.8772,
+  "odds": 1.14,
+  "iso": "2026-12-10T20:00:00Z",
+  "open_odds": 1.14,
+  "close_odds": 1.14,
+  "match": {
+   "home": "Benfica",
+   "away": "OFI Crete",
+   "fav": "Benfica",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Bournemouth — Viktoria Plzeň|Победа Bournemouth|2026-12-10",
+  "built": "2026-12-06T16:48:53.838032+00:00",
+  "sport": "football",
+  "ev": "Bournemouth — Viktoria Plzeň",
+  "market": "Победа Bournemouth",
+  "shown": 0.8249,
+  "ext": 0.8264,
+  "odds": 1.21,
+  "iso": "2026-12-10T20:00:00Z",
+  "open_odds": 1.21,
+  "close_odds": 1.21,
+  "match": {
+   "home": "Bournemouth",
+   "away": "Viktoria Plzeň",
+   "fav": "Bournemouth",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Lech Poznań — Ferencváros TC|Победа Ferencváros TC|2026-12-10",
+  "built": "2026-12-06T16:48:53.838032+00:00",
+  "sport": "football",
+  "ev": "Lech Poznań — Ferencváros TC",
+  "market": "Победа Ferencváros TC",
+  "shown": 0.3795,
+  "ext": 0.3802,
+  "odds": 2.63,
+  "iso": "2026-12-10T20:00:00Z",
+  "open_odds": 2.63,
+  "close_odds": 2.63,
+  "match": {
+   "home": "Lech Poznań",
+   "away": "Ferencváros TC",
+   "fav": "Ferencváros TC",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|PFC Levski Sofia — Lillestrom|Победа PFC Levski Sofia|2026-12-10",
+  "built": "2026-12-06T16:48:53.838032+00:00",
+  "sport": "football",
+  "ev": "PFC Levski Sofia — Lillestrom",
+  "market": "Победа PFC Levski Sofia",
+  "shown": 0.5704,
+  "ext": 0.5714,
+  "odds": 1.75,
+  "iso": "2026-12-10T20:00:00Z",
+  "open_odds": 1.75,
+  "close_odds": 1.75,
+  "match": {
+   "home": "PFC Levski Sofia",
+   "away": "Lillestrom",
+   "fav": "PFC Levski Sofia",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Lyon — Union Saint-Gilloise|Победа Lyon|2026-12-10",
+  "built": "2026-12-06T16:48:53.838032+00:00",
+  "sport": "football",
+  "ev": "Lyon — Union Saint-Gilloise",
+  "market": "Победа Lyon",
+  "shown": 0.4517,
+  "ext": 0.4525,
+  "odds": 2.21,
+  "iso": "2026-12-10T20:00:00Z",
+  "open_odds": 2.21,
+  "close_odds": 2.21,
+  "match": {
+   "home": "Lyon",
+   "away": "Union Saint-Gilloise",
+   "fav": "Lyon",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Real Sociedad — Torreense|Победа Real Sociedad|2026-12-10",
+  "built": "2026-12-06T16:48:53.838032+00:00",
+  "sport": "football",
+  "ev": "Real Sociedad — Torreense",
+  "market": "Победа Real Sociedad",
+  "shown": 0.7713,
+  "ext": 0.7937,
+  "odds": 1.26,
+  "iso": "2026-12-10T20:00:00Z",
+  "open_odds": 1.26,
+  "close_odds": 1.26,
+  "match": {
+   "home": "Real Sociedad",
+   "away": "Torreense",
+   "fav": "Real Sociedad",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Real Sociedad — Torreense|Больше 1.5|2026-12-10",
+  "built": "2026-12-06T16:48:53.838032+00:00",
+  "sport": "football",
+  "ev": "Real Sociedad — Torreense",
+  "market": "Больше 1.5",
+  "shown": 0.7248,
+  "ext": null,
+  "odds": null,
+  "iso": "2026-12-10T20:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Real Sociedad",
+   "away": "Torreense",
+   "fav": "Real Sociedad",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Real Sociedad — Torreense|Больше 2.5|2026-12-10",
+  "built": "2026-12-06T16:48:53.838032+00:00",
+  "sport": "football",
+  "ev": "Real Sociedad — Torreense",
+  "market": "Больше 2.5",
+  "shown": 0.4715,
+  "ext": null,
+  "odds": null,
+  "iso": "2026-12-10T20:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Real Sociedad",
+   "away": "Torreense",
+   "fav": "Real Sociedad",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Real Sociedad — Torreense|Больше 3.5|2026-12-10",
+  "built": "2026-12-06T16:48:53.838032+00:00",
+  "sport": "football",
+  "ev": "Real Sociedad — Torreense",
+  "market": "Больше 3.5",
+  "shown": 0.2554,
+  "ext": null,
+  "odds": null,
+  "iso": "2026-12-10T20:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Real Sociedad",
+   "away": "Torreense",
+   "fav": "Real Sociedad",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Real Sociedad — Torreense|Да|2026-12-10",
+  "built": "2026-12-06T16:48:53.838032+00:00",
+  "sport": "football",
+  "ev": "Real Sociedad — Torreense",
+  "market": "Да",
+  "shown": 0.5177,
+  "ext": null,
+  "odds": null,
+  "iso": "2026-12-10T20:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Real Sociedad",
+   "away": "Torreense",
+   "fav": "Real Sociedad",
+   "key": "btts"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Salzburg — Sparta Prague|Победа Salzburg|2026-12-10",
+  "built": "2026-12-06T16:48:53.838032+00:00",
+  "sport": "football",
+  "ev": "Salzburg — Sparta Prague",
+  "market": "Победа Salzburg",
+  "shown": 0.4991,
+  "ext": 0.5,
+  "odds": 2.0,
+  "iso": "2026-12-10T20:00:00Z",
+  "open_odds": 2.0,
+  "close_odds": 2.0,
+  "match": {
+   "home": "Salzburg",
+   "away": "Sparta Prague",
+   "fav": "Salzburg",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "mma|Nilson Rojas — Roque Conceicao|Победа: Roque Conceicao|2026-12-12",
+  "built": "2026-12-06T16:48:53.838032+00:00",
+  "sport": "mma",
+  "ev": "Nilson Rojas — Roque Conceicao",
+  "market": "Победа: Roque Conceicao",
+  "shown": 0.6729,
+  "ext": 0.6729,
+  "odds": 1.41,
+  "iso": "2026-12-12T22:15:00Z",
+  "open_odds": 1.41,
+  "close_odds": 1.41,
+  "match": {
+   "a": "Nilson Rojas",
+   "b": "Roque Conceicao",
+   "fav": "Roque Conceicao",
+   "key": "ml"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "mma|Jacqueline Cavalcanti — Michelle Montague|Победа: Michelle Montague|2026-12-12",
+  "built": "2026-12-06T16:48:53.838032+00:00",
+  "sport": "mma",
+  "ev": "Jacqueline Cavalcanti — Michelle Montague",
+  "market": "Победа: Michelle Montague",
+  "shown": 0.5795,
+  "ext": 0.5795,
+  "odds": 1.64,
+  "iso": "2026-12-12T22:45:00Z",
+  "open_odds": 1.64,
+  "close_odds": 1.64,
+  "match": {
+   "a": "Jacqueline Cavalcanti",
+   "b": "Michelle Montague",
+   "fav": "Michelle Montague",
+   "key": "ml"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "mma|Junior Tafa — Quentin Pasley|Победа: Quentin Pasley|2026-12-12",
+  "built": "2026-12-06T16:48:53.838032+00:00",
+  "sport": "mma",
+  "ev": "Junior Tafa — Quentin Pasley",
+  "market": "Победа: Quentin Pasley",
+  "shown": 0.749,
+  "ext": 0.749,
+  "odds": 1.27,
+  "iso": "2026-12-12T23:15:00Z",
+  "open_odds": 1.27,
+  "close_odds": 1.27,
+  "match": {
+   "a": "Junior Tafa",
+   "b": "Quentin Pasley",
+   "fav": "Quentin Pasley",
+   "key": "ml"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "mma|Jared Gordon — King Green|Победа: King Green|2026-12-13",
+  "built": "2026-12-06T16:48:53.838032+00:00",
+  "sport": "mma",
+  "ev": "Jared Gordon — King Green",
+  "market": "Победа: King Green",
+  "shown": 0.6603,
+  "ext": 0.6875,
+  "odds": 1.4,
+  "iso": "2026-12-13T02:00:00Z",
+  "open_odds": 1.4,
+  "close_odds": 1.4,
+  "match": {
+   "a": "Jared Gordon",
+   "b": "King Green",
+   "fav": "King Green",
+   "key": "ml"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "mma|John Yannis — Malcolm Wellmaker|Победа: Malcolm Wellmaker|2026-12-13",
+  "built": "2026-12-06T16:48:53.838032+00:00",
+  "sport": "mma",
+  "ev": "John Yannis — Malcolm Wellmaker",
+  "market": "Победа: Malcolm Wellmaker",
+  "shown": 0.5826,
+  "ext": 0.622,
+  "odds": 1.55,
+  "iso": "2026-12-13T02:00:00Z",
+  "open_odds": 1.55,
+  "close_odds": 1.55,
+  "match": {
+   "a": "John Yannis",
+   "b": "Malcolm Wellmaker",
+   "fav": "Malcolm Wellmaker",
    "key": "ml"
   },
   "status": "pending",
