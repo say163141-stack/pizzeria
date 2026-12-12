@@ -1,5 +1,5 @@
 {
- "updated": "12.12.2026 01:09 UTC",
+ "updated": "12.12.2026 23:41 UTC",
  "book": "1xBet",
  "football": [
   {
@@ -67,90 +67,6 @@
   },
   {
    "sport": "football",
-   "ev": "Manchester City — Chelsea",
-   "when": "2026-12-12 17:30",
-   "iso": "2026-12-12T17:30:00Z",
-   "league": "АПЛ",
-   "market": "Больше 3.5",
-   "grp": "Тотал",
-   "our": 51,
-   "odds": 2.17,
-   "val": 11,
-   "stake": 1.05,
-   "homeOut": 0,
-   "awayOut": 0,
-   "adj": 0.783,
-   "homeKey": [],
-   "awayKey": [],
-   "midweek": false,
-   "coinflip": false,
-   "caution": false
-  },
-  {
-   "sport": "football",
-   "ev": "SC Paderborn — Elversberg",
-   "when": "2026-12-12 14:30",
-   "iso": "2026-12-12T14:30:00Z",
-   "league": "Бундеслига",
-   "market": "Меньше 3.5",
-   "grp": "Тотал",
-   "our": 64,
-   "odds": 1.72,
-   "val": 10,
-   "stake": 1.5,
-   "homeOut": 0,
-   "awayOut": 0,
-   "adj": 0.307,
-   "homeKey": [],
-   "awayKey": [],
-   "midweek": false,
-   "coinflip": false,
-   "caution": false
-  },
-  {
-   "sport": "football",
-   "ev": "VfB Stuttgart — Union Berlin",
-   "when": "2026-12-12 14:30",
-   "iso": "2026-12-12T14:30:00Z",
-   "league": "Бундеслига",
-   "market": "Больше 3.5",
-   "grp": "Тотал",
-   "our": 54,
-   "odds": 2.03,
-   "val": 10,
-   "stake": 1.15,
-   "homeOut": 0,
-   "awayOut": 0,
-   "adj": 0.816,
-   "homeKey": [],
-   "awayKey": [],
-   "midweek": false,
-   "coinflip": false,
-   "caution": false
-  },
-  {
-   "sport": "football",
-   "ev": "Real Betis — Real Racing Club de Santander",
-   "when": "2026-12-12 20:00",
-   "iso": "2026-12-12T20:00:00Z",
-   "league": "Ла Лига",
-   "market": "Меньше 3.5",
-   "grp": "Тотал",
-   "our": 49,
-   "odds": 2.21,
-   "val": 8,
-   "stake": 0.78,
-   "homeOut": 0,
-   "awayOut": 0,
-   "adj": 0.676,
-   "homeKey": [],
-   "awayKey": [],
-   "midweek": false,
-   "coinflip": false,
-   "caution": false
-  },
-  {
-   "sport": "football",
    "ev": "Inter Milan — Torino",
    "when": "2026-12-13 14:00",
    "iso": "2026-12-13T14:00:00Z",
@@ -164,48 +80,6 @@
    "homeOut": 0,
    "awayOut": 0,
    "adj": 0.636,
-   "homeKey": [],
-   "awayKey": [],
-   "midweek": false,
-   "coinflip": false,
-   "caution": false
-  },
-  {
-   "sport": "football",
-   "ev": "Fulham — Brentford",
-   "when": "2026-12-12 15:00",
-   "iso": "2026-12-12T15:00:00Z",
-   "league": "АПЛ",
-   "market": "Меньше 2.5",
-   "grp": "Тотал",
-   "our": 52,
-   "odds": 2.07,
-   "val": 7,
-   "stake": 0.86,
-   "homeOut": 0,
-   "awayOut": 0,
-   "adj": 0.442,
-   "homeKey": [],
-   "awayKey": [],
-   "midweek": false,
-   "coinflip": false,
-   "caution": false
-  },
-  {
-   "sport": "football",
-   "ev": "Lecce — Sassuolo",
-   "when": "2026-12-12 17:00",
-   "iso": "2026-12-12T17:00:00Z",
-   "league": "Серия A",
-   "market": "Меньше 2.5",
-   "grp": "Тотал",
-   "our": 51,
-   "odds": 2.11,
-   "val": 7,
-   "stake": 0.81,
-   "homeOut": 0,
-   "awayOut": 0,
-   "adj": 0.327,
    "homeKey": [],
    "awayKey": [],
    "midweek": false,
@@ -229,29 +103,6 @@
    "adj": 0.638,
    "homeKey": [],
    "awayKey": [],
-   "midweek": false,
-   "coinflip": false,
-   "caution": false
-  },
-  {
-   "sport": "football",
-   "ev": "Liverpool — Leeds United",
-   "when": "2026-12-12 15:00",
-   "iso": "2026-12-12T15:00:00Z",
-   "league": "АПЛ",
-   "market": "Меньше 2.5",
-   "grp": "Тотал",
-   "our": 49,
-   "odds": 2.15,
-   "val": 6,
-   "stake": 0.54,
-   "homeOut": 0,
-   "awayOut": 1,
-   "adj": 0.48,
-   "homeKey": [],
-   "awayKey": [
-    "Brenden Aaronson (F/M, Foot)"
-   ],
    "midweek": false,
    "coinflip": false,
    "caution": false
@@ -321,27 +172,6 @@
   },
   {
    "sport": "football",
-   "ev": "Ipswich Town — Newcastle United",
-   "when": "2026-12-12 15:00",
-   "iso": "2026-12-12T15:00:00Z",
-   "league": "АПЛ",
-   "market": "Больше 2.5",
-   "grp": "Тотал",
-   "our": 60,
-   "odds": 1.75,
-   "val": 5,
-   "stake": 0.95,
-   "homeOut": 0,
-   "awayOut": 0,
-   "adj": 0.347,
-   "homeKey": [],
-   "awayKey": [],
-   "midweek": false,
-   "coinflip": false,
-   "caution": false
-  },
-  {
-   "sport": "football",
    "ev": "Sunderland — Nottingham Forest",
    "when": "2026-12-13 14:00",
    "iso": "2026-12-13T14:00:00Z",
@@ -384,27 +214,6 @@
   },
   {
    "sport": "football",
-   "ev": "Borussia Monchengladbach — Eintracht Frankfurt",
-   "when": "2026-12-12 17:30",
-   "iso": "2026-12-12T17:30:00Z",
-   "league": "Бундеслига",
-   "market": "Больше 3.5",
-   "grp": "Тотал",
-   "our": 52,
-   "odds": 2.0,
-   "val": 4,
-   "stake": 0.5,
-   "homeOut": 0,
-   "awayOut": 0,
-   "adj": 0.431,
-   "homeKey": [],
-   "awayKey": [],
-   "midweek": false,
-   "coinflip": false,
-   "caution": false
-  },
-  {
-   "sport": "football",
    "ev": "Hull City — Tottenham Hotspur",
    "when": "2026-12-14 20:00",
    "iso": "2026-12-14T20:00:00Z",
@@ -426,27 +235,6 @@
   },
   {
    "sport": "football",
-   "ev": "Villarreal — Rayo Vallecano",
-   "when": "2026-12-12 15:15",
-   "iso": "2026-12-12T15:15:00Z",
-   "league": "Ла Лига",
-   "market": "Больше 3.5",
-   "grp": "Тотал",
-   "our": 43,
-   "odds": 2.38,
-   "val": 3,
-   "stake": 0.18,
-   "homeOut": 0,
-   "awayOut": 0,
-   "adj": 0.539,
-   "homeKey": [],
-   "awayKey": [],
-   "midweek": false,
-   "coinflip": false,
-   "caution": false
-  },
-  {
-   "sport": "football",
    "ev": "Napoli — AC Milan",
    "when": "2026-12-13 19:45",
    "iso": "2026-12-13T19:45:00Z",
@@ -454,96 +242,12 @@
    "market": "Меньше 2.5",
    "grp": "Тотал",
    "our": 50,
-   "odds": 2.08,
+   "odds": 2.07,
    "val": 3,
-   "stake": 0.45,
+   "stake": 0.4,
    "homeOut": 0,
    "awayOut": 0,
    "adj": 0.478,
-   "homeKey": [],
-   "awayKey": [],
-   "midweek": false,
-   "coinflip": false,
-   "caution": false
-  },
-  {
-   "sport": "football",
-   "ev": "Cagliari — Venezia",
-   "when": "2026-12-12 14:00",
-   "iso": "2026-12-12T14:00:00Z",
-   "league": "Серия A",
-   "market": "Больше 2.5",
-   "grp": "Тотал",
-   "our": 47,
-   "odds": 2.16,
-   "val": 2,
-   "stake": 0.15,
-   "homeOut": 0,
-   "awayOut": 0,
-   "adj": 0.195,
-   "homeKey": [],
-   "awayKey": [],
-   "midweek": false,
-   "coinflip": false,
-   "caution": false
-  },
-  {
-   "sport": "football",
-   "ev": "1. FC Köln — RB Leipzig",
-   "when": "2026-12-12 14:30",
-   "iso": "2026-12-12T14:30:00Z",
-   "league": "Бундеслига",
-   "market": "Меньше 3.5",
-   "grp": "Тотал",
-   "our": 53,
-   "odds": 1.93,
-   "val": 2,
-   "stake": 0.32,
-   "homeOut": 0,
-   "awayOut": 0,
-   "adj": 0.516,
-   "homeKey": [],
-   "awayKey": [],
-   "midweek": false,
-   "coinflip": false,
-   "caution": false
-  },
-  {
-   "sport": "football",
-   "ev": "Borussia Dortmund — Augsburg",
-   "when": "2026-12-12 14:30",
-   "iso": "2026-12-12T14:30:00Z",
-   "league": "Бундеслига",
-   "market": "Победа Borussia Dortmund",
-   "grp": "Исход",
-   "our": 64,
-   "odds": 1.59,
-   "val": 2,
-   "stake": 0.47,
-   "homeOut": 0,
-   "awayOut": 0,
-   "adj": 0.734,
-   "homeKey": [],
-   "awayKey": [],
-   "midweek": false,
-   "coinflip": false,
-   "caution": false
-  },
-  {
-   "sport": "football",
-   "ev": "Como — Bologna",
-   "when": "2026-12-12 19:45",
-   "iso": "2026-12-12T19:45:00Z",
-   "league": "Серия A",
-   "market": "Победа Como",
-   "grp": "Исход",
-   "our": 63,
-   "odds": 1.62,
-   "val": 2,
-   "stake": 0.51,
-   "homeOut": 0,
-   "awayOut": 0,
-   "adj": 0.695,
    "homeKey": [],
    "awayKey": [],
    "midweek": false,
@@ -559,9 +263,9 @@
    "market": "Меньше 2.5",
    "grp": "Тотал",
    "our": 43,
-   "odds": 2.36,
+   "odds": 2.38,
    "val": 2,
-   "stake": 0.12,
+   "stake": 0.18,
    "homeOut": 0,
    "awayOut": 0,
    "adj": 0.341,
@@ -594,19 +298,19 @@
   },
   {
    "sport": "football",
-   "ev": "West Ham United — Bristol City",
-   "when": "2026-12-12 15:00",
-   "iso": "2026-12-12T15:00:00Z",
-   "league": "Чемпионшип",
-   "market": "Победа West Ham United",
-   "grp": "Исход",
-   "our": 70,
-   "odds": 1.44,
+   "ev": "Atlético Madrid — Valencia",
+   "when": "2026-12-13 13:00",
+   "iso": "2026-12-13T13:00:00Z",
+   "league": "Ла Лига",
+   "market": "Меньше 2.5",
+   "grp": "Тотал",
+   "our": 44,
+   "odds": 2.28,
    "val": 1,
-   "stake": 0.32,
+   "stake": 0.03,
    "homeOut": 0,
    "awayOut": 0,
-   "adj": 0.728,
+   "adj": 0.667,
    "homeKey": [],
    "awayKey": [],
    "midweek": false,
@@ -659,4700 +363,6 @@
  "football_pool": [
   {
    "sport": "football",
-   "ev": "Preston North End — Middlesbrough",
-   "when": "2026-12-12 12:30",
-   "iso": "2026-12-12T12:30:00Z",
-   "league": "Чемпионшип",
-   "fav": "Middlesbrough",
-   "modeled": true,
-   "topscore": "1–2",
-   "markets": [
-    {
-     "grp": "Исход",
-     "name": "Победа Preston North End",
-     "our": 21,
-     "odds": 6.12,
-     "val": 3
-    },
-    {
-     "grp": "Исход",
-     "name": "Ничья",
-     "our": 21,
-     "odds": 4.6,
-     "val": 0
-    },
-    {
-     "grp": "Исход",
-     "name": "Победа Middlesbrough",
-     "our": 58,
-     "odds": 1.45,
-     "val": -2
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "Preston North End не проиграет (1X)",
-     "our": 42,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "Middlesbrough не проиграет (X2)",
-     "our": 79,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "без ничьей (12)",
-     "our": 79,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 1.5",
-     "our": 83,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 1.5",
-     "our": 17,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 2.5",
-     "our": 62,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 2.5",
-     "our": 38,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 3.5",
-     "our": 39,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 3.5",
-     "our": 61,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Обе забьют",
-     "name": "Да",
-     "our": 59,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Обе забьют",
-     "name": "Нет",
-     "our": 41,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "1–2",
-     "our": 10,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "1–1",
-     "our": 10,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "0–2",
-     "our": 9,
-     "odds": null,
-     "val": null
-    }
-   ],
-   "safe": {
-    "name": "Preston North End не проиграет (1X)",
-    "grp": "Двойной шанс",
-    "our": 42,
-    "odds": null
-   },
-   "bestval": null
-  },
-  {
-   "sport": "football",
-   "ev": "Queens Park Rangers — Watford",
-   "when": "2026-12-12 12:30",
-   "iso": "2026-12-12T12:30:00Z",
-   "league": "Чемпионшип",
-   "fav": "Queens Park Rangers",
-   "modeled": true,
-   "topscore": "1–0",
-   "markets": [
-    {
-     "grp": "Исход",
-     "name": "Победа Queens Park Rangers",
-     "our": 57,
-     "odds": 1.5,
-     "val": -2
-    },
-    {
-     "grp": "Исход",
-     "name": "Ничья",
-     "our": 24,
-     "odds": 4.3,
-     "val": 1
-    },
-    {
-     "grp": "Исход",
-     "name": "Победа Watford",
-     "our": 18,
-     "odds": 5.87,
-     "val": 1
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "Queens Park Rangers не проиграет (1X)",
-     "our": 82,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "Watford не проиграет (X2)",
-     "our": 43,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "без ничьей (12)",
-     "our": 76,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 1.5",
-     "our": 71,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 1.5",
-     "our": 29,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 2.5",
-     "our": 45,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 2.5",
-     "our": 55,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 3.5",
-     "our": 24,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 3.5",
-     "our": 76,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Обе забьют",
-     "name": "Да",
-     "our": 45,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Обе забьют",
-     "name": "Нет",
-     "our": 55,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "1–0",
-     "our": 14,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "2–0",
-     "our": 12,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "1–1",
-     "our": 11,
-     "odds": null,
-     "val": null
-    }
-   ],
-   "safe": {
-    "name": "Queens Park Rangers не проиграет (1X)",
-    "grp": "Двойной шанс",
-    "our": 82,
-    "odds": null
-   },
-   "bestval": null
-  },
-  {
-   "sport": "football",
-   "ev": "Stoke City — West Bromwich Albion",
-   "when": "2026-12-12 12:30",
-   "iso": "2026-12-12T12:30:00Z",
-   "league": "Чемпионшип",
-   "fav": "West Bromwich Albion",
-   "modeled": true,
-   "topscore": "1–1",
-   "markets": [
-    {
-     "grp": "Исход",
-     "name": "Победа Stoke City",
-     "our": 38,
-     "odds": 2.81,
-     "val": 1
-    },
-    {
-     "grp": "Исход",
-     "name": "Ничья",
-     "our": 29,
-     "odds": 3.24,
-     "val": -1
-    },
-    {
-     "grp": "Исход",
-     "name": "Победа West Bromwich Albion",
-     "our": 33,
-     "odds": 2.44,
-     "val": -2
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "Stoke City не проиграет (1X)",
-     "our": 67,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "West Bromwich Albion не проиграет (X2)",
-     "our": 62,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "без ничьей (12)",
-     "our": 71,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 1.5",
-     "our": 65,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 1.5",
-     "our": 35,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 2.5",
-     "our": 38,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 2.5",
-     "our": 62,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 3.5",
-     "our": 18,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 3.5",
-     "our": 82,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Обе забьют",
-     "name": "Да",
-     "our": 45,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Обе забьют",
-     "name": "Нет",
-     "our": 55,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "1–1",
-     "our": 13,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "1–0",
-     "our": 13,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "0–1",
-     "our": 11,
-     "odds": null,
-     "val": null
-    }
-   ],
-   "safe": {
-    "name": "Stoke City не проиграет (1X)",
-    "grp": "Двойной шанс",
-    "our": 67,
-    "odds": null
-   },
-   "bestval": null
-  },
-  {
-   "sport": "football",
-   "ev": "Levante — Alavés",
-   "when": "2026-12-12 13:00",
-   "iso": "2026-12-12T13:00:00Z",
-   "league": "Ла Лига",
-   "fav": "Alavés",
-   "modeled": false,
-   "topscore": null,
-   "markets": [
-    {
-     "grp": "Исход",
-     "name": "Победа Levante",
-     "our": 35,
-     "odds": 2.81,
-     "val": 0
-    },
-    {
-     "grp": "Исход",
-     "name": "Ничья",
-     "our": 28,
-     "odds": 3.5,
-     "val": 0
-    },
-    {
-     "grp": "Исход",
-     "name": "Победа Alavés",
-     "our": 37,
-     "odds": 2.68,
-     "val": 0
-    }
-   ],
-   "safe": null,
-   "bestval": null
-  },
-  {
-   "sport": "football",
-   "ev": "Cagliari — Venezia",
-   "when": "2026-12-12 14:00",
-   "iso": "2026-12-12T14:00:00Z",
-   "league": "Серия A",
-   "fav": "Venezia",
-   "modeled": true,
-   "topscore": "1–0",
-   "markets": [
-    {
-     "grp": "Исход",
-     "name": "Победа Cagliari",
-     "our": 57,
-     "odds": 2.96,
-     "val": 8
-    },
-    {
-     "grp": "Исход",
-     "name": "Ничья",
-     "our": 24,
-     "odds": 3.29,
-     "val": -3
-    },
-    {
-     "grp": "Исход",
-     "name": "Победа Venezia",
-     "our": 19,
-     "odds": 2.67,
-     "val": -6
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "Cagliari не проиграет (1X)",
-     "our": 81,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "Venezia не проиграет (X2)",
-     "our": 43,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "без ничьей (12)",
-     "our": 76,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 1.5",
-     "our": 74,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 1.5",
-     "our": 26,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 2.5",
-     "our": 49,
-     "odds": 2.16,
-     "val": 2
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 2.5",
-     "our": 51,
-     "odds": 1.81,
-     "val": -3
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 3.5",
-     "our": 28,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 3.5",
-     "our": 72,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Обе забьют",
-     "name": "Да",
-     "our": 49,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Обе забьют",
-     "name": "Нет",
-     "our": 51,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "1–0",
-     "our": 12,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "1–1",
-     "our": 11,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "2–0",
-     "our": 11,
-     "odds": null,
-     "val": null
-    }
-   ],
-   "safe": {
-    "name": "Cagliari не проиграет (1X)",
-    "grp": "Двойной шанс",
-    "our": 81,
-    "odds": null
-   },
-   "bestval": {
-    "name": "Больше 2.5",
-    "grp": "Тотал",
-    "our": 47,
-    "odds": 2.16,
-    "val": 2,
-    "coinflip": false
-   }
-  },
-  {
-   "sport": "football",
-   "ev": "1. FC Köln — RB Leipzig",
-   "when": "2026-12-12 14:30",
-   "iso": "2026-12-12T14:30:00Z",
-   "league": "Бундеслига",
-   "fav": "RB Leipzig",
-   "modeled": true,
-   "topscore": "1–2",
-   "markets": [
-    {
-     "grp": "Исход",
-     "name": "Победа 1. FC Köln",
-     "our": 27,
-     "odds": 3.69,
-     "val": 0
-    },
-    {
-     "grp": "Исход",
-     "name": "Ничья",
-     "our": 22,
-     "odds": 4.31,
-     "val": -1
-    },
-    {
-     "grp": "Исход",
-     "name": "Победа RB Leipzig",
-     "our": 52,
-     "odds": 1.95,
-     "val": 0
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "1. FC Köln не проиграет (1X)",
-     "our": 48,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "RB Leipzig не проиграет (X2)",
-     "our": 73,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "без ничьей (12)",
-     "our": 78,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 1.5",
-     "our": 86,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 1.5",
-     "our": 14,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 2.5",
-     "our": 67,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 2.5",
-     "our": 33,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 3.5",
-     "our": 45,
-     "odds": 2.01,
-     "val": -3
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 3.5",
-     "our": 55,
-     "odds": 1.93,
-     "val": 2
-    },
-    {
-     "grp": "Обе забьют",
-     "name": "Да",
-     "our": 66,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Обе забьют",
-     "name": "Нет",
-     "our": 34,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "1–2",
-     "our": 9,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "1–1",
-     "our": 9,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "0–2",
-     "our": 7,
-     "odds": null,
-     "val": null
-    }
-   ],
-   "safe": {
-    "name": "1. FC Köln не проиграет (1X)",
-    "grp": "Двойной шанс",
-    "our": 48,
-    "odds": null
-   },
-   "bestval": {
-    "name": "Меньше 3.5",
-    "grp": "Тотал",
-    "our": 53,
-    "odds": 1.93,
-    "val": 2,
-    "coinflip": false
-   }
-  },
-  {
-   "sport": "football",
-   "ev": "Borussia Dortmund — Augsburg",
-   "when": "2026-12-12 14:30",
-   "iso": "2026-12-12T14:30:00Z",
-   "league": "Бундеслига",
-   "fav": "Borussia Dortmund",
-   "modeled": true,
-   "topscore": "2–0",
-   "markets": [
-    {
-     "grp": "Исход",
-     "name": "Победа Borussia Dortmund",
-     "our": 73,
-     "odds": 1.59,
-     "val": 2
-    },
-    {
-     "grp": "Исход",
-     "name": "Ничья",
-     "our": 16,
-     "odds": 4.93,
-     "val": -3
-    },
-    {
-     "grp": "Исход",
-     "name": "Победа Augsburg",
-     "our": 11,
-     "odds": 5.49,
-     "val": -5
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "Borussia Dortmund не проиграет (1X)",
-     "our": 89,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "Augsburg не проиграет (X2)",
-     "our": 27,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "без ничьей (12)",
-     "our": 84,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 1.5",
-     "our": 86,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 1.5",
-     "our": 14,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 2.5",
-     "our": 67,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 2.5",
-     "our": 33,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 3.5",
-     "our": 45,
-     "odds": 2.03,
-     "val": -3
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 3.5",
-     "our": 55,
-     "odds": 1.91,
-     "val": 2
-    },
-    {
-     "grp": "Обе забьют",
-     "name": "Да",
-     "our": 54,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Обе забьют",
-     "name": "Нет",
-     "our": 46,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "2–0",
-     "our": 10,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "2–1",
-     "our": 9,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "3–0",
-     "our": 9,
-     "odds": null,
-     "val": null
-    }
-   ],
-   "safe": {
-    "name": "Победа Borussia Dortmund",
-    "grp": "Исход",
-    "our": 73,
-    "odds": 1.59
-   },
-   "bestval": {
-    "name": "Победа Borussia Dortmund",
-    "grp": "Исход",
-    "our": 64,
-    "odds": 1.59,
-    "val": 2,
-    "coinflip": false
-   }
-  },
-  {
-   "sport": "football",
-   "ev": "SC Paderborn — Elversberg",
-   "when": "2026-12-12 14:30",
-   "iso": "2026-12-12T14:30:00Z",
-   "league": "Бундеслига",
-   "fav": "SC Paderborn",
-   "modeled": true,
-   "topscore": "1–1",
-   "markets": [
-    {
-     "grp": "Исход",
-     "name": "Победа SC Paderborn",
-     "our": 31,
-     "odds": 2.48,
-     "val": -3
-    },
-    {
-     "grp": "Исход",
-     "name": "Ничья",
-     "our": 26,
-     "odds": 3.9,
-     "val": 0
-    },
-    {
-     "grp": "Исход",
-     "name": "Победа Elversberg",
-     "our": 43,
-     "odds": 2.81,
-     "val": 2
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "SC Paderborn не проиграет (1X)",
-     "our": 57,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "Elversberg не проиграет (X2)",
-     "our": 69,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "без ничьей (12)",
-     "our": 74,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 1.5",
-     "our": 72,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 1.5",
-     "our": 28,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 2.5",
-     "our": 47,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 2.5",
-     "our": 53,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 3.5",
-     "our": 26,
-     "odds": 2.3,
-     "val": -14
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 3.5",
-     "our": 74,
-     "odds": 1.72,
-     "val": 10
-    },
-    {
-     "grp": "Обе забьют",
-     "name": "Да",
-     "our": 52,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Обе забьют",
-     "name": "Нет",
-     "our": 48,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "1–1",
-     "our": 13,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "0–1",
-     "our": 11,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "1–0",
-     "our": 9,
-     "odds": null,
-     "val": null
-    }
-   ],
-   "safe": {
-    "name": "SC Paderborn не проиграет (1X)",
-    "grp": "Двойной шанс",
-    "our": 57,
-    "odds": null
-   },
-   "bestval": {
-    "name": "Меньше 3.5",
-    "grp": "Тотал",
-    "our": 64,
-    "odds": 1.72,
-    "val": 10,
-    "coinflip": false
-   }
-  },
-  {
-   "sport": "football",
-   "ev": "VfB Stuttgart — Union Berlin",
-   "when": "2026-12-12 14:30",
-   "iso": "2026-12-12T14:30:00Z",
-   "league": "Бундеслига",
-   "fav": "VfB Stuttgart",
-   "modeled": true,
-   "topscore": "3–1",
-   "markets": [
-    {
-     "grp": "Исход",
-     "name": "Победа VfB Stuttgart",
-     "our": 82,
-     "odds": 1.44,
-     "val": 2
-    },
-    {
-     "grp": "Исход",
-     "name": "Ничья",
-     "our": 11,
-     "odds": 5.6,
-     "val": -5
-    },
-    {
-     "grp": "Исход",
-     "name": "Победа Union Berlin",
-     "our": 8,
-     "odds": 7.04,
-     "val": -6
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "VfB Stuttgart не проиграет (1X)",
-     "our": 92,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "Union Berlin не проиграет (X2)",
-     "our": 18,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "без ничьей (12)",
-     "our": 89,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 1.5",
-     "our": 93,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 1.5",
-     "our": 7,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 2.5",
-     "our": 81,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 2.5",
-     "our": 19,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 3.5",
-     "our": 64,
-     "odds": 2.03,
-     "val": 10
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 3.5",
-     "our": 36,
-     "odds": 1.91,
-     "val": -11
-    },
-    {
-     "grp": "Обе забьют",
-     "name": "Да",
-     "our": 62,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Обе забьют",
-     "name": "Нет",
-     "our": 38,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "3–1",
-     "our": 8,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "3–0",
-     "our": 8,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "2–1",
-     "our": 7,
-     "odds": null,
-     "val": null
-    }
-   ],
-   "safe": {
-    "name": "Победа VfB Stuttgart",
-    "grp": "Исход",
-    "our": 82,
-    "odds": 1.44
-   },
-   "bestval": {
-    "name": "Больше 3.5",
-    "grp": "Тотал",
-    "our": 54,
-    "odds": 2.03,
-    "val": 10,
-    "coinflip": false
-   }
-  },
-  {
-   "sport": "football",
-   "ev": "Fulham — Brentford",
-   "when": "2026-12-12 15:00",
-   "iso": "2026-12-12T15:00:00Z",
-   "league": "АПЛ",
-   "fav": "Brentford",
-   "modeled": true,
-   "topscore": "1–1",
-   "markets": [
-    {
-     "grp": "Исход",
-     "name": "Победа Fulham",
-     "our": 28,
-     "odds": 3.29,
-     "val": -1
-    },
-    {
-     "grp": "Исход",
-     "name": "Ничья",
-     "our": 27,
-     "odds": 3.57,
-     "val": 0
-    },
-    {
-     "grp": "Исход",
-     "name": "Победа Brentford",
-     "our": 44,
-     "odds": 2.32,
-     "val": 0
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "Fulham не проиграет (1X)",
-     "our": 56,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "Brentford не проиграет (X2)",
-     "our": 72,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "без ничьей (12)",
-     "our": 73,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 1.5",
-     "our": 68,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 1.5",
-     "our": 32,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 2.5",
-     "our": 42,
-     "odds": 1.88,
-     "val": -7
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 2.5",
-     "our": 58,
-     "odds": 2.07,
-     "val": 7
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 3.5",
-     "our": 21,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 3.5",
-     "our": 79,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Обе забьют",
-     "name": "Да",
-     "our": 47,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Обе забьют",
-     "name": "Нет",
-     "our": 53,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "1–1",
-     "our": 13,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "0–1",
-     "our": 13,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "1–0",
-     "our": 10,
-     "odds": null,
-     "val": null
-    }
-   ],
-   "safe": {
-    "name": "Fulham не проиграет (1X)",
-    "grp": "Двойной шанс",
-    "our": 56,
-    "odds": null
-   },
-   "bestval": {
-    "name": "Меньше 2.5",
-    "grp": "Тотал",
-    "our": 52,
-    "odds": 2.07,
-    "val": 7,
-    "coinflip": false
-   }
-  },
-  {
-   "sport": "football",
-   "ev": "Ipswich Town — Newcastle United",
-   "when": "2026-12-12 15:00",
-   "iso": "2026-12-12T15:00:00Z",
-   "league": "АПЛ",
-   "fav": "Newcastle United",
-   "modeled": true,
-   "topscore": "1–1",
-   "markets": [
-    {
-     "grp": "Исход",
-     "name": "Победа Ipswich Town",
-     "our": 43,
-     "odds": 3.71,
-     "val": 7
-    },
-    {
-     "grp": "Исход",
-     "name": "Ничья",
-     "our": 23,
-     "odds": 3.71,
-     "val": -2
-    },
-    {
-     "grp": "Исход",
-     "name": "Победа Newcastle United",
-     "our": 35,
-     "odds": 2.1,
-     "val": -3
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "Ipswich Town не проиграет (1X)",
-     "our": 65,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "Newcastle United не проиграет (X2)",
-     "our": 57,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "без ничьей (12)",
-     "our": 77,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 1.5",
-     "our": 85,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 1.5",
-     "our": 15,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 2.5",
-     "our": 65,
-     "odds": 1.75,
-     "val": 5
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 2.5",
-     "our": 35,
-     "odds": 2.25,
-     "val": -7
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 3.5",
-     "our": 43,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 3.5",
-     "our": 57,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Обе забьют",
-     "name": "Да",
-     "our": 66,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Обе забьют",
-     "name": "Нет",
-     "our": 34,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "1–1",
-     "our": 10,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "2–1",
-     "our": 9,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "1–2",
-     "our": 8,
-     "odds": null,
-     "val": null
-    }
-   ],
-   "safe": {
-    "name": "Ipswich Town не проиграет (1X)",
-    "grp": "Двойной шанс",
-    "our": 65,
-    "odds": null
-   },
-   "bestval": {
-    "name": "Больше 2.5",
-    "grp": "Тотал",
-    "our": 60,
-    "odds": 1.75,
-    "val": 5,
-    "coinflip": false
-   }
-  },
-  {
-   "sport": "football",
-   "ev": "Liverpool — Leeds United",
-   "when": "2026-12-12 15:00",
-   "iso": "2026-12-12T15:00:00Z",
-   "league": "АПЛ",
-   "fav": "Liverpool",
-   "modeled": true,
-   "topscore": "1–1",
-   "markets": [
-    {
-     "grp": "Исход",
-     "name": "Победа Liverpool",
-     "our": 46,
-     "odds": 1.99,
-     "val": -1
-    },
-    {
-     "grp": "Исход",
-     "name": "Ничья",
-     "our": 26,
-     "odds": 3.78,
-     "val": 0
-    },
-    {
-     "grp": "Исход",
-     "name": "Победа Leeds United",
-     "our": 27,
-     "odds": 4.01,
-     "val": 1
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "Liverpool не проиграет (1X)",
-     "our": 73,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "Leeds United не проиграет (X2)",
-     "our": 54,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "без ничьей (12)",
-     "our": 74,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 1.5",
-     "our": 71,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 1.5",
-     "our": 29,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 2.5",
-     "our": 45,
-     "odds": 1.81,
-     "val": -6
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 2.5",
-     "our": 55,
-     "odds": 2.15,
-     "val": 6
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 3.5",
-     "our": 24,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 3.5",
-     "our": 76,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Обе забьют",
-     "name": "Да",
-     "our": 49,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Обе забьют",
-     "name": "Нет",
-     "our": 51,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "1–1",
-     "our": 13,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "1–0",
-     "our": 12,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "2–1",
-     "our": 9,
-     "odds": null,
-     "val": null
-    }
-   ],
-   "safe": {
-    "name": "Liverpool не проиграет (1X)",
-    "grp": "Двойной шанс",
-    "our": 73,
-    "odds": null
-   },
-   "bestval": {
-    "name": "Меньше 2.5",
-    "grp": "Тотал",
-    "our": 49,
-    "odds": 2.15,
-    "val": 6,
-    "coinflip": false
-   }
-  },
-  {
-   "sport": "football",
-   "ev": "Portsmouth — Birmingham City",
-   "when": "2026-12-12 15:00",
-   "iso": "2026-12-12T15:00:00Z",
-   "league": "Чемпионшип",
-   "fav": "Birmingham City",
-   "modeled": true,
-   "topscore": "1–1",
-   "markets": [
-    {
-     "grp": "Исход",
-     "name": "Победа Portsmouth",
-     "our": 39,
-     "odds": 2.89,
-     "val": 2
-    },
-    {
-     "grp": "Исход",
-     "name": "Ничья",
-     "our": 26,
-     "odds": 3.32,
-     "val": -2
-    },
-    {
-     "grp": "Исход",
-     "name": "Победа Birmingham City",
-     "our": 35,
-     "odds": 2.37,
-     "val": -2
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "Portsmouth не проиграет (1X)",
-     "our": 65,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "Birmingham City не проиграет (X2)",
-     "our": 61,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "без ничьей (12)",
-     "our": 74,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 1.5",
-     "our": 74,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 1.5",
-     "our": 26,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 2.5",
-     "our": 49,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 2.5",
-     "our": 51,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 3.5",
-     "our": 27,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 3.5",
-     "our": 73,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Обе забьют",
-     "name": "Да",
-     "our": 54,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Обе забьют",
-     "name": "Нет",
-     "our": 46,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "1–1",
-     "our": 12,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "1–0",
-     "our": 10,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "0–1",
-     "our": 9,
-     "odds": null,
-     "val": null
-    }
-   ],
-   "safe": {
-    "name": "Portsmouth не проиграет (1X)",
-    "grp": "Двойной шанс",
-    "our": 65,
-    "odds": null
-   },
-   "bestval": null
-  },
-  {
-   "sport": "football",
-   "ev": "Blackburn Rovers — Derby County",
-   "when": "2026-12-12 15:00",
-   "iso": "2026-12-12T15:00:00Z",
-   "league": "Чемпионшип",
-   "fav": "Blackburn Rovers",
-   "modeled": true,
-   "topscore": "1–1",
-   "markets": [
-    {
-     "grp": "Исход",
-     "name": "Победа Blackburn Rovers",
-     "our": 47,
-     "odds": 2.22,
-     "val": 1
-    },
-    {
-     "grp": "Исход",
-     "name": "Ничья",
-     "our": 26,
-     "odds": 3.35,
-     "val": -2
-    },
-    {
-     "grp": "Исход",
-     "name": "Победа Derby County",
-     "our": 27,
-     "odds": 3.11,
-     "val": -2
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "Blackburn Rovers не проиграет (1X)",
-     "our": 73,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "Derby County не проиграет (X2)",
-     "our": 53,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "без ничьей (12)",
-     "our": 74,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 1.5",
-     "our": 73,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 1.5",
-     "our": 27,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 2.5",
-     "our": 48,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 2.5",
-     "our": 52,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 3.5",
-     "our": 26,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 3.5",
-     "our": 74,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Обе забьют",
-     "name": "Да",
-     "our": 52,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Обе забьют",
-     "name": "Нет",
-     "our": 48,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "1–1",
-     "our": 12,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "1–0",
-     "our": 11,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "2–1",
-     "our": 9,
-     "odds": null,
-     "val": null
-    }
-   ],
-   "safe": {
-    "name": "Blackburn Rovers не проиграет (1X)",
-    "grp": "Двойной шанс",
-    "our": 73,
-    "odds": null
-   },
-   "bestval": null
-  },
-  {
-   "sport": "football",
-   "ev": "West Ham United — Bristol City",
-   "when": "2026-12-12 15:00",
-   "iso": "2026-12-12T15:00:00Z",
-   "league": "Чемпионшип",
-   "fav": "West Ham United",
-   "modeled": true,
-   "topscore": "2–0",
-   "markets": [
-    {
-     "grp": "Исход",
-     "name": "Победа West Ham United",
-     "our": 73,
-     "odds": 1.44,
-     "val": 1
-    },
-    {
-     "grp": "Исход",
-     "name": "Ничья",
-     "our": 16,
-     "odds": 4.6,
-     "val": -3
-    },
-    {
-     "grp": "Исход",
-     "name": "Победа Bristol City",
-     "our": 12,
-     "odds": 6.31,
-     "val": -3
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "West Ham United не проиграет (1X)",
-     "our": 88,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "Bristol City не проиграет (X2)",
-     "our": 27,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "без ничьей (12)",
-     "our": 84,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 1.5",
-     "our": 87,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 1.5",
-     "our": 13,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 2.5",
-     "our": 70,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 2.5",
-     "our": 30,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 3.5",
-     "our": 48,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 3.5",
-     "our": 52,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Обе забьют",
-     "name": "Да",
-     "our": 58,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Обе забьют",
-     "name": "Нет",
-     "our": 42,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "2–0",
-     "our": 9,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "2–1",
-     "our": 9,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "3–0",
-     "our": 8,
-     "odds": null,
-     "val": null
-    }
-   ],
-   "safe": {
-    "name": "Победа West Ham United",
-    "grp": "Исход",
-    "our": 73,
-    "odds": 1.44
-   },
-   "bestval": {
-    "name": "Победа West Ham United",
-    "grp": "Исход",
-    "our": 70,
-    "odds": 1.44,
-    "val": 1,
-    "coinflip": false
-   }
-  },
-  {
-   "sport": "football",
-   "ev": "Sheffield United — Burnley",
-   "when": "2026-12-12 15:00",
-   "iso": "2026-12-12T15:00:00Z",
-   "league": "Чемпионшип",
-   "fav": "Sheffield United",
-   "modeled": true,
-   "topscore": "1–1",
-   "markets": [
-    {
-     "grp": "Исход",
-     "name": "Победа Sheffield United",
-     "our": 52,
-     "odds": 1.82,
-     "val": -1
-    },
-    {
-     "grp": "Исход",
-     "name": "Ничья",
-     "our": 22,
-     "odds": 3.78,
-     "val": -2
-    },
-    {
-     "grp": "Исход",
-     "name": "Победа Burnley",
-     "our": 27,
-     "odds": 3.9,
-     "val": 0
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "Sheffield United не проиграет (1X)",
-     "our": 73,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "Burnley не проиграет (X2)",
-     "our": 48,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "без ничьей (12)",
-     "our": 78,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 1.5",
-     "our": 85,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 1.5",
-     "our": 15,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 2.5",
-     "our": 65,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 2.5",
-     "our": 35,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 3.5",
-     "our": 43,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 3.5",
-     "our": 57,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Обе забьют",
-     "name": "Да",
-     "our": 64,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Обе забьют",
-     "name": "Нет",
-     "our": 36,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "1–1",
-     "our": 10,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "2–1",
-     "our": 9,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "1–0",
-     "our": 7,
-     "odds": null,
-     "val": null
-    }
-   ],
-   "safe": {
-    "name": "Sheffield United не проиграет (1X)",
-    "grp": "Двойной шанс",
-    "our": 73,
-    "odds": null
-   },
-   "bestval": null
-  },
-  {
-   "sport": "football",
-   "ev": "Cardiff City — Southampton",
-   "when": "2026-12-12 15:00",
-   "iso": "2026-12-12T15:00:00Z",
-   "league": "Чемпионшип",
-   "fav": "Southampton",
-   "modeled": true,
-   "topscore": "1–1",
-   "markets": [
-    {
-     "grp": "Исход",
-     "name": "Победа Cardiff City",
-     "our": 35,
-     "odds": 2.79,
-     "val": 0
-    },
-    {
-     "grp": "Исход",
-     "name": "Ничья",
-     "our": 25,
-     "odds": 3.92,
-     "val": 0
-    },
-    {
-     "grp": "Исход",
-     "name": "Победа Southampton",
-     "our": 41,
-     "odds": 2.19,
-     "val": -1
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "Cardiff City не проиграет (1X)",
-     "our": 59,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "Southampton не проиграет (X2)",
-     "our": 65,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "без ничьей (12)",
-     "our": 75,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 1.5",
-     "our": 78,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 1.5",
-     "our": 22,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 2.5",
-     "our": 55,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 2.5",
-     "our": 45,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 3.5",
-     "our": 33,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 3.5",
-     "our": 67,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Обе забьют",
-     "name": "Да",
-     "our": 58,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Обе забьют",
-     "name": "Нет",
-     "our": 42,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "1–1",
-     "our": 12,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "1–2",
-     "our": 9,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "0–1",
-     "our": 8,
-     "odds": null,
-     "val": null
-    }
-   ],
-   "safe": {
-    "name": "Cardiff City не проиграет (1X)",
-    "grp": "Двойной шанс",
-    "our": 59,
-    "odds": null
-   },
-   "bestval": null
-  },
-  {
-   "sport": "football",
-   "ev": "Charlton Athletic — Swansea City",
-   "when": "2026-12-12 15:00",
-   "iso": "2026-12-12T15:00:00Z",
-   "league": "Чемпионшип",
-   "fav": "Swansea City",
-   "modeled": true,
-   "topscore": "0–1",
-   "markets": [
-    {
-     "grp": "Исход",
-     "name": "Победа Charlton Athletic",
-     "our": 23,
-     "odds": 3.06,
-     "val": -4
-    },
-    {
-     "grp": "Исход",
-     "name": "Ничья",
-     "our": 27,
-     "odds": 3.44,
-     "val": -1
-    },
-    {
-     "grp": "Исход",
-     "name": "Победа Swansea City",
-     "our": 50,
-     "odds": 2.21,
-     "val": 1
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "Charlton Athletic не проиграет (1X)",
-     "our": 50,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "Swansea City не проиграет (X2)",
-     "our": 77,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "без ничьей (12)",
-     "our": 73,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 1.5",
-     "our": 67,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 1.5",
-     "our": 33,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 2.5",
-     "our": 40,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 2.5",
-     "our": 60,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 3.5",
-     "our": 20,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 3.5",
-     "our": 80,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Обе забьют",
-     "name": "Да",
-     "our": 44,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Обе забьют",
-     "name": "Нет",
-     "our": 56,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "0–1",
-     "our": 14,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "1–1",
-     "our": 12,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "0–2",
-     "our": 10,
-     "odds": null,
-     "val": null
-    }
-   ],
-   "safe": {
-    "name": "Charlton Athletic не проиграет (1X)",
-    "grp": "Двойной шанс",
-    "our": 50,
-    "odds": null
-   },
-   "bestval": null
-  },
-  {
-   "sport": "football",
-   "ev": "Wolverhampton Wanderers — Millwall",
-   "when": "2026-12-12 15:00",
-   "iso": "2026-12-12T15:00:00Z",
-   "league": "Чемпионшип",
-   "fav": "Wolverhampton Wanderers",
-   "modeled": true,
-   "topscore": "1–1",
-   "markets": [
-    {
-     "grp": "Исход",
-     "name": "Победа Wolverhampton Wanderers",
-     "our": 43,
-     "odds": 1.46,
-     "val": -4
-    },
-    {
-     "grp": "Исход",
-     "name": "Ничья",
-     "our": 24,
-     "odds": 4.45,
-     "val": 1
-    },
-    {
-     "grp": "Исход",
-     "name": "Победа Millwall",
-     "our": 32,
-     "odds": 6.22,
-     "val": 12
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "Wolverhampton Wanderers не проиграет (1X)",
-     "our": 68,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "Millwall не проиграет (X2)",
-     "our": 57,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "без ничьей (12)",
-     "our": 76,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 1.5",
-     "our": 79,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 1.5",
-     "our": 21,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 2.5",
-     "our": 56,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 2.5",
-     "our": 44,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 3.5",
-     "our": 33,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 3.5",
-     "our": 67,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Обе забьют",
-     "name": "Да",
-     "our": 59,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Обе забьют",
-     "name": "Нет",
-     "our": 41,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "1–1",
-     "our": 11,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "2–1",
-     "our": 9,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "1–0",
-     "our": 9,
-     "odds": null,
-     "val": null
-    }
-   ],
-   "safe": {
-    "name": "Wolverhampton Wanderers не проиграет (1X)",
-    "grp": "Двойной шанс",
-    "our": 68,
-    "odds": null
-   },
-   "bestval": null
-  },
-  {
-   "sport": "football",
-   "ev": "Villarreal — Rayo Vallecano",
-   "when": "2026-12-12 15:15",
-   "iso": "2026-12-12T15:15:00Z",
-   "league": "Ла Лига",
-   "fav": "Villarreal",
-   "modeled": true,
-   "topscore": "2–1",
-   "markets": [
-    {
-     "grp": "Исход",
-     "name": "Победа Villarreal",
-     "our": 54,
-     "odds": 1.71,
-     "val": -1
-    },
-    {
-     "grp": "Исход",
-     "name": "Ничья",
-     "our": 21,
-     "odds": 4.42,
-     "val": -1
-    },
-    {
-     "grp": "Исход",
-     "name": "Победа Rayo Vallecano",
-     "our": 25,
-     "odds": 4.93,
-     "val": 3
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "Villarreal не проиграет (1X)",
-     "our": 75,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "Rayo Vallecano не проиграет (X2)",
-     "our": 46,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "без ничьей (12)",
-     "our": 79,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 1.5",
-     "our": 86,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 1.5",
-     "our": 14,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 2.5",
-     "our": 67,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 2.5",
-     "our": 33,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 3.5",
-     "our": 46,
-     "odds": 2.38,
-     "val": 3
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 3.5",
-     "our": 54,
-     "odds": 1.68,
-     "val": -3
-    },
-    {
-     "grp": "Обе забьют",
-     "name": "Да",
-     "our": 65,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Обе забьют",
-     "name": "Нет",
-     "our": 35,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "2–1",
-     "our": 9,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "1–1",
-     "our": 9,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "2–0",
-     "our": 7,
-     "odds": null,
-     "val": null
-    }
-   ],
-   "safe": {
-    "name": "Villarreal не проиграет (1X)",
-    "grp": "Двойной шанс",
-    "our": 75,
-    "odds": null
-   },
-   "bestval": {
-    "name": "Больше 3.5",
-    "grp": "Тотал",
-    "our": 43,
-    "odds": 2.38,
-    "val": 3,
-    "coinflip": false
-   }
-  },
-  {
-   "sport": "football",
-   "ev": "FC Utrecht — Fortuna Sittard",
-   "when": "2026-12-12 15:30",
-   "iso": "2026-12-12T15:30:00Z",
-   "league": "Эредивизи",
-   "fav": "FC Utrecht",
-   "modeled": true,
-   "topscore": "2–1",
-   "markets": [
-    {
-     "grp": "Исход",
-     "name": "Победа FC Utrecht",
-     "our": 56,
-     "odds": 1.7,
-     "val": 0
-    },
-    {
-     "grp": "Исход",
-     "name": "Ничья",
-     "our": 20,
-     "odds": 4.18,
-     "val": -2
-    },
-    {
-     "grp": "Исход",
-     "name": "Победа Fortuna Sittard",
-     "our": 24,
-     "odds": 4.64,
-     "val": 1
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "FC Utrecht не проиграет (1X)",
-     "our": 76,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "Fortuna Sittard не проиграет (X2)",
-     "our": 44,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "без ничьей (12)",
-     "our": 80,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 1.5",
-     "our": 90,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 1.5",
-     "our": 10,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 2.5",
-     "our": 74,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 2.5",
-     "our": 26,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 3.5",
-     "our": 53,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 3.5",
-     "our": 47,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Обе забьют",
-     "name": "Да",
-     "our": 70,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Обе забьют",
-     "name": "Нет",
-     "our": 30,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "2–1",
-     "our": 9,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "1–1",
-     "our": 8,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "3–1",
-     "our": 7,
-     "odds": null,
-     "val": null
-    }
-   ],
-   "safe": {
-    "name": "FC Utrecht не проиграет (1X)",
-    "grp": "Двойной шанс",
-    "our": 76,
-    "odds": null
-   },
-   "bestval": null
-  },
-  {
-   "sport": "football",
-   "ev": "Paris Saint Germain — Paris FC",
-   "when": "2026-12-12 16:15",
-   "iso": "2026-12-12T16:15:00Z",
-   "league": "Лига 1",
-   "fav": "Paris Saint Germain",
-   "modeled": true,
-   "topscore": "1–0",
-   "markets": [
-    {
-     "grp": "Исход",
-     "name": "Победа Paris Saint Germain",
-     "our": 60,
-     "odds": 1.47,
-     "val": -1
-    },
-    {
-     "grp": "Исход",
-     "name": "Ничья",
-     "our": 23,
-     "odds": 5.28,
-     "val": 2
-    },
-    {
-     "grp": "Исход",
-     "name": "Победа Paris FC",
-     "our": 18,
-     "odds": 6.76,
-     "val": 2
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "Paris Saint Germain не проиграет (1X)",
-     "our": 82,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "Paris FC не проиграет (X2)",
-     "our": 40,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "без ничьей (12)",
-     "our": 77,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 1.5",
-     "our": 75,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 1.5",
-     "our": 25,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 2.5",
-     "our": 50,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 2.5",
-     "our": 50,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 3.5",
-     "our": 28,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 3.5",
-     "our": 72,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Обе забьют",
-     "name": "Да",
-     "our": 49,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Обе забьют",
-     "name": "Нет",
-     "our": 51,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "1–0",
-     "our": 12,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "2–0",
-     "our": 11,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "1–1",
-     "our": 11,
-     "odds": null,
-     "val": null
-    }
-   ],
-   "safe": {
-    "name": "Paris Saint Germain не проиграет (1X)",
-    "grp": "Двойной шанс",
-    "our": 82,
-    "odds": null
-   },
-   "bestval": null
-  },
-  {
-   "sport": "football",
-   "ev": "Lecce — Sassuolo",
-   "when": "2026-12-12 17:00",
-   "iso": "2026-12-12T17:00:00Z",
-   "league": "Серия A",
-   "fav": "Lecce",
-   "modeled": true,
-   "topscore": "1–1",
-   "markets": [
-    {
-     "grp": "Исход",
-     "name": "Победа Lecce",
-     "our": 33,
-     "odds": 2.65,
-     "val": -2
-    },
-    {
-     "grp": "Исход",
-     "name": "Ничья",
-     "our": 28,
-     "odds": 3.65,
-     "val": 0
-    },
-    {
-     "grp": "Исход",
-     "name": "Победа Sassuolo",
-     "our": 40,
-     "odds": 2.75,
-     "val": 1
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "Lecce не проиграет (1X)",
-     "our": 60,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "Sassuolo не проиграет (X2)",
-     "our": 67,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "без ничьей (12)",
-     "our": 72,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 1.5",
-     "our": 69,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 1.5",
-     "our": 31,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 2.5",
-     "our": 43,
-     "odds": 1.85,
-     "val": -7
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 2.5",
-     "our": 57,
-     "odds": 2.11,
-     "val": 7
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 3.5",
-     "our": 22,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 3.5",
-     "our": 78,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Обе забьют",
-     "name": "Да",
-     "our": 49,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Обе забьют",
-     "name": "Нет",
-     "our": 51,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "1–1",
-     "our": 13,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "0–1",
-     "our": 12,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "1–0",
-     "our": 10,
-     "odds": null,
-     "val": null
-    }
-   ],
-   "safe": {
-    "name": "Lecce не проиграет (1X)",
-    "grp": "Двойной шанс",
-    "our": 60,
-    "odds": null
-   },
-   "bestval": {
-    "name": "Меньше 2.5",
-    "grp": "Тотал",
-    "our": 51,
-    "odds": 2.11,
-    "val": 7,
-    "coinflip": false
-   }
-  },
-  {
-   "sport": "football",
-   "ev": "Manchester City — Chelsea",
-   "when": "2026-12-12 17:30",
-   "iso": "2026-12-12T17:30:00Z",
-   "league": "АПЛ",
-   "fav": "Manchester City",
-   "modeled": true,
-   "topscore": "3–1",
-   "markets": [
-    {
-     "grp": "Исход",
-     "name": "Победа Manchester City",
-     "our": 78,
-     "odds": 1.64,
-     "val": 3
-    },
-    {
-     "grp": "Исход",
-     "name": "Ничья",
-     "our": 12,
-     "odds": 4.62,
-     "val": -5
-    },
-    {
-     "grp": "Исход",
-     "name": "Победа Chelsea",
-     "our": 9,
-     "odds": 5.28,
-     "val": -6
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "Manchester City не проиграет (1X)",
-     "our": 91,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "Chelsea не проиграет (X2)",
-     "our": 22,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "без ничьей (12)",
-     "our": 88,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 1.5",
-     "our": 92,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 1.5",
-     "our": 8,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 2.5",
-     "our": 79,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 2.5",
-     "our": 21,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 3.5",
-     "our": 61,
-     "odds": 2.17,
-     "val": 11
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 3.5",
-     "our": 39,
-     "odds": 1.8,
-     "val": -10
-    },
-    {
-     "grp": "Обе забьют",
-     "name": "Да",
-     "our": 63,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Обе забьют",
-     "name": "Нет",
-     "our": 37,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "3–1",
-     "our": 8,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "2–1",
-     "our": 8,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "3–0",
-     "our": 8,
-     "odds": null,
-     "val": null
-    }
-   ],
-   "safe": {
-    "name": "Победа Manchester City",
-    "grp": "Исход",
-    "our": 78,
-    "odds": 1.64
-   },
-   "bestval": {
-    "name": "Больше 3.5",
-    "grp": "Тотал",
-    "our": 51,
-    "odds": 2.17,
-    "val": 11,
-    "coinflip": false
-   }
-  },
-  {
-   "sport": "football",
-   "ev": "Málaga — Barcelona",
-   "when": "2026-12-12 17:30",
-   "iso": "2026-12-12T17:30:00Z",
-   "league": "Ла Лига",
-   "fav": "Barcelona",
-   "modeled": true,
-   "topscore": "0–3",
-   "markets": [
-    {
-     "grp": "Исход",
-     "name": "Победа Málaga",
-     "our": 4,
-     "odds": 20.0,
-     "val": -3
-    },
-    {
-     "grp": "Исход",
-     "name": "Ничья",
-     "our": 9,
-     "odds": 10.7,
-     "val": -1
-    },
-    {
-     "grp": "Исход",
-     "name": "Победа Barcelona",
-     "our": 88,
-     "odds": 1.14,
-     "val": 0
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "Málaga не проиграет (1X)",
-     "our": 12,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "Barcelona не проиграет (X2)",
-     "our": 96,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "без ничьей (12)",
-     "our": 91,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 1.5",
-     "our": 89,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 1.5",
-     "our": 11,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 2.5",
-     "our": 72,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 2.5",
-     "our": 28,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 3.5",
-     "our": 52,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 3.5",
-     "our": 48,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Обе забьют",
-     "name": "Да",
-     "our": 41,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Обе забьют",
-     "name": "Нет",
-     "our": 59,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "0–3",
-     "our": 13,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "0–2",
-     "our": 12,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "0–4",
-     "our": 10,
-     "odds": null,
-     "val": null
-    }
-   ],
-   "safe": {
-    "name": "Победа Barcelona",
-    "grp": "Исход",
-    "our": 88,
-    "odds": 1.14
-   },
-   "bestval": null
-  },
-  {
-   "sport": "football",
-   "ev": "Borussia Monchengladbach — Eintracht Frankfurt",
-   "when": "2026-12-12 17:30",
-   "iso": "2026-12-12T17:30:00Z",
-   "league": "Бундеслига",
-   "fav": "Eintracht Frankfurt",
-   "modeled": true,
-   "topscore": "1–2",
-   "markets": [
-    {
-     "grp": "Исход",
-     "name": "Победа Borussia Monchengladbach",
-     "our": 36,
-     "odds": 3.02,
-     "val": 1
-    },
-    {
-     "grp": "Исход",
-     "name": "Ничья",
-     "our": 21,
-     "odds": 4.03,
-     "val": -2
-    },
-    {
-     "grp": "Исход",
-     "name": "Победа Eintracht Frankfurt",
-     "our": 43,
-     "odds": 2.29,
-     "val": 0
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "Borussia Monchengladbach не проиграет (1X)",
-     "our": 57,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "Eintracht Frankfurt не проиграет (X2)",
-     "our": 64,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "без ничьей (12)",
-     "our": 79,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 1.5",
-     "our": 90,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 1.5",
-     "our": 10,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 2.5",
-     "our": 75,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 2.5",
-     "our": 25,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 3.5",
-     "our": 55,
-     "odds": 2.0,
-     "val": 4
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 3.5",
-     "our": 45,
-     "odds": 1.94,
-     "val": -5
-    },
-    {
-     "grp": "Обе забьют",
-     "name": "Да",
-     "our": 74,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Обе забьют",
-     "name": "Нет",
-     "our": 26,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "1–2",
-     "our": 8,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "1–1",
-     "our": 8,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "2–2",
-     "our": 7,
-     "odds": null,
-     "val": null
-    }
-   ],
-   "safe": {
-    "name": "Borussia Monchengladbach не проиграет (1X)",
-    "grp": "Двойной шанс",
-    "our": 57,
-    "odds": null
-   },
-   "bestval": {
-    "name": "Больше 3.5",
-    "grp": "Тотал",
-    "our": 52,
-    "odds": 2.0,
-    "val": 4,
-    "coinflip": false
-   }
-  },
-  {
-   "sport": "football",
-   "ev": "Heerenveen — Go Ahead Eagles",
-   "when": "2026-12-12 17:45",
-   "iso": "2026-12-12T17:45:00Z",
-   "league": "Эредивизи",
-   "fav": "Heerenveen",
-   "modeled": true,
-   "topscore": "1–1",
-   "markets": [
-    {
-     "grp": "Исход",
-     "name": "Победа Heerenveen",
-     "our": 50,
-     "odds": 1.66,
-     "val": -2
-    },
-    {
-     "grp": "Исход",
-     "name": "Ничья",
-     "our": 22,
-     "odds": 4.38,
-     "val": 0
-    },
-    {
-     "grp": "Исход",
-     "name": "Победа Go Ahead Eagles",
-     "our": 28,
-     "odds": 4.74,
-     "val": 4
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "Heerenveen не проиграет (1X)",
-     "our": 72,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "Go Ahead Eagles не проиграет (X2)",
-     "our": 50,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "без ничьей (12)",
-     "our": 78,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 1.5",
-     "our": 84,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 1.5",
-     "our": 16,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 2.5",
-     "our": 63,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 2.5",
-     "our": 37,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 3.5",
-     "our": 41,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 3.5",
-     "our": 59,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Обе забьют",
-     "name": "Да",
-     "our": 63,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Обе забьют",
-     "name": "Нет",
-     "our": 37,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "1–1",
-     "our": 10,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "2–1",
-     "our": 9,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "1–0",
-     "our": 7,
-     "odds": null,
-     "val": null
-    }
-   ],
-   "safe": {
-    "name": "Heerenveen не проиграет (1X)",
-    "grp": "Двойной шанс",
-    "our": 72,
-    "odds": null
-   },
-   "bestval": null
-  },
-  {
-   "sport": "football",
-   "ev": "Como — Bologna",
-   "when": "2026-12-12 19:45",
-   "iso": "2026-12-12T19:45:00Z",
-   "league": "Серия A",
-   "fav": "Como",
-   "modeled": true,
-   "topscore": "2–0",
-   "markets": [
-    {
-     "grp": "Исход",
-     "name": "Победа Como",
-     "our": 69,
-     "odds": 1.62,
-     "val": 2
-    },
-    {
-     "grp": "Исход",
-     "name": "Ничья",
-     "our": 19,
-     "odds": 4.21,
-     "val": -2
-    },
-    {
-     "grp": "Исход",
-     "name": "Победа Bologna",
-     "our": 12,
-     "odds": 6.14,
-     "val": -3
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "Como не проиграет (1X)",
-     "our": 88,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "Bologna не проиграет (X2)",
-     "our": 31,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "без ничьей (12)",
-     "our": 81,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 1.5",
-     "our": 77,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 1.5",
-     "our": 23,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 2.5",
-     "our": 53,
-     "odds": 1.84,
-     "val": -1
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 2.5",
-     "our": 47,
-     "odds": 2.12,
-     "val": 0
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 3.5",
-     "our": 31,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 3.5",
-     "our": 69,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Обе забьют",
-     "name": "Да",
-     "our": 45,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Обе забьют",
-     "name": "Нет",
-     "our": 55,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "2–0",
-     "our": 13,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "1–0",
-     "our": 13,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "2–1",
-     "our": 9,
-     "odds": null,
-     "val": null
-    }
-   ],
-   "safe": {
-    "name": "Победа Como",
-    "grp": "Исход",
-    "our": 69,
-    "odds": 1.62
-   },
-   "bestval": {
-    "name": "Победа Como",
-    "grp": "Исход",
-    "our": 63,
-    "odds": 1.62,
-    "val": 2,
-    "coinflip": false
-   }
-  },
-  {
-   "sport": "football",
-   "ev": "Angers — Strasbourg",
-   "when": "2026-12-12 19:45",
-   "iso": "2026-12-12T19:45:00Z",
-   "league": "Лига 1",
-   "fav": "Strasbourg",
-   "modeled": true,
-   "topscore": "1–1",
-   "markets": [
-    {
-     "grp": "Исход",
-     "name": "Победа Angers",
-     "our": 28,
-     "odds": 3.96,
-     "val": 1
-    },
-    {
-     "grp": "Исход",
-     "name": "Ничья",
-     "our": 26,
-     "odds": 3.9,
-     "val": 0
-    },
-    {
-     "grp": "Исход",
-     "name": "Победа Strasbourg",
-     "our": 47,
-     "odds": 1.97,
-     "val": -1
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "Angers не проиграет (1X)",
-     "our": 53,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "Strasbourg не проиграет (X2)",
-     "our": 72,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "без ничьей (12)",
-     "our": 74,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 1.5",
-     "our": 74,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 1.5",
-     "our": 26,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 2.5",
-     "our": 49,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 2.5",
-     "our": 51,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 3.5",
-     "our": 27,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 3.5",
-     "our": 73,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Обе забьют",
-     "name": "Да",
-     "our": 52,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Обе забьют",
-     "name": "Нет",
-     "our": 48,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "1–1",
-     "our": 12,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "0–1",
-     "our": 11,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "1–2",
-     "our": 9,
-     "odds": null,
-     "val": null
-    }
-   ],
-   "safe": {
-    "name": "Angers не проиграет (1X)",
-    "grp": "Двойной шанс",
-    "our": 53,
-    "odds": null
-   },
-   "bestval": null
-  },
-  {
-   "sport": "football",
-   "ev": "Brest — Troyes",
-   "when": "2026-12-12 19:45",
-   "iso": "2026-12-12T19:45:00Z",
-   "league": "Лига 1",
-   "fav": "Brest",
-   "modeled": true,
-   "topscore": "0–2",
-   "markets": [
-    {
-     "grp": "Исход",
-     "name": "Победа Brest",
-     "our": 9,
-     "odds": 1.85,
-     "val": -10
-    },
-    {
-     "grp": "Исход",
-     "name": "Ничья",
-     "our": 18,
-     "odds": 3.92,
-     "val": -3
-    },
-    {
-     "grp": "Исход",
-     "name": "Победа Troyes",
-     "our": 73,
-     "odds": 4.57,
-     "val": 28
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "Brest не проиграет (1X)",
-     "our": 27,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "Troyes не проиграет (X2)",
-     "our": 91,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "без ничьей (12)",
-     "our": 82,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 1.5",
-     "our": 74,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 1.5",
-     "our": 26,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 2.5",
-     "our": 49,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 2.5",
-     "our": 51,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 3.5",
-     "our": 27,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 3.5",
-     "our": 73,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Обе забьют",
-     "name": "Да",
-     "our": 37,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Обе забьют",
-     "name": "Нет",
-     "our": 63,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "0–2",
-     "our": 15,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "0–1",
-     "our": 15,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "0–3",
-     "our": 11,
-     "odds": null,
-     "val": null
-    }
-   ],
-   "safe": {
-    "name": "Победа Troyes",
-    "grp": "Исход",
-    "our": 73,
-    "odds": 4.57
-   },
-   "bestval": null
-  },
-  {
-   "sport": "football",
-   "ev": "Le Havre — Le Mans FC",
-   "when": "2026-12-12 19:45",
-   "iso": "2026-12-12T19:45:00Z",
-   "league": "Лига 1",
-   "fav": "Le Mans FC",
-   "modeled": true,
-   "topscore": "1–1",
-   "markets": [
-    {
-     "grp": "Исход",
-     "name": "Победа Le Havre",
-     "our": 45,
-     "odds": 2.94,
-     "val": 4
-    },
-    {
-     "grp": "Исход",
-     "name": "Ничья",
-     "our": 26,
-     "odds": 3.41,
-     "val": -1
-    },
-    {
-     "grp": "Исход",
-     "name": "Победа Le Mans FC",
-     "our": 29,
-     "odds": 2.62,
-     "val": -3
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "Le Havre не проиграет (1X)",
-     "our": 71,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "Le Mans FC не проиграет (X2)",
-     "our": 55,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "без ничьей (12)",
-     "our": 74,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 1.5",
-     "our": 72,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 1.5",
-     "our": 28,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 2.5",
-     "our": 47,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 2.5",
-     "our": 53,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 3.5",
-     "our": 25,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 3.5",
-     "our": 75,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Обе забьют",
-     "name": "Да",
-     "our": 51,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Обе забьют",
-     "name": "Нет",
-     "our": 49,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "1–1",
-     "our": 12,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "1–0",
-     "our": 11,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "2–1",
-     "our": 9,
-     "odds": null,
-     "val": null
-    }
-   ],
-   "safe": {
-    "name": "Le Havre не проиграет (1X)",
-    "grp": "Двойной шанс",
-    "our": 71,
-    "odds": null
-   },
-   "bestval": null
-  },
-  {
-   "sport": "football",
-   "ev": "Nice — RC Lens",
-   "when": "2026-12-12 19:45",
-   "iso": "2026-12-12T19:45:00Z",
-   "league": "Лига 1",
-   "fav": "Nice",
-   "modeled": true,
-   "topscore": "1–0",
-   "markets": [
-    {
-     "grp": "Исход",
-     "name": "Победа Nice",
-     "our": 39,
-     "odds": 2.42,
-     "val": -1
-    },
-    {
-     "grp": "Исход",
-     "name": "Ничья",
-     "our": 32,
-     "odds": 3.75,
-     "val": 2
-    },
-    {
-     "grp": "Исход",
-     "name": "Победа RC Lens",
-     "our": 29,
-     "odds": 2.99,
-     "val": -2
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "Nice не проиграет (1X)",
-     "our": 71,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "RC Lens не проиграет (X2)",
-     "our": 61,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "без ничьей (12)",
-     "our": 68,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 1.5",
-     "our": 56,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 1.5",
-     "our": 44,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 2.5",
-     "our": 29,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 2.5",
-     "our": 71,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 3.5",
-     "our": 12,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 3.5",
-     "our": 88,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Обе забьют",
-     "name": "Да",
-     "our": 36,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Обе забьют",
-     "name": "Нет",
-     "our": 64,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "1–0",
-     "our": 16,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "0–0",
-     "our": 16,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "1–1",
-     "our": 13,
-     "odds": null,
-     "val": null
-    }
-   ],
-   "safe": {
-    "name": "Nice не проиграет (1X)",
-    "grp": "Двойной шанс",
-    "our": 71,
-    "odds": null
-   },
-   "bestval": null
-  },
-  {
-   "sport": "football",
-   "ev": "Real Betis — Real Racing Club de Santander",
-   "when": "2026-12-12 20:00",
-   "iso": "2026-12-12T20:00:00Z",
-   "league": "Ла Лига",
-   "fav": "Real Betis",
-   "modeled": true,
-   "topscore": "2–1",
-   "markets": [
-    {
-     "grp": "Исход",
-     "name": "Победа Real Betis",
-     "our": 68,
-     "odds": 1.5,
-     "val": 0
-    },
-    {
-     "grp": "Исход",
-     "name": "Ничья",
-     "our": 18,
-     "odds": 5.29,
-     "val": -1
-    },
-    {
-     "grp": "Исход",
-     "name": "Победа Real Racing Club de Santander",
-     "our": 15,
-     "odds": 6.26,
-     "val": -1
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "Real Betis не проиграет (1X)",
-     "our": 85,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "Real Racing Club de Santander не проиграет (X2)",
-     "our": 32,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "без ничьей (12)",
-     "our": 82,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 1.5",
-     "our": 86,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 1.5",
-     "our": 14,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 2.5",
-     "our": 67,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 2.5",
-     "our": 33,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 3.5",
-     "our": 45,
-     "odds": 1.78,
-     "val": -7
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 3.5",
-     "our": 55,
-     "odds": 2.21,
-     "val": 8
-    },
-    {
-     "grp": "Обе забьют",
-     "name": "Да",
-     "our": 59,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Обе забьют",
-     "name": "Нет",
-     "our": 41,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "2–1",
-     "our": 10,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "2–0",
-     "our": 9,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "1–1",
-     "our": 8,
-     "odds": null,
-     "val": null
-    }
-   ],
-   "safe": {
-    "name": "Победа Real Betis",
-    "grp": "Исход",
-    "our": 68,
-    "odds": 1.5
-   },
-   "bestval": {
-    "name": "Меньше 3.5",
-    "grp": "Тотал",
-    "our": 49,
-    "odds": 2.21,
-    "val": 8,
-    "coinflip": false
-   }
-  },
-  {
-   "sport": "football",
-   "ev": "FC Zwolle — Excelsior",
-   "when": "2026-12-12 20:00",
-   "iso": "2026-12-12T20:00:00Z",
-   "league": "Эредивизи",
-   "fav": "FC Zwolle",
-   "modeled": true,
-   "topscore": "1–2",
-   "markets": [
-    {
-     "grp": "Исход",
-     "name": "Победа FC Zwolle",
-     "our": 19,
-     "odds": 2.24,
-     "val": -7
-    },
-    {
-     "grp": "Исход",
-     "name": "Ничья",
-     "our": 19,
-     "odds": 3.53,
-     "val": -4
-    },
-    {
-     "grp": "Исход",
-     "name": "Победа Excelsior",
-     "our": 61,
-     "odds": 3.2,
-     "val": 12
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "FC Zwolle не проиграет (1X)",
-     "our": 39,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "Excelsior не проиграет (X2)",
-     "our": 81,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Двойной шанс",
-     "name": "без ничьей (12)",
-     "our": 81,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 1.5",
-     "our": 86,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 1.5",
-     "our": 14,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 2.5",
-     "our": 67,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 2.5",
-     "our": 33,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Больше 3.5",
-     "our": 46,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Тотал",
-     "name": "Меньше 3.5",
-     "our": 54,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Обе забьют",
-     "name": "Да",
-     "our": 63,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Обе забьют",
-     "name": "Нет",
-     "our": 37,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "1–2",
-     "our": 10,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "1–1",
-     "our": 8,
-     "odds": null,
-     "val": null
-    },
-    {
-     "grp": "Точный счёт",
-     "name": "0–2",
-     "our": 8,
-     "odds": null,
-     "val": null
-    }
-   ],
-   "safe": {
-    "name": "FC Zwolle не проиграет (1X)",
-    "grp": "Двойной шанс",
-    "our": 39,
-    "odds": null
-   },
-   "bestval": null
-  },
-  {
-   "sport": "football",
    "ev": "PSV Eindhoven — SC Telstar",
    "when": "2026-12-13 11:15",
    "iso": "2026-12-13T11:15:00Z",
@@ -5364,30 +374,30 @@
     {
      "grp": "Исход",
      "name": "Победа PSV Eindhoven",
-     "our": 87,
-     "odds": 1.11,
-     "val": 0
-    },
-    {
-     "grp": "Исход",
-     "name": "Ничья",
-     "our": 8,
-     "odds": 11.4,
+     "our": 86,
+     "odds": 1.12,
      "val": -1
     },
     {
      "grp": "Исход",
+     "name": "Ничья",
+     "our": 9,
+     "odds": 10.8,
+     "val": 0
+    },
+    {
+     "grp": "Исход",
      "name": "Победа SC Telstar",
-     "our": 5,
-     "odds": 19.0,
+     "our": 6,
+     "odds": 17.0,
      "val": -1
     }
    ],
    "safe": {
     "name": "Победа PSV Eindhoven",
     "grp": "Исход",
-    "our": 87,
-    "odds": 1.11
+    "our": 86,
+    "odds": 1.12
    },
    "bestval": null
   },
@@ -5405,22 +415,22 @@
      "grp": "Исход",
      "name": "Победа Lazio",
      "our": 18,
-     "odds": 3.68,
+     "odds": 3.67,
      "val": -4
     },
     {
      "grp": "Исход",
      "name": "Ничья",
      "our": 25,
-     "odds": 3.68,
+     "odds": 3.69,
      "val": -1
     },
     {
      "grp": "Исход",
      "name": "Победа AS Roma",
      "our": 57,
-     "odds": 2.12,
-     "val": 3
+     "odds": 2.11,
+     "val": 2
     },
     {
      "grp": "Двойной шанс",
@@ -5550,22 +560,22 @@
      "grp": "Исход",
      "name": "Победа Atlético Madrid",
      "our": 67,
-     "odds": 1.35,
+     "odds": 1.4,
      "val": -1
     },
     {
      "grp": "Исход",
      "name": "Ничья",
      "our": 20,
-     "odds": 5.5,
-     "val": 1
+     "odds": 5.2,
+     "val": 0
     },
     {
      "grp": "Исход",
      "name": "Победа Valencia",
      "our": 14,
-     "odds": 10.6,
-     "val": 5
+     "odds": 9.35,
+     "val": 3
     },
     {
      "grp": "Двойной шанс",
@@ -5606,15 +616,15 @@
      "grp": "Тотал",
      "name": "Больше 2.5",
      "our": 55,
-     "odds": 1.77,
-     "val": -1
+     "odds": 1.73,
+     "val": -2
     },
     {
      "grp": "Тотал",
      "name": "Меньше 2.5",
      "our": 45,
-     "odds": 2.23,
-     "val": 0
+     "odds": 2.28,
+     "val": 1
     },
     {
      "grp": "Тотал",
@@ -5670,9 +680,16 @@
     "name": "Победа Atlético Madrid",
     "grp": "Исход",
     "our": 67,
-    "odds": 1.35
+    "odds": 1.4
    },
-   "bestval": null
+   "bestval": {
+    "name": "Меньше 2.5",
+    "grp": "Тотал",
+    "our": 44,
+    "odds": 2.28,
+    "val": 1,
+    "coinflip": false
+   }
   },
   {
    "sport": "football",
@@ -5688,22 +705,22 @@
      "grp": "Исход",
      "name": "Победа Willem II",
      "our": 32,
-     "odds": 2.72,
+     "odds": 2.86,
      "val": -1
     },
     {
      "grp": "Исход",
      "name": "Ничья",
      "our": 25,
-     "odds": 3.58,
+     "odds": 3.57,
      "val": -1
     },
     {
      "grp": "Исход",
      "name": "Победа ADO Den Haag",
      "our": 43,
-     "odds": 2.53,
-     "val": 1
+     "odds": 2.43,
+     "val": 0
     },
     {
      "grp": "Двойной шанс",
@@ -5964,21 +981,21 @@
      "grp": "Исход",
      "name": "Победа Arsenal",
      "our": 61,
-     "odds": 1.69,
+     "odds": 1.68,
      "val": 0
     },
     {
      "grp": "Исход",
      "name": "Ничья",
      "our": 24,
-     "odds": 4.16,
+     "odds": 4.17,
      "val": 0
     },
     {
      "grp": "Исход",
      "name": "Победа Bournemouth",
      "our": 15,
-     "odds": 5.49,
+     "odds": 5.59,
      "val": -2
     },
     {
@@ -6109,22 +1126,22 @@
      "grp": "Исход",
      "name": "Победа Brighton and Hove Albion",
      "our": 64,
-     "odds": 1.73,
-     "val": 1
+     "odds": 1.77,
+     "val": 2
     },
     {
      "grp": "Исход",
      "name": "Ничья",
      "our": 21,
-     "odds": 4.21,
+     "odds": 4.16,
      "val": -2
     },
     {
      "grp": "Исход",
      "name": "Победа Everton",
      "our": 16,
-     "odds": 5.03,
-     "val": -2
+     "odds": 4.72,
+     "val": -3
     },
     {
      "grp": "Двойной шанс",
@@ -6165,15 +1182,15 @@
      "grp": "Тотал",
      "name": "Больше 2.5",
      "our": 56,
-     "odds": 1.79,
-     "val": 0
+     "odds": 1.76,
+     "val": -1
     },
     {
      "grp": "Тотал",
      "name": "Меньше 2.5",
      "our": 44,
-     "odds": 2.19,
-     "val": -1
+     "odds": 2.23,
+     "val": 0
     },
     {
      "grp": "Тотал",
@@ -6229,7 +1246,7 @@
     "name": "Победа Brighton and Hove Albion",
     "grp": "Исход",
     "our": 64,
-    "odds": 1.73
+    "odds": 1.77
    },
    "bestval": null
   },
@@ -6675,22 +1692,22 @@
      "grp": "Исход",
      "name": "Победа Lincoln City",
      "our": 36,
-     "odds": 3.38,
-     "val": 3
+     "odds": 3.25,
+     "val": 2
     },
     {
      "grp": "Исход",
      "name": "Ничья",
      "our": 26,
-     "odds": 3.58,
+     "odds": 3.48,
      "val": -1
     },
     {
      "grp": "Исход",
      "name": "Победа Norwich City",
      "our": 38,
-     "odds": 2.02,
-     "val": -3
+     "odds": 2.1,
+     "val": -2
     },
     {
      "grp": "Двойной шанс",
@@ -7130,22 +2147,22 @@
     {
      "grp": "Исход",
      "name": "Победа Rennes",
-     "our": 39,
-     "odds": 2.53,
+     "our": 41,
+     "odds": 2.43,
      "val": 0
     },
     {
      "grp": "Исход",
      "name": "Ничья",
      "our": 26,
-     "odds": 3.72,
+     "odds": 3.75,
      "val": 0
     },
     {
      "grp": "Исход",
      "name": "Победа AS Monaco",
-     "our": 35,
-     "odds": 2.85,
+     "our": 33,
+     "odds": 2.97,
      "val": 0
     }
    ],
@@ -7166,22 +2183,22 @@
      "grp": "Исход",
      "name": "Победа Coventry City",
      "our": 41,
-     "odds": 3.8,
-     "val": 7
+     "odds": 4.05,
+     "val": 8
     },
     {
      "grp": "Исход",
      "name": "Ничья",
      "our": 25,
-     "odds": 3.63,
+     "odds": 3.69,
      "val": -1
     },
     {
      "grp": "Исход",
      "name": "Победа Aston Villa",
      "our": 34,
-     "odds": 2.1,
-     "val": -3
+     "odds": 2.01,
+     "val": -4
     },
     {
      "grp": "Двойной шанс",
@@ -7222,14 +2239,14 @@
      "grp": "Тотал",
      "name": "Больше 2.5",
      "our": 55,
-     "odds": 1.69,
-     "val": -2
+     "odds": 1.68,
+     "val": -3
     },
     {
      "grp": "Тотал",
      "name": "Меньше 2.5",
      "our": 45,
-     "odds": 2.36,
+     "odds": 2.38,
      "val": 2
     },
     {
@@ -7292,7 +2309,7 @@
     "name": "Меньше 2.5",
     "grp": "Тотал",
     "our": 43,
-    "odds": 2.36,
+    "odds": 2.38,
     "val": 2,
     "coinflip": false
    }
@@ -7318,14 +2335,14 @@
      "grp": "Исход",
      "name": "Ничья",
      "our": 12,
-     "odds": 4.45,
+     "odds": 4.51,
      "val": -5
     },
     {
      "grp": "Исход",
      "name": "Победа Bayern Munich",
      "our": 76,
-     "odds": 1.87,
+     "odds": 1.86,
      "val": 5
     },
     {
@@ -7431,7 +2448,7 @@
     "name": "Победа Bayern Munich",
     "grp": "Исход",
     "our": 76,
-    "odds": 1.87
+    "odds": 1.86
    },
    "bestval": {
     "name": "Больше 3.5",
@@ -8181,7 +3198,7 @@
      "grp": "Исход",
      "name": "Ничья",
      "our": 26,
-     "odds": 3.56,
+     "odds": 3.58,
      "val": -1
     },
     {
@@ -8230,14 +3247,14 @@
      "grp": "Тотал",
      "name": "Больше 2.5",
      "our": 47,
-     "odds": 1.87,
+     "odds": 1.88,
      "val": -4
     },
     {
      "grp": "Тотал",
      "name": "Меньше 2.5",
      "our": 53,
-     "odds": 2.08,
+     "odds": 2.07,
      "val": 3
     },
     {
@@ -8300,7 +3317,7 @@
     "name": "Меньше 2.5",
     "grp": "Тотал",
     "our": 50,
-    "odds": 2.08,
+    "odds": 2.07,
     "val": 3,
     "coinflip": false
    }
@@ -8326,14 +3343,14 @@
      "grp": "Исход",
      "name": "Ничья",
      "our": 26,
-     "odds": 3.72,
+     "odds": 3.74,
      "val": 0
     },
     {
      "grp": "Исход",
      "name": "Победа Marseille",
      "our": 30,
-     "odds": 3.31,
+     "odds": 3.3,
      "val": 0
     }
    ],
@@ -8354,22 +3371,22 @@
      "grp": "Исход",
      "name": "Победа Real Madrid",
      "our": 80,
-     "odds": 1.15,
+     "odds": 1.16,
      "val": -1
     },
     {
      "grp": "Исход",
      "name": "Ничья",
      "our": 13,
-     "odds": 10.0,
-     "val": 4
+     "odds": 9.55,
+     "val": 3
     },
     {
      "grp": "Исход",
      "name": "Победа CA Osasuna",
      "our": 7,
-     "odds": 21.0,
-     "val": 6
+     "odds": 20.0,
+     "val": 5
     },
     {
      "grp": "Двойной шанс",
@@ -8474,7 +3491,7 @@
     "name": "Победа Real Madrid",
     "grp": "Исход",
     "our": 80,
-    "odds": 1.15
+    "odds": 1.16
    },
    "bestval": {
     "name": "Меньше 3.5",
@@ -8644,22 +3661,22 @@
      "grp": "Исход",
      "name": "Победа Juventus",
      "our": 72,
-     "odds": 1.48,
-     "val": 1
+     "odds": 1.44,
+     "val": 0
     },
     {
      "grp": "Исход",
      "name": "Ничья",
      "our": 17,
-     "odds": 4.89,
+     "odds": 5.04,
      "val": -2
     },
     {
      "grp": "Исход",
      "name": "Победа Monza",
      "our": 11,
-     "odds": 7.31,
-     "val": -2
+     "odds": 8.1,
+     "val": -1
     },
     {
      "grp": "Двойной шанс",
@@ -8764,7 +3781,7 @@
     "name": "Победа Juventus",
     "grp": "Исход",
     "our": 72,
-    "odds": 1.48
+    "odds": 1.44
    },
    "bestval": {
     "name": "Больше 2.5",
@@ -8960,48 +3977,6 @@
  "mma": [
   {
    "sport": "mma",
-   "ev": "Nilson Rojas — Roque Conceicao",
-   "when": "2026-12-12 22:15",
-   "iso": "2026-12-12T22:15:00Z",
-   "fav": "Roque Conceicao",
-   "odds": 1.42,
-   "ourm": 66,
-   "extm": 66,
-   "val": -6,
-   "modeled": false,
-   "rec": false,
-   "caution": false
-  },
-  {
-   "sport": "mma",
-   "ev": "Angela Hill — Shanelle Dyer",
-   "when": "2026-12-12 22:45",
-   "iso": "2026-12-12T22:45:00Z",
-   "fav": "Shanelle Dyer",
-   "odds": 1.34,
-   "ourm": 70,
-   "extm": 70,
-   "val": -6,
-   "modeled": false,
-   "rec": false,
-   "caution": false
-  },
-  {
-   "sport": "mma",
-   "ev": "John Yannis — Malcolm Wellmaker",
-   "when": "2026-12-12 23:15",
-   "iso": "2026-12-12T23:15:00Z",
-   "fav": "Malcolm Wellmaker",
-   "odds": 1.59,
-   "ourm": 56,
-   "extm": 59,
-   "val": -11,
-   "modeled": true,
-   "rec": false,
-   "caution": false
-  },
-  {
-   "sport": "mma",
    "ev": "Jacqueline Cavalcanti — Michelle Montague",
    "when": "2026-12-12 23:45",
    "iso": "2026-12-12T23:45:00Z",
@@ -9020,7 +3995,7 @@
    "when": "2026-12-13 00:15",
    "iso": "2026-12-13T00:15:00Z",
    "fav": "Quentin Pasley",
-   "odds": 1.27,
+   "odds": 1.26,
    "ourm": 74,
    "extm": 74,
    "val": -6,
@@ -9034,9 +4009,9 @@
    "when": "2026-12-13 00:45",
    "iso": "2026-12-13T00:45:00Z",
    "fav": "Cody Haddon",
-   "odds": 1.27,
-   "ourm": 75,
-   "extm": 75,
+   "odds": 1.25,
+   "ourm": 76,
+   "extm": 76,
    "val": -5,
    "modeled": false,
    "rec": false,
@@ -9048,9 +4023,9 @@
    "when": "2026-12-13 01:15",
    "iso": "2026-12-13T01:15:00Z",
    "fav": "Chris Padilla",
-   "odds": 1.49,
+   "odds": 1.51,
    "ourm": 60,
-   "extm": 63,
+   "extm": 62,
    "val": -10,
    "modeled": true,
    "rec": false,
@@ -9062,9 +4037,9 @@
    "when": "2026-12-13 01:45",
    "iso": "2026-12-13T01:45:00Z",
    "fav": "Ethyn Ewing",
-   "odds": 1.35,
-   "ourm": 71,
-   "extm": 71,
+   "odds": 1.36,
+   "ourm": 70,
+   "extm": 70,
    "val": -4,
    "modeled": false,
    "rec": false,
@@ -9090,9 +4065,9 @@
    "when": "2026-12-13 02:45",
    "iso": "2026-12-13T02:45:00Z",
    "fav": "King Green",
-   "odds": 1.4,
-   "ourm": 66,
-   "extm": 68,
+   "odds": 1.43,
+   "ourm": 65,
+   "extm": 67,
    "val": -8,
    "modeled": true,
    "rec": false,
@@ -9104,9 +4079,9 @@
    "when": "2026-12-13 03:15",
    "iso": "2026-12-13T03:15:00Z",
    "fav": "Brandon Moreno",
-   "odds": 1.43,
+   "odds": 1.41,
    "ourm": 64,
-   "extm": 67,
+   "extm": 68,
    "val": -9,
    "modeled": true,
    "rec": false,
@@ -9118,9 +4093,9 @@
    "when": "2026-12-13 03:45",
    "iso": "2026-12-13T03:45:00Z",
    "fav": "Sergey Pavlovich",
-   "odds": 1.54,
-   "ourm": 58,
-   "extm": 62,
+   "odds": 1.55,
+   "ourm": 57,
+   "extm": 61,
    "val": -11,
    "modeled": true,
    "rec": false,
@@ -9132,10 +4107,10 @@
    "when": "2026-12-13 04:15",
    "iso": "2026-12-13T04:15:00Z",
    "fav": "Charles Oliveira",
-   "odds": 1.67,
-   "ourm": 59,
-   "extm": 57,
-   "val": -1,
+   "odds": 1.65,
+   "ourm": 60,
+   "extm": 58,
+   "val": -2,
    "modeled": true,
    "rec": false,
    "caution": false
@@ -9170,6 +4145,34 @@
   },
   {
    "sport": "mma",
+   "ev": "Alexa Grasso — Natalia Silva",
+   "when": "2027-01-01 03:00",
+   "iso": "2027-01-01T03:00:00Z",
+   "fav": "Natalia Silva",
+   "odds": 1.29,
+   "ourm": 67,
+   "extm": 71,
+   "val": -14,
+   "modeled": true,
+   "rec": false,
+   "caution": false
+  },
+  {
+   "sport": "mma",
+   "ev": "Max Holloway — Paddy Pimblett",
+   "when": "2027-01-01 03:00",
+   "iso": "2027-01-01T03:00:00Z",
+   "fav": "Max Holloway",
+   "odds": 1.5,
+   "ourm": 61,
+   "extm": 61,
+   "val": -8,
+   "modeled": true,
+   "rec": false,
+   "caution": false
+  },
+  {
+   "sport": "mma",
    "ev": "Natalia Silva — Valentina Shevchenko",
    "when": "2027-01-01 03:00",
    "iso": "2027-01-01T03:00:00Z",
@@ -9185,27 +4188,27 @@
  ],
  "calib": {
   "all": {
-   "n": 384,
-   "hits": 210,
-   "exp": 214.0,
-   "brier": 0.229
+   "n": 404,
+   "hits": 219,
+   "exp": 225.3,
+   "brier": 0.228
   },
   "1x2": {
-   "n": 67,
-   "hits": 30,
-   "exp": 34.3,
-   "brier": 0.24
+   "n": 71,
+   "hits": 32,
+   "exp": 36.3,
+   "brier": 0.246
   },
   "ou": {
-   "n": 188,
-   "hits": 104,
-   "exp": 104.0,
-   "brier": 0.213
+   "n": 200,
+   "hits": 110,
+   "exp": 111.0,
+   "brier": 0.21
   },
   "btts": {
-   "n": 64,
-   "hits": 39,
-   "exp": 34.5,
+   "n": 68,
+   "hits": 40,
+   "exp": 36.7,
    "brier": 0.26
   },
   "tennis": {
@@ -9221,9 +4224,9 @@
    "brier": 0.256
   },
   "clv": {
-   "n": 1489,
-   "avg": 0.5,
-   "pos": 429
+   "n": 1548,
+   "avg": 0.4,
+   "pos": 452
   }
  }
 }
