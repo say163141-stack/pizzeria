@@ -1,7 +1,28 @@
 {
- "updated": "22.12.2026 15:33 UTC",
+ "updated": "23.12.2026 15:29 UTC",
  "book": "1xBet",
  "football": [
+  {
+   "sport": "football",
+   "ev": "Crystal Palace — Arsenal",
+   "when": "2026-12-27 19:00",
+   "iso": "2026-12-27T19:00:00Z",
+   "league": "АПЛ",
+   "market": "Меньше 2.5",
+   "grp": "Тотал",
+   "our": 46,
+   "odds": 2.42,
+   "val": 12,
+   "stake": 0.82,
+   "homeOut": 0,
+   "awayOut": 0,
+   "adj": 0.63,
+   "homeKey": [],
+   "awayKey": [],
+   "midweek": false,
+   "coinflip": false,
+   "caution": false
+  },
   {
    "sport": "football",
    "ev": "Hull City — Liverpool",
@@ -1711,21 +1732,21 @@
      "grp": "Исход",
      "name": "Победа Preston North End",
      "our": 33,
-     "odds": 2.42,
+     "odds": 2.43,
      "val": -2
     },
     {
      "grp": "Исход",
      "name": "Ничья",
      "our": 24,
-     "odds": 3.3,
+     "odds": 3.26,
      "val": -2
     },
     {
      "grp": "Исход",
      "name": "Победа Derby County",
      "our": 42,
-     "odds": 2.83,
+     "odds": 2.85,
      "val": 2
     },
     {
@@ -2959,108 +2980,293 @@
     "val": 1,
     "coinflip": false
    }
+  },
+  {
+   "sport": "football",
+   "ev": "Manchester United — Nottingham Forest",
+   "when": "2026-12-27 16:30",
+   "iso": "2026-12-27T16:30:00Z",
+   "league": "АПЛ",
+   "fav": "Manchester United",
+   "modeled": true,
+   "topscore": "1–1",
+   "markets": [
+    {
+     "grp": "Исход",
+     "name": "Победа Manchester United",
+     "our": 49,
+     "odds": 2.2,
+     "val": 1
+    },
+    {
+     "grp": "Исход",
+     "name": "Ничья",
+     "our": 24,
+     "odds": 3.82,
+     "val": -1
+    },
+    {
+     "grp": "Исход",
+     "name": "Победа Nottingham Forest",
+     "our": 27,
+     "odds": 3.35,
+     "val": -1
+    },
+    {
+     "grp": "Двойной шанс",
+     "name": "Manchester United не проиграет (1X)",
+     "our": 73,
+     "odds": null,
+     "val": null
+    },
+    {
+     "grp": "Двойной шанс",
+     "name": "Nottingham Forest не проиграет (X2)",
+     "our": 51,
+     "odds": null,
+     "val": null
+    },
+    {
+     "grp": "Двойной шанс",
+     "name": "без ничьей (12)",
+     "our": 76,
+     "odds": null,
+     "val": null
+    },
+    {
+     "grp": "Тотал",
+     "name": "Больше 1.5",
+     "our": 79,
+     "odds": null,
+     "val": null
+    },
+    {
+     "grp": "Тотал",
+     "name": "Меньше 1.5",
+     "our": 21,
+     "odds": null,
+     "val": null
+    },
+    {
+     "grp": "Тотал",
+     "name": "Больше 2.5",
+     "our": 55,
+     "odds": 1.74,
+     "val": -1
+    },
+    {
+     "grp": "Тотал",
+     "name": "Меньше 2.5",
+     "our": 45,
+     "odds": 2.27,
+     "val": 0
+    },
+    {
+     "grp": "Тотал",
+     "name": "Больше 3.5",
+     "our": 33,
+     "odds": null,
+     "val": null
+    },
+    {
+     "grp": "Тотал",
+     "name": "Меньше 3.5",
+     "our": 67,
+     "odds": null,
+     "val": null
+    },
+    {
+     "grp": "Обе забьют",
+     "name": "Да",
+     "our": 57,
+     "odds": null,
+     "val": null
+    },
+    {
+     "grp": "Обе забьют",
+     "name": "Нет",
+     "our": 43,
+     "odds": null,
+     "val": null
+    },
+    {
+     "grp": "Точный счёт",
+     "name": "1–1",
+     "our": 11,
+     "odds": null,
+     "val": null
+    },
+    {
+     "grp": "Точный счёт",
+     "name": "2–1",
+     "our": 10,
+     "odds": null,
+     "val": null
+    },
+    {
+     "grp": "Точный счёт",
+     "name": "1–0",
+     "our": 9,
+     "odds": null,
+     "val": null
+    }
+   ],
+   "safe": {
+    "name": "Manchester United не проиграет (1X)",
+    "grp": "Двойной шанс",
+    "our": 73,
+    "odds": null
+   },
+   "bestval": null
+  },
+  {
+   "sport": "football",
+   "ev": "Crystal Palace — Arsenal",
+   "when": "2026-12-27 19:00",
+   "iso": "2026-12-27T19:00:00Z",
+   "league": "АПЛ",
+   "fav": "Arsenal",
+   "modeled": true,
+   "topscore": "0–1",
+   "markets": [
+    {
+     "grp": "Исход",
+     "name": "Победа Crystal Palace",
+     "our": 14,
+     "odds": 7.38,
+     "val": 1
+    },
+    {
+     "grp": "Исход",
+     "name": "Ничья",
+     "our": 23,
+     "odds": 4.88,
+     "val": 1
+    },
+    {
+     "grp": "Исход",
+     "name": "Победа Arsenal",
+     "our": 63,
+     "odds": 1.48,
+     "val": -1
+    },
+    {
+     "grp": "Двойной шанс",
+     "name": "Crystal Palace не проиграет (1X)",
+     "our": 37,
+     "odds": null,
+     "val": null
+    },
+    {
+     "grp": "Двойной шанс",
+     "name": "Arsenal не проиграет (X2)",
+     "our": 86,
+     "odds": null,
+     "val": null
+    },
+    {
+     "grp": "Двойной шанс",
+     "name": "без ничьей (12)",
+     "our": 77,
+     "odds": null,
+     "val": null
+    },
+    {
+     "grp": "Тотал",
+     "name": "Больше 1.5",
+     "our": 70,
+     "odds": null,
+     "val": null
+    },
+    {
+     "grp": "Тотал",
+     "name": "Меньше 1.5",
+     "our": 30,
+     "odds": null,
+     "val": null
+    },
+    {
+     "grp": "Тотал",
+     "name": "Больше 2.5",
+     "our": 44,
+     "odds": 1.66,
+     "val": -9
+    },
+    {
+     "grp": "Тотал",
+     "name": "Меньше 2.5",
+     "our": 56,
+     "odds": 2.42,
+     "val": 12
+    },
+    {
+     "grp": "Тотал",
+     "name": "Больше 3.5",
+     "our": 23,
+     "odds": null,
+     "val": null
+    },
+    {
+     "grp": "Тотал",
+     "name": "Меньше 3.5",
+     "our": 77,
+     "odds": null,
+     "val": null
+    },
+    {
+     "grp": "Обе забьют",
+     "name": "Да",
+     "our": 41,
+     "odds": null,
+     "val": null
+    },
+    {
+     "grp": "Обе забьют",
+     "name": "Нет",
+     "our": 59,
+     "odds": null,
+     "val": null
+    },
+    {
+     "grp": "Точный счёт",
+     "name": "0–1",
+     "our": 15,
+     "odds": null,
+     "val": null
+    },
+    {
+     "grp": "Точный счёт",
+     "name": "0–2",
+     "our": 13,
+     "odds": null,
+     "val": null
+    },
+    {
+     "grp": "Точный счёт",
+     "name": "1–1",
+     "our": 10,
+     "odds": null,
+     "val": null
+    }
+   ],
+   "safe": {
+    "name": "Победа Arsenal",
+    "grp": "Исход",
+    "our": 63,
+    "odds": 1.48
+   },
+   "bestval": {
+    "name": "Меньше 2.5",
+    "grp": "Тотал",
+    "our": 46,
+    "odds": 2.42,
+    "val": 12,
+    "coinflip": false
+   }
   }
  ],
  "tennis": [],
  "mma": [
-  {
-   "sport": "mma",
-   "ev": "Ilia Topuria — Justin Gaethje",
-   "when": "2026-12-31 05:00",
-   "iso": "2026-12-31T05:00:00Z",
-   "fav": "Ilia Topuria",
-   "odds": 1.41,
-   "ourm": 64,
-   "extm": 71,
-   "val": -9,
-   "modeled": true,
-   "rec": false,
-   "caution": false
-  },
-  {
-   "sport": "mma",
-   "ev": "Conor McGregor — Jorge Masvidal",
-   "when": "2026-12-31 17:00",
-   "iso": "2026-12-31T17:00:00Z",
-   "fav": "Conor McGregor",
-   "odds": 1.64,
-   "ourm": 56,
-   "extm": 56,
-   "val": -8,
-   "modeled": true,
-   "rec": false,
-   "caution": false
-  },
-  {
-   "sport": "mma",
-   "ev": "Alexa Grasso — Natalia Silva",
-   "when": "2027-01-01 03:00",
-   "iso": "2027-01-01T03:00:00Z",
-   "fav": "Natalia Silva",
-   "odds": 1.29,
-   "ourm": 67,
-   "extm": 71,
-   "val": -14,
-   "modeled": true,
-   "rec": false,
-   "caution": false
-  },
-  {
-   "sport": "mma",
-   "ev": "Khamzat Chimaev — Paulo Henrique Costa",
-   "when": "2027-01-01 03:00",
-   "iso": "2027-01-01T03:00:00Z",
-   "fav": "Khamzat Chimaev",
-   "odds": 1.16,
-   "ourm": 79,
-   "extm": 79,
-   "val": -9,
-   "modeled": false,
-   "rec": false,
-   "caution": false
-  },
-  {
-   "sport": "mma",
-   "ev": "Khamzat Chimaev — Sean Strickland",
-   "when": "2027-01-01 03:00",
-   "iso": "2027-01-01T03:00:00Z",
-   "fav": "Khamzat Chimaev",
-   "odds": 1.58,
-   "ourm": 58,
-   "extm": 63,
-   "val": -8,
-   "modeled": true,
-   "rec": false,
-   "caution": false
-  },
-  {
-   "sport": "mma",
-   "ev": "Max Holloway — Paddy Pimblett",
-   "when": "2027-01-01 03:00",
-   "iso": "2027-01-01T03:00:00Z",
-   "fav": "Max Holloway",
-   "odds": 1.5,
-   "ourm": 61,
-   "extm": 61,
-   "val": -8,
-   "modeled": true,
-   "rec": false,
-   "caution": false
-  },
-  {
-   "sport": "mma",
-   "ev": "Natalia Silva — Valentina Shevchenko",
-   "when": "2027-01-01 03:00",
-   "iso": "2027-01-01T03:00:00Z",
-   "fav": "Valentina Shevchenko",
-   "odds": 1.48,
-   "ourm": 60,
-   "extm": 62,
-   "val": -11,
-   "modeled": true,
-   "rec": false,
-   "caution": false
-  },
   {
    "sport": "mma",
    "ev": "Steve Garcia Jr. — Yair Rodriguez",
