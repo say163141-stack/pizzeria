@@ -1,5 +1,5 @@
 {
- "updated": "23.12.2026 15:29 UTC",
+ "updated": "24.12.2026 15:25 UTC",
  "book": "1xBet",
  "football": [
   {
@@ -94,13 +94,34 @@
    "league": "АПЛ",
    "market": "Меньше 2.5",
    "grp": "Тотал",
-   "our": 43,
-   "odds": 2.38,
-   "val": 2,
-   "stake": 0.18,
+   "our": 42,
+   "odds": 2.45,
+   "val": 3,
+   "stake": 0.2,
    "homeOut": 0,
    "awayOut": 0,
    "adj": 0.431,
+   "homeKey": [],
+   "awayKey": [],
+   "midweek": false,
+   "coinflip": false,
+   "caution": false
+  },
+  {
+   "sport": "football",
+   "ev": "Everton — Sunderland",
+   "when": "2026-12-26 15:00",
+   "iso": "2026-12-26T15:00:00Z",
+   "league": "АПЛ",
+   "market": "Больше 2.5",
+   "grp": "Тотал",
+   "our": 46,
+   "odds": 2.23,
+   "val": 3,
+   "stake": 0.24,
+   "homeOut": 0,
+   "awayOut": 0,
+   "adj": 0.49,
    "homeKey": [],
    "awayKey": [],
    "midweek": false,
@@ -130,27 +151,6 @@
   },
   {
    "sport": "football",
-   "ev": "Everton — Sunderland",
-   "when": "2026-12-26 15:00",
-   "iso": "2026-12-26T15:00:00Z",
-   "league": "АПЛ",
-   "market": "Больше 2.5",
-   "grp": "Тотал",
-   "our": 47,
-   "odds": 2.15,
-   "val": 1,
-   "stake": 0.11,
-   "homeOut": 0,
-   "awayOut": 0,
-   "adj": 0.49,
-   "homeKey": [],
-   "awayKey": [],
-   "midweek": false,
-   "coinflip": false,
-   "caution": false
-  },
-  {
-   "sport": "football",
    "ev": "Coventry City — Chelsea",
    "when": "2026-12-27 14:00",
    "iso": "2026-12-27T14:00:00Z",
@@ -164,6 +164,27 @@
    "homeOut": 0,
    "awayOut": 0,
    "adj": 0.342,
+   "homeKey": [],
+   "awayKey": [],
+   "midweek": false,
+   "coinflip": false,
+   "caution": false
+  },
+  {
+   "sport": "football",
+   "ev": "Manchester United — Nottingham Forest",
+   "when": "2026-12-27 16:30",
+   "iso": "2026-12-27T16:30:00Z",
+   "league": "АПЛ",
+   "market": "Меньше 2.5",
+   "grp": "Тотал",
+   "our": 44,
+   "odds": 2.32,
+   "val": 1,
+   "stake": 0.17,
+   "homeOut": 0,
+   "awayOut": 0,
+   "adj": 0.492,
    "homeKey": [],
    "awayKey": [],
    "midweek": false,
@@ -745,21 +766,21 @@
      "grp": "Исход",
      "name": "Победа Ipswich Town",
      "our": 32,
-     "odds": 4.67,
-     "val": 6
+     "odds": 4.83,
+     "val": 7
     },
     {
      "grp": "Исход",
      "name": "Ничья",
      "our": 25,
-     "odds": 4.21,
-     "val": 0
+     "odds": 4.31,
+     "val": 1
     },
     {
      "grp": "Исход",
      "name": "Победа Brentford",
      "our": 43,
-     "odds": 1.77,
+     "odds": 1.74,
      "val": -3
     },
     {
@@ -801,15 +822,15 @@
      "grp": "Тотал",
      "name": "Больше 2.5",
      "our": 55,
-     "odds": 1.68,
-     "val": -2
+     "odds": 1.65,
+     "val": -3
     },
     {
      "grp": "Тотал",
      "name": "Меньше 2.5",
      "our": 45,
-     "odds": 2.38,
-     "val": 2
+     "odds": 2.45,
+     "val": 3
     },
     {
      "grp": "Тотал",
@@ -870,9 +891,9 @@
    "bestval": {
     "name": "Меньше 2.5",
     "grp": "Тотал",
-    "our": 43,
-    "odds": 2.38,
-    "val": 2,
+    "our": 42,
+    "odds": 2.45,
+    "val": 3,
     "coinflip": false
    }
   },
@@ -1035,22 +1056,22 @@
      "grp": "Исход",
      "name": "Победа Everton",
      "our": 49,
-     "odds": 1.88,
+     "odds": 1.93,
      "val": -1
     },
     {
      "grp": "Исход",
      "name": "Ничья",
      "our": 25,
-     "odds": 3.67,
+     "odds": 3.59,
      "val": -1
     },
     {
      "grp": "Исход",
      "name": "Победа Sunderland",
      "our": 26,
-     "odds": 4.72,
-     "val": 3
+     "odds": 4.57,
+     "val": 2
     },
     {
      "grp": "Двойной шанс",
@@ -1091,15 +1112,15 @@
      "grp": "Тотал",
      "name": "Больше 2.5",
      "our": 48,
-     "odds": 2.15,
-     "val": 1
+     "odds": 2.23,
+     "val": 3
     },
     {
      "grp": "Тотал",
      "name": "Меньше 2.5",
      "our": 52,
-     "odds": 1.81,
-     "val": -2
+     "odds": 1.76,
+     "val": -3
     },
     {
      "grp": "Тотал",
@@ -1160,9 +1181,9 @@
    "bestval": {
     "name": "Больше 2.5",
     "grp": "Тотал",
-    "our": 47,
-    "odds": 2.15,
-    "val": 1,
+    "our": 46,
+    "odds": 2.23,
+    "val": 3,
     "coinflip": false
    }
   },
@@ -1456,22 +1477,22 @@
      "grp": "Исход",
      "name": "Победа Cardiff City",
      "our": 44,
-     "odds": 2.01,
+     "odds": 2.1,
      "val": -1
     },
     {
      "grp": "Исход",
      "name": "Ничья",
      "our": 26,
-     "odds": 3.9,
+     "odds": 3.84,
      "val": 0
     },
     {
      "grp": "Исход",
      "name": "Победа Millwall",
      "our": 31,
-     "odds": 3.16,
-     "val": 0
+     "odds": 3.0,
+     "val": -1
     },
     {
      "grp": "Двойной шанс",
@@ -2995,21 +3016,21 @@
      "grp": "Исход",
      "name": "Победа Manchester United",
      "our": 49,
-     "odds": 2.2,
-     "val": 1
+     "odds": 2.1,
+     "val": 0
     },
     {
      "grp": "Исход",
      "name": "Ничья",
      "our": 24,
-     "odds": 3.82,
+     "odds": 3.88,
      "val": -1
     },
     {
      "grp": "Исход",
      "name": "Победа Nottingham Forest",
      "our": 27,
-     "odds": 3.35,
+     "odds": 3.56,
      "val": -1
     },
     {
@@ -3051,15 +3072,15 @@
      "grp": "Тотал",
      "name": "Больше 2.5",
      "our": 55,
-     "odds": 1.74,
-     "val": -1
+     "odds": 1.71,
+     "val": -2
     },
     {
      "grp": "Тотал",
      "name": "Меньше 2.5",
      "our": 45,
-     "odds": 2.27,
-     "val": 0
+     "odds": 2.32,
+     "val": 1
     },
     {
      "grp": "Тотал",
@@ -3117,7 +3138,14 @@
     "our": 73,
     "odds": null
    },
-   "bestval": null
+   "bestval": {
+    "name": "Меньше 2.5",
+    "grp": "Тотал",
+    "our": 44,
+    "odds": 2.32,
+    "val": 1,
+    "coinflip": false
+   }
   },
   {
    "sport": "football",
@@ -3267,6 +3295,104 @@
  ],
  "tennis": [],
  "mma": [
+  {
+   "sport": "mma",
+   "ev": "Ilia Topuria — Justin Gaethje",
+   "when": "2026-12-31 05:00",
+   "iso": "2026-12-31T05:00:00Z",
+   "fav": "Ilia Topuria",
+   "odds": 1.36,
+   "ourm": 62,
+   "extm": 68,
+   "val": -15,
+   "modeled": true,
+   "rec": false,
+   "caution": false
+  },
+  {
+   "sport": "mma",
+   "ev": "Conor McGregor — Jorge Masvidal",
+   "when": "2026-12-31 17:00",
+   "iso": "2026-12-31T17:00:00Z",
+   "fav": "Conor McGregor",
+   "odds": 1.64,
+   "ourm": 56,
+   "extm": 56,
+   "val": -8,
+   "modeled": true,
+   "rec": false,
+   "caution": false
+  },
+  {
+   "sport": "mma",
+   "ev": "Alexa Grasso — Natalia Silva",
+   "when": "2027-01-01 03:00",
+   "iso": "2027-01-01T03:00:00Z",
+   "fav": "Natalia Silva",
+   "odds": 1.29,
+   "ourm": 67,
+   "extm": 71,
+   "val": -14,
+   "modeled": true,
+   "rec": false,
+   "caution": false
+  },
+  {
+   "sport": "mma",
+   "ev": "Khamzat Chimaev — Paulo Henrique Costa",
+   "when": "2027-01-01 03:00",
+   "iso": "2027-01-01T03:00:00Z",
+   "fav": "Khamzat Chimaev",
+   "odds": 1.16,
+   "ourm": 79,
+   "extm": 79,
+   "val": -9,
+   "modeled": false,
+   "rec": false,
+   "caution": false
+  },
+  {
+   "sport": "mma",
+   "ev": "Khamzat Chimaev — Sean Strickland",
+   "when": "2027-01-01 03:00",
+   "iso": "2027-01-01T03:00:00Z",
+   "fav": "Khamzat Chimaev",
+   "odds": 1.58,
+   "ourm": 58,
+   "extm": 63,
+   "val": -8,
+   "modeled": true,
+   "rec": false,
+   "caution": false
+  },
+  {
+   "sport": "mma",
+   "ev": "Max Holloway — Paddy Pimblett",
+   "when": "2027-01-01 03:00",
+   "iso": "2027-01-01T03:00:00Z",
+   "fav": "Max Holloway",
+   "odds": 1.5,
+   "ourm": 61,
+   "extm": 61,
+   "val": -8,
+   "modeled": true,
+   "rec": false,
+   "caution": false
+  },
+  {
+   "sport": "mma",
+   "ev": "Natalia Silva — Valentina Shevchenko",
+   "when": "2027-01-01 03:00",
+   "iso": "2027-01-01T03:00:00Z",
+   "fav": "Valentina Shevchenko",
+   "odds": 1.48,
+   "ourm": 60,
+   "extm": 62,
+   "val": -11,
+   "modeled": true,
+   "rec": false,
+   "caution": false
+  },
   {
    "sport": "mma",
    "ev": "Steve Garcia Jr. — Yair Rodriguez",
