@@ -61535,7 +61535,7 @@
   "odds": 1.36,
   "iso": "2026-12-31T05:00:00Z",
   "open_odds": 1.36,
-  "close_odds": 1.36,
+  "close_odds": 1.41,
   "match": {
    "a": "Ilia Topuria",
    "b": "Justin Gaethje",
@@ -96940,9 +96940,9 @@
    "fav": "Tottenham Hotspur",
    "key": "1x2"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": true,
+  "actual": "Tottenham Hotspur 1-0 Bournemouth"
  },
  {
   "id": "football|Tottenham Hotspur — Bournemouth|Больше 1.5|2026-12-26",
@@ -96962,9 +96962,9 @@
    "fav": "Tottenham Hotspur",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": false,
+  "actual": "Tottenham Hotspur 1-0 Bournemouth"
  },
  {
   "id": "football|Tottenham Hotspur — Bournemouth|Больше 2.5|2026-12-26",
@@ -96984,9 +96984,9 @@
    "fav": "Tottenham Hotspur",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": false,
+  "actual": "Tottenham Hotspur 1-0 Bournemouth"
  },
  {
   "id": "football|Tottenham Hotspur — Bournemouth|Больше 3.5|2026-12-26",
@@ -97006,9 +97006,9 @@
    "fav": "Tottenham Hotspur",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": false,
+  "actual": "Tottenham Hotspur 1-0 Bournemouth"
  },
  {
   "id": "football|Tottenham Hotspur — Bournemouth|Да|2026-12-26",
@@ -97028,9 +97028,9 @@
    "fav": "Tottenham Hotspur",
    "key": "btts"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": false,
+  "actual": "Tottenham Hotspur 1-0 Bournemouth"
  },
  {
   "id": "football|Ipswich Town — Brentford|Победа Brentford|2026-12-26",
@@ -97050,9 +97050,9 @@
    "fav": "Brentford",
    "key": "1x2"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": false,
+  "actual": "Ipswich Town 0-0 Brentford"
  },
  {
   "id": "football|Ipswich Town — Brentford|Больше 1.5|2026-12-26",
@@ -97072,9 +97072,9 @@
    "fav": "Brentford",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": false,
+  "actual": "Ipswich Town 0-0 Brentford"
  },
  {
   "id": "football|Ipswich Town — Brentford|Больше 2.5|2026-12-26",
@@ -97094,9 +97094,9 @@
    "fav": "Brentford",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": false,
+  "actual": "Ipswich Town 0-0 Brentford"
  },
  {
   "id": "football|Ipswich Town — Brentford|Больше 3.5|2026-12-26",
@@ -97116,9 +97116,9 @@
    "fav": "Brentford",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": false,
+  "actual": "Ipswich Town 0-0 Brentford"
  },
  {
   "id": "football|Ipswich Town — Brentford|Да|2026-12-26",
@@ -97138,9 +97138,9 @@
    "fav": "Brentford",
    "key": "btts"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": false,
+  "actual": "Ipswich Town 0-0 Brentford"
  },
  {
   "id": "football|Fulham — Brighton and Hove Albion|Победа Brighton and Hove Albion|2026-12-26",
@@ -97160,9 +97160,9 @@
    "fav": "Brighton and Hove Albion",
    "key": "1x2"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": true,
+  "actual": "Fulham 0-4 Brighton and Hove Albion"
  },
  {
   "id": "football|Fulham — Brighton and Hove Albion|Больше 1.5|2026-12-26",
@@ -97182,9 +97182,9 @@
    "fav": "Brighton and Hove Albion",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": true,
+  "actual": "Fulham 0-4 Brighton and Hove Albion"
  },
  {
   "id": "football|Fulham — Brighton and Hove Albion|Больше 2.5|2026-12-26",
@@ -97204,9 +97204,9 @@
    "fav": "Brighton and Hove Albion",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": true,
+  "actual": "Fulham 0-4 Brighton and Hove Albion"
  },
  {
   "id": "football|Fulham — Brighton and Hove Albion|Больше 3.5|2026-12-26",
@@ -97226,9 +97226,9 @@
    "fav": "Brighton and Hove Albion",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": true,
+  "actual": "Fulham 0-4 Brighton and Hove Albion"
  },
  {
   "id": "football|Fulham — Brighton and Hove Albion|Да|2026-12-26",
@@ -97248,9 +97248,9 @@
    "fav": "Brighton and Hove Albion",
    "key": "btts"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": false,
+  "actual": "Fulham 0-4 Brighton and Hove Albion"
  },
  {
   "id": "football|Everton — Sunderland|Победа Everton|2026-12-26",
@@ -97270,9 +97270,9 @@
    "fav": "Everton",
    "key": "1x2"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": false,
+  "actual": "Everton 0-2 Sunderland"
  },
  {
   "id": "football|Everton — Sunderland|Больше 1.5|2026-12-26",
@@ -97292,9 +97292,9 @@
    "fav": "Everton",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": true,
+  "actual": "Everton 0-2 Sunderland"
  },
  {
   "id": "football|Everton — Sunderland|Больше 2.5|2026-12-26",
@@ -97314,9 +97314,9 @@
    "fav": "Everton",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": false,
+  "actual": "Everton 0-2 Sunderland"
  },
  {
   "id": "football|Everton — Sunderland|Больше 3.5|2026-12-26",
@@ -97336,9 +97336,9 @@
    "fav": "Everton",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": false,
+  "actual": "Everton 0-2 Sunderland"
  },
  {
   "id": "football|Everton — Sunderland|Да|2026-12-26",
@@ -97358,9 +97358,9 @@
    "fav": "Everton",
    "key": "btts"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": false,
+  "actual": "Everton 0-2 Sunderland"
  },
  {
   "id": "football|Blackburn Rovers — Birmingham City|Победа Birmingham City|2026-12-26",
@@ -98480,9 +98480,9 @@
    "fav": "Liverpool",
    "key": "1x2"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": false,
+  "actual": "Hull City 1-1 Liverpool"
  },
  {
   "id": "football|Hull City — Liverpool|Больше 1.5|2026-12-26",
@@ -98502,9 +98502,9 @@
    "fav": "Liverpool",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": true,
+  "actual": "Hull City 1-1 Liverpool"
  },
  {
   "id": "football|Hull City — Liverpool|Больше 2.5|2026-12-26",
@@ -98524,9 +98524,9 @@
    "fav": "Liverpool",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": false,
+  "actual": "Hull City 1-1 Liverpool"
  },
  {
   "id": "football|Hull City — Liverpool|Больше 3.5|2026-12-26",
@@ -98546,9 +98546,9 @@
    "fav": "Liverpool",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": false,
+  "actual": "Hull City 1-1 Liverpool"
  },
  {
   "id": "football|Hull City — Liverpool|Да|2026-12-26",
@@ -98568,9 +98568,9 @@
    "fav": "Liverpool",
    "key": "btts"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": true,
+  "actual": "Hull City 1-1 Liverpool"
  },
  {
   "id": "football|Newcastle United — Manchester City|Победа Manchester City|2026-12-26",
@@ -98590,9 +98590,9 @@
    "fav": "Manchester City",
    "key": "1x2"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": true,
+  "actual": "Newcastle United 1-2 Manchester City"
  },
  {
   "id": "football|Newcastle United — Manchester City|Больше 1.5|2026-12-26",
@@ -98612,9 +98612,9 @@
    "fav": "Manchester City",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": true,
+  "actual": "Newcastle United 1-2 Manchester City"
  },
  {
   "id": "football|Newcastle United — Manchester City|Больше 2.5|2026-12-26",
@@ -98634,9 +98634,9 @@
    "fav": "Manchester City",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": true,
+  "actual": "Newcastle United 1-2 Manchester City"
  },
  {
   "id": "football|Newcastle United — Manchester City|Больше 3.5|2026-12-26",
@@ -98656,9 +98656,9 @@
    "fav": "Manchester City",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": false,
+  "actual": "Newcastle United 1-2 Manchester City"
  },
  {
   "id": "football|Newcastle United — Manchester City|Да|2026-12-26",
@@ -98678,9 +98678,9 @@
    "fav": "Manchester City",
    "key": "btts"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": true,
+  "actual": "Newcastle United 1-2 Manchester City"
  },
  {
   "id": "football|Coventry City — Chelsea|Победа Chelsea|2026-12-27",
@@ -98803,7 +98803,7 @@
   "odds": 2.2,
   "iso": "2026-12-27T16:30:00Z",
   "open_odds": 2.2,
-  "close_odds": 2.09,
+  "close_odds": 2.12,
   "match": {
    "home": "Manchester United",
    "away": "Nottingham Forest",
@@ -98847,7 +98847,7 @@
   "odds": 1.74,
   "iso": "2026-12-27T16:30:00Z",
   "open_odds": 1.74,
-  "close_odds": 1.66,
+  "close_odds": 1.73,
   "match": {
    "home": "Manchester United",
    "away": "Nottingham Forest",
@@ -98913,7 +98913,7 @@
   "odds": 1.48,
   "iso": "2026-12-27T19:00:00Z",
   "open_odds": 1.48,
-  "close_odds": 1.44,
+  "close_odds": 1.41,
   "match": {
    "home": "Crystal Palace",
    "away": "Arsenal",
@@ -98957,7 +98957,7 @@
   "odds": 1.66,
   "iso": "2026-12-27T19:00:00Z",
   "open_odds": 1.66,
-  "close_odds": 1.64,
+  "close_odds": 1.63,
   "match": {
    "home": "Crystal Palace",
    "away": "Arsenal",
@@ -99023,7 +99023,7 @@
   "odds": 1.88,
   "iso": "2026-12-29T18:00:00Z",
   "open_odds": 1.88,
-  "close_odds": 1.87,
+  "close_odds": 1.74,
   "match": {
    "home": "Wrexham AFC",
    "away": "Blackburn Rovers",
@@ -99177,7 +99177,7 @@
   "odds": 1.81,
   "iso": "2026-12-29T19:30:00Z",
   "open_odds": 1.81,
-  "close_odds": 1.81,
+  "close_odds": 1.84,
   "match": {
    "home": "Tottenham Hotspur",
    "away": "Brighton and Hove Albion",
@@ -99243,7 +99243,7 @@
   "odds": 1.78,
   "iso": "2026-12-29T19:30:00Z",
   "open_odds": 1.78,
-  "close_odds": 1.78,
+  "close_odds": 1.85,
   "match": {
    "home": "Hull City",
    "away": "Leeds United",
@@ -99287,7 +99287,7 @@
   "odds": 2.12,
   "iso": "2026-12-29T19:30:00Z",
   "open_odds": 2.12,
-  "close_odds": 2.12,
+  "close_odds": 2.17,
   "match": {
    "home": "Hull City",
    "away": "Leeds United",
@@ -99353,7 +99353,7 @@
   "odds": 1.26,
   "iso": "2026-12-29T19:45:00Z",
   "open_odds": 1.26,
-  "close_odds": 1.32,
+  "close_odds": 1.34,
   "match": {
    "home": "Middlesbrough",
    "away": "Bolton Wanderers",
@@ -99573,7 +99573,7 @@
   "odds": 1.84,
   "iso": "2026-12-29T19:45:00Z",
   "open_odds": 1.84,
-  "close_odds": 1.89,
+  "close_odds": 2.22,
   "match": {
    "home": "Burnley",
    "away": "Lincoln City",
@@ -99683,7 +99683,7 @@
   "odds": 1.46,
   "iso": "2026-12-29T19:45:00Z",
   "open_odds": 1.46,
-  "close_odds": 1.47,
+  "close_odds": 1.48,
   "match": {
    "home": "Norwich City",
    "away": "Charlton Athletic",
@@ -99903,7 +99903,7 @@
   "odds": 2.08,
   "iso": "2026-12-29T19:45:00Z",
   "open_odds": 2.08,
-  "close_odds": 2.06,
+  "close_odds": 2.04,
   "match": {
    "home": "Millwall",
    "away": "Portsmouth",
@@ -100013,7 +100013,7 @@
   "odds": 1.44,
   "iso": "2026-12-29T19:45:00Z",
   "open_odds": 1.44,
-  "close_odds": 1.45,
+  "close_odds": 1.36,
   "match": {
    "home": "West Bromwich Albion",
    "away": "Preston North End",
@@ -100123,7 +100123,7 @@
   "odds": 2.25,
   "iso": "2026-12-29T19:45:00Z",
   "open_odds": 2.25,
-  "close_odds": 2.26,
+  "close_odds": 2.22,
   "match": {
    "home": "Swansea City",
    "away": "Queens Park Rangers",
@@ -100233,7 +100233,7 @@
   "odds": 1.53,
   "iso": "2026-12-29T19:45:00Z",
   "open_odds": 1.53,
-  "close_odds": 1.51,
+  "close_odds": 1.47,
   "match": {
    "home": "Watford",
    "away": "Wolverhampton Wanderers",
@@ -100563,7 +100563,7 @@
   "odds": 2.46,
   "iso": "2026-12-29T20:15:00Z",
   "open_odds": 2.46,
-  "close_odds": 2.46,
+  "close_odds": 2.41,
   "match": {
    "home": "Southampton",
    "away": "West Ham United",
@@ -100673,7 +100673,7 @@
   "odds": 1.61,
   "iso": "2026-12-30T19:30:00Z",
   "open_odds": 1.61,
-  "close_odds": 1.61,
+  "close_odds": 1.56,
   "match": {
    "home": "Fulham",
    "away": "Arsenal",
@@ -100717,7 +100717,7 @@
   "odds": 1.81,
   "iso": "2026-12-30T19:30:00Z",
   "open_odds": 1.81,
-  "close_odds": 1.81,
+  "close_odds": 1.79,
   "match": {
    "home": "Fulham",
    "away": "Arsenal",
@@ -101003,7 +101003,7 @@
   "odds": 1.67,
   "iso": "2026-12-30T19:30:00Z",
   "open_odds": 1.67,
-  "close_odds": 1.67,
+  "close_odds": 1.7,
   "match": {
    "home": "Manchester United",
    "away": "Sunderland",
@@ -101047,7 +101047,7 @@
   "odds": 1.81,
   "iso": "2026-12-30T19:30:00Z",
   "open_odds": 1.81,
-  "close_odds": 1.81,
+  "close_odds": 1.73,
   "match": {
    "home": "Manchester United",
    "away": "Sunderland",
@@ -101426,6 +101426,1260 @@
    "home": "Ipswich Town",
    "away": "Chelsea",
    "fav": "Chelsea",
+   "key": "btts"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Tottenham Hotspur — Brighton and Hove Albion|Победа Brighton and Hove Albion|2026-12-29",
+  "built": "2026-12-27T15:03:46.591940+00:00",
+  "sport": "football",
+  "ev": "Tottenham Hotspur — Brighton and Hove Albion",
+  "market": "Победа Brighton and Hove Albion",
+  "shown": 0.4047,
+  "ext": 0.3891,
+  "odds": 2.57,
+  "iso": "2026-12-29T19:30:00Z",
+  "open_odds": 2.57,
+  "close_odds": 2.57,
+  "match": {
+   "home": "Tottenham Hotspur",
+   "away": "Brighton and Hove Albion",
+   "fav": "Brighton and Hove Albion",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Bristol City — Stoke City|Победа Stoke City|2026-12-29",
+  "built": "2026-12-27T15:03:46.591940+00:00",
+  "sport": "football",
+  "ev": "Bristol City — Stoke City",
+  "market": "Победа Stoke City",
+  "shown": 0.4241,
+  "ext": 0.4348,
+  "odds": 2.3,
+  "iso": "2026-12-29T19:45:00Z",
+  "open_odds": 2.3,
+  "close_odds": 2.3,
+  "match": {
+   "home": "Bristol City",
+   "away": "Stoke City",
+   "fav": "Stoke City",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Millwall — Wolverhampton Wanderers|Победа Wolverhampton Wanderers|2027-01-01",
+  "built": "2026-12-27T15:03:46.591940+00:00",
+  "sport": "football",
+  "ev": "Millwall — Wolverhampton Wanderers",
+  "market": "Победа Wolverhampton Wanderers",
+  "shown": 0.5235,
+  "ext": 0.5587,
+  "odds": 1.79,
+  "iso": "2027-01-01T12:30:00Z",
+  "open_odds": 1.79,
+  "close_odds": 1.79,
+  "match": {
+   "home": "Millwall",
+   "away": "Wolverhampton Wanderers",
+   "fav": "Wolverhampton Wanderers",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Millwall — Wolverhampton Wanderers|Больше 1.5|2027-01-01",
+  "built": "2026-12-27T15:03:46.591940+00:00",
+  "sport": "football",
+  "ev": "Millwall — Wolverhampton Wanderers",
+  "market": "Больше 1.5",
+  "shown": 0.7946,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-01T12:30:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Millwall",
+   "away": "Wolverhampton Wanderers",
+   "fav": "Wolverhampton Wanderers",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Millwall — Wolverhampton Wanderers|Больше 2.5|2027-01-01",
+  "built": "2026-12-27T15:03:46.591940+00:00",
+  "sport": "football",
+  "ev": "Millwall — Wolverhampton Wanderers",
+  "market": "Больше 2.5",
+  "shown": 0.5675,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-01T12:30:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Millwall",
+   "away": "Wolverhampton Wanderers",
+   "fav": "Wolverhampton Wanderers",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Millwall — Wolverhampton Wanderers|Больше 3.5|2027-01-01",
+  "built": "2026-12-27T15:03:46.591940+00:00",
+  "sport": "football",
+  "ev": "Millwall — Wolverhampton Wanderers",
+  "market": "Больше 3.5",
+  "shown": 0.3435,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-01T12:30:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Millwall",
+   "away": "Wolverhampton Wanderers",
+   "fav": "Wolverhampton Wanderers",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Millwall — Wolverhampton Wanderers|Да|2027-01-01",
+  "built": "2026-12-27T15:03:46.591940+00:00",
+  "sport": "football",
+  "ev": "Millwall — Wolverhampton Wanderers",
+  "market": "Да",
+  "shown": 0.5799,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-01T12:30:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Millwall",
+   "away": "Wolverhampton Wanderers",
+   "fav": "Wolverhampton Wanderers",
+   "key": "btts"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Birmingham City — Portsmouth|Победа Birmingham City|2027-01-01",
+  "built": "2026-12-27T15:03:46.591940+00:00",
+  "sport": "football",
+  "ev": "Birmingham City — Portsmouth",
+  "market": "Победа Birmingham City",
+  "shown": 0.5594,
+  "ext": 0.565,
+  "odds": 1.77,
+  "iso": "2027-01-01T15:00:00Z",
+  "open_odds": 1.77,
+  "close_odds": 1.77,
+  "match": {
+   "home": "Birmingham City",
+   "away": "Portsmouth",
+   "fav": "Birmingham City",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Birmingham City — Portsmouth|Больше 1.5|2027-01-01",
+  "built": "2026-12-27T15:03:46.591940+00:00",
+  "sport": "football",
+  "ev": "Birmingham City — Portsmouth",
+  "market": "Больше 1.5",
+  "shown": 0.7521,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-01T15:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Birmingham City",
+   "away": "Portsmouth",
+   "fav": "Birmingham City",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Birmingham City — Portsmouth|Больше 2.5|2027-01-01",
+  "built": "2026-12-27T15:03:46.591940+00:00",
+  "sport": "football",
+  "ev": "Birmingham City — Portsmouth",
+  "market": "Больше 2.5",
+  "shown": 0.5074,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-01T15:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Birmingham City",
+   "away": "Portsmouth",
+   "fav": "Birmingham City",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Birmingham City — Portsmouth|Больше 3.5|2027-01-01",
+  "built": "2026-12-27T15:03:46.591940+00:00",
+  "sport": "football",
+  "ev": "Birmingham City — Portsmouth",
+  "market": "Больше 3.5",
+  "shown": 0.2869,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-01T15:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Birmingham City",
+   "away": "Portsmouth",
+   "fav": "Birmingham City",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Birmingham City — Portsmouth|Да|2027-01-01",
+  "built": "2026-12-27T15:03:46.591940+00:00",
+  "sport": "football",
+  "ev": "Birmingham City — Portsmouth",
+  "market": "Да",
+  "shown": 0.5247,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-01T15:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Birmingham City",
+   "away": "Portsmouth",
+   "fav": "Birmingham City",
+   "key": "btts"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Derby County — Blackburn Rovers|Победа Derby County|2027-01-01",
+  "built": "2026-12-27T15:03:46.591940+00:00",
+  "sport": "football",
+  "ev": "Derby County — Blackburn Rovers",
+  "market": "Победа Derby County",
+  "shown": 0.459,
+  "ext": 0.463,
+  "odds": 2.16,
+  "iso": "2027-01-01T15:00:00Z",
+  "open_odds": 2.16,
+  "close_odds": 2.16,
+  "match": {
+   "home": "Derby County",
+   "away": "Blackburn Rovers",
+   "fav": "Derby County",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Derby County — Blackburn Rovers|Больше 1.5|2027-01-01",
+  "built": "2026-12-27T15:03:46.591940+00:00",
+  "sport": "football",
+  "ev": "Derby County — Blackburn Rovers",
+  "market": "Больше 1.5",
+  "shown": 0.7277,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-01T15:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Derby County",
+   "away": "Blackburn Rovers",
+   "fav": "Derby County",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Derby County — Blackburn Rovers|Больше 2.5|2027-01-01",
+  "built": "2026-12-27T15:03:46.591940+00:00",
+  "sport": "football",
+  "ev": "Derby County — Blackburn Rovers",
+  "market": "Больше 2.5",
+  "shown": 0.4752,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-01T15:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Derby County",
+   "away": "Blackburn Rovers",
+   "fav": "Derby County",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Derby County — Blackburn Rovers|Больше 3.5|2027-01-01",
+  "built": "2026-12-27T15:03:46.591940+00:00",
+  "sport": "football",
+  "ev": "Derby County — Blackburn Rovers",
+  "market": "Больше 3.5",
+  "shown": 0.2585,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-01T15:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Derby County",
+   "away": "Blackburn Rovers",
+   "fav": "Derby County",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Derby County — Blackburn Rovers|Да|2027-01-01",
+  "built": "2026-12-27T15:03:46.591940+00:00",
+  "sport": "football",
+  "ev": "Derby County — Blackburn Rovers",
+  "market": "Да",
+  "shown": 0.5195,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-01T15:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Derby County",
+   "away": "Blackburn Rovers",
+   "fav": "Derby County",
+   "key": "btts"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Wrexham AFC — Bolton Wanderers|Победа Wrexham AFC|2027-01-01",
+  "built": "2026-12-27T15:03:46.591940+00:00",
+  "sport": "football",
+  "ev": "Wrexham AFC — Bolton Wanderers",
+  "market": "Победа Wrexham AFC",
+  "shown": 0.5491,
+  "ext": 0.5587,
+  "odds": 1.79,
+  "iso": "2027-01-01T15:00:00Z",
+  "open_odds": 1.79,
+  "close_odds": 1.79,
+  "match": {
+   "home": "Wrexham AFC",
+   "away": "Bolton Wanderers",
+   "fav": "Wrexham AFC",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Wrexham AFC — Bolton Wanderers|Больше 1.5|2027-01-01",
+  "built": "2026-12-27T15:03:46.591940+00:00",
+  "sport": "football",
+  "ev": "Wrexham AFC — Bolton Wanderers",
+  "market": "Больше 1.5",
+  "shown": 0.7921,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-01T15:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Wrexham AFC",
+   "away": "Bolton Wanderers",
+   "fav": "Wrexham AFC",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Wrexham AFC — Bolton Wanderers|Больше 2.5|2027-01-01",
+  "built": "2026-12-27T15:03:46.591940+00:00",
+  "sport": "football",
+  "ev": "Wrexham AFC — Bolton Wanderers",
+  "market": "Больше 2.5",
+  "shown": 0.5637,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-01T15:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Wrexham AFC",
+   "away": "Bolton Wanderers",
+   "fav": "Wrexham AFC",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Wrexham AFC — Bolton Wanderers|Больше 3.5|2027-01-01",
+  "built": "2026-12-27T15:03:46.591940+00:00",
+  "sport": "football",
+  "ev": "Wrexham AFC — Bolton Wanderers",
+  "market": "Больше 3.5",
+  "shown": 0.3398,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-01T15:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Wrexham AFC",
+   "away": "Bolton Wanderers",
+   "fav": "Wrexham AFC",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Wrexham AFC — Bolton Wanderers|Да|2027-01-01",
+  "built": "2026-12-27T15:03:46.591940+00:00",
+  "sport": "football",
+  "ev": "Wrexham AFC — Bolton Wanderers",
+  "market": "Да",
+  "shown": 0.5818,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-01T15:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Wrexham AFC",
+   "away": "Bolton Wanderers",
+   "fav": "Wrexham AFC",
+   "key": "btts"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Bristol City — West Ham United|Победа West Ham United|2027-01-01",
+  "built": "2026-12-27T15:03:46.591940+00:00",
+  "sport": "football",
+  "ev": "Bristol City — West Ham United",
+  "market": "Победа West Ham United",
+  "shown": 0.5959,
+  "ext": 0.6024,
+  "odds": 1.66,
+  "iso": "2027-01-01T15:00:00Z",
+  "open_odds": 1.66,
+  "close_odds": 1.66,
+  "match": {
+   "home": "Bristol City",
+   "away": "West Ham United",
+   "fav": "West Ham United",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Bristol City — West Ham United|Больше 1.5|2027-01-01",
+  "built": "2026-12-27T15:03:46.591940+00:00",
+  "sport": "football",
+  "ev": "Bristol City — West Ham United",
+  "market": "Больше 1.5",
+  "shown": 0.8386,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-01T15:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Bristol City",
+   "away": "West Ham United",
+   "fav": "West Ham United",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Bristol City — West Ham United|Больше 2.5|2027-01-01",
+  "built": "2026-12-27T15:03:46.591940+00:00",
+  "sport": "football",
+  "ev": "Bristol City — West Ham United",
+  "market": "Больше 2.5",
+  "shown": 0.636,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-01T15:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Bristol City",
+   "away": "West Ham United",
+   "fav": "West Ham United",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Bristol City — West Ham United|Больше 3.5|2027-01-01",
+  "built": "2026-12-27T15:03:46.591940+00:00",
+  "sport": "football",
+  "ev": "Bristol City — West Ham United",
+  "market": "Больше 3.5",
+  "shown": 0.4146,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-01T15:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Bristol City",
+   "away": "West Ham United",
+   "fav": "West Ham United",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Bristol City — West Ham United|Да|2027-01-01",
+  "built": "2026-12-27T15:03:46.591940+00:00",
+  "sport": "football",
+  "ev": "Bristol City — West Ham United",
+  "market": "Да",
+  "shown": 0.6213,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-01T15:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Bristol City",
+   "away": "West Ham United",
+   "fav": "West Ham United",
+   "key": "btts"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Southampton — Cardiff City|Победа Southampton|2027-01-01",
+  "built": "2026-12-27T15:03:46.591940+00:00",
+  "sport": "football",
+  "ev": "Southampton — Cardiff City",
+  "market": "Победа Southampton",
+  "shown": 0.576,
+  "ext": 0.5747,
+  "odds": 1.74,
+  "iso": "2027-01-01T15:00:00Z",
+  "open_odds": 1.74,
+  "close_odds": 1.74,
+  "match": {
+   "home": "Southampton",
+   "away": "Cardiff City",
+   "fav": "Southampton",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Southampton — Cardiff City|Больше 1.5|2027-01-01",
+  "built": "2026-12-27T15:03:46.591940+00:00",
+  "sport": "football",
+  "ev": "Southampton — Cardiff City",
+  "market": "Больше 1.5",
+  "shown": 0.8041,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-01T15:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Southampton",
+   "away": "Cardiff City",
+   "fav": "Southampton",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Southampton — Cardiff City|Больше 2.5|2027-01-01",
+  "built": "2026-12-27T15:03:46.591940+00:00",
+  "sport": "football",
+  "ev": "Southampton — Cardiff City",
+  "market": "Больше 2.5",
+  "shown": 0.5817,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-01T15:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Southampton",
+   "away": "Cardiff City",
+   "fav": "Southampton",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Southampton — Cardiff City|Больше 3.5|2027-01-01",
+  "built": "2026-12-27T15:03:46.591940+00:00",
+  "sport": "football",
+  "ev": "Southampton — Cardiff City",
+  "market": "Больше 3.5",
+  "shown": 0.3577,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-01T15:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Southampton",
+   "away": "Cardiff City",
+   "fav": "Southampton",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Southampton — Cardiff City|Да|2027-01-01",
+  "built": "2026-12-27T15:03:46.591940+00:00",
+  "sport": "football",
+  "ev": "Southampton — Cardiff City",
+  "market": "Да",
+  "shown": 0.5605,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-01T15:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Southampton",
+   "away": "Cardiff City",
+   "fav": "Southampton",
+   "key": "btts"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Swansea City — Charlton Athletic|Победа Swansea City|2027-01-01",
+  "built": "2026-12-27T15:03:46.591940+00:00",
+  "sport": "football",
+  "ev": "Swansea City — Charlton Athletic",
+  "market": "Победа Swansea City",
+  "shown": 0.6125,
+  "ext": 0.6061,
+  "odds": 1.65,
+  "iso": "2027-01-01T15:00:00Z",
+  "open_odds": 1.65,
+  "close_odds": 1.65,
+  "match": {
+   "home": "Swansea City",
+   "away": "Charlton Athletic",
+   "fav": "Swansea City",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Swansea City — Charlton Athletic|Больше 1.5|2027-01-01",
+  "built": "2026-12-27T15:03:46.591940+00:00",
+  "sport": "football",
+  "ev": "Swansea City — Charlton Athletic",
+  "market": "Больше 1.5",
+  "shown": 0.7166,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-01T15:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Swansea City",
+   "away": "Charlton Athletic",
+   "fav": "Swansea City",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Swansea City — Charlton Athletic|Больше 2.5|2027-01-01",
+  "built": "2026-12-27T15:03:46.591940+00:00",
+  "sport": "football",
+  "ev": "Swansea City — Charlton Athletic",
+  "market": "Больше 2.5",
+  "shown": 0.461,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-01T15:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Swansea City",
+   "away": "Charlton Athletic",
+   "fav": "Swansea City",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Swansea City — Charlton Athletic|Больше 3.5|2027-01-01",
+  "built": "2026-12-27T15:03:46.591940+00:00",
+  "sport": "football",
+  "ev": "Swansea City — Charlton Athletic",
+  "market": "Больше 3.5",
+  "shown": 0.2465,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-01T15:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Swansea City",
+   "away": "Charlton Athletic",
+   "fav": "Swansea City",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Swansea City — Charlton Athletic|Да|2027-01-01",
+  "built": "2026-12-27T15:03:46.591940+00:00",
+  "sport": "football",
+  "ev": "Swansea City — Charlton Athletic",
+  "market": "Да",
+  "shown": 0.4087,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-01T15:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Swansea City",
+   "away": "Charlton Athletic",
+   "fav": "Swansea City",
+   "key": "btts"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Norwich City — Lincoln City|Победа Norwich City|2027-01-01",
+  "built": "2026-12-27T15:03:46.591940+00:00",
+  "sport": "football",
+  "ev": "Norwich City — Lincoln City",
+  "market": "Победа Norwich City",
+  "shown": 0.6229,
+  "ext": 0.6329,
+  "odds": 1.58,
+  "iso": "2027-01-01T15:00:00Z",
+  "open_odds": 1.58,
+  "close_odds": 1.58,
+  "match": {
+   "home": "Norwich City",
+   "away": "Lincoln City",
+   "fav": "Norwich City",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Norwich City — Lincoln City|Больше 1.5|2027-01-01",
+  "built": "2026-12-27T15:03:46.591940+00:00",
+  "sport": "football",
+  "ev": "Norwich City — Lincoln City",
+  "market": "Больше 1.5",
+  "shown": 0.7549,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-01T15:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Norwich City",
+   "away": "Lincoln City",
+   "fav": "Norwich City",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Norwich City — Lincoln City|Больше 2.5|2027-01-01",
+  "built": "2026-12-27T15:03:46.591940+00:00",
+  "sport": "football",
+  "ev": "Norwich City — Lincoln City",
+  "market": "Больше 2.5",
+  "shown": 0.5112,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-01T15:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Norwich City",
+   "away": "Lincoln City",
+   "fav": "Norwich City",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Norwich City — Lincoln City|Больше 3.5|2027-01-01",
+  "built": "2026-12-27T15:03:46.591940+00:00",
+  "sport": "football",
+  "ev": "Norwich City — Lincoln City",
+  "market": "Больше 3.5",
+  "shown": 0.2902,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-01T15:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Norwich City",
+   "away": "Lincoln City",
+   "fav": "Norwich City",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Norwich City — Lincoln City|Да|2027-01-01",
+  "built": "2026-12-27T15:03:46.591940+00:00",
+  "sport": "football",
+  "ev": "Norwich City — Lincoln City",
+  "market": "Да",
+  "shown": 0.5162,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-01T15:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Norwich City",
+   "away": "Lincoln City",
+   "fav": "Norwich City",
+   "key": "btts"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Middlesbrough — Preston North End|Победа Middlesbrough|2027-01-01",
+  "built": "2026-12-27T15:03:46.591940+00:00",
+  "sport": "football",
+  "ev": "Middlesbrough — Preston North End",
+  "market": "Победа Middlesbrough",
+  "shown": 0.8172,
+  "ext": 0.8264,
+  "odds": 1.21,
+  "iso": "2027-01-01T15:00:00Z",
+  "open_odds": 1.21,
+  "close_odds": 1.21,
+  "match": {
+   "home": "Middlesbrough",
+   "away": "Preston North End",
+   "fav": "Middlesbrough",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Middlesbrough — Preston North End|Больше 1.5|2027-01-01",
+  "built": "2026-12-27T15:03:46.591940+00:00",
+  "sport": "football",
+  "ev": "Middlesbrough — Preston North End",
+  "market": "Больше 1.5",
+  "shown": 0.8678,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-01T15:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Middlesbrough",
+   "away": "Preston North End",
+   "fav": "Middlesbrough",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Middlesbrough — Preston North End|Больше 2.5|2027-01-01",
+  "built": "2026-12-27T15:03:46.591940+00:00",
+  "sport": "football",
+  "ev": "Middlesbrough — Preston North End",
+  "market": "Больше 2.5",
+  "shown": 0.6858,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-01T15:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Middlesbrough",
+   "away": "Preston North End",
+   "fav": "Middlesbrough",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Middlesbrough — Preston North End|Больше 3.5|2027-01-01",
+  "built": "2026-12-27T15:03:46.591940+00:00",
+  "sport": "football",
+  "ev": "Middlesbrough — Preston North End",
+  "market": "Больше 3.5",
+  "shown": 0.4712,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-01T15:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Middlesbrough",
+   "away": "Preston North End",
+   "fav": "Middlesbrough",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Middlesbrough — Preston North End|Да|2027-01-01",
+  "built": "2026-12-27T15:03:46.591940+00:00",
+  "sport": "football",
+  "ev": "Middlesbrough — Preston North End",
+  "market": "Да",
+  "shown": 0.5456,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-01T15:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Middlesbrough",
+   "away": "Preston North End",
+   "fav": "Middlesbrough",
+   "key": "btts"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Watford — Queens Park Rangers|Победа Queens Park Rangers|2027-01-01",
+  "built": "2026-12-27T15:03:46.591940+00:00",
+  "sport": "football",
+  "ev": "Watford — Queens Park Rangers",
+  "market": "Победа Queens Park Rangers",
+  "shown": 0.4722,
+  "ext": 0.4808,
+  "odds": 2.08,
+  "iso": "2027-01-01T15:00:00Z",
+  "open_odds": 2.08,
+  "close_odds": 2.08,
+  "match": {
+   "home": "Watford",
+   "away": "Queens Park Rangers",
+   "fav": "Queens Park Rangers",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Watford — Queens Park Rangers|Больше 1.5|2027-01-01",
+  "built": "2026-12-27T15:03:46.591940+00:00",
+  "sport": "football",
+  "ev": "Watford — Queens Park Rangers",
+  "market": "Больше 1.5",
+  "shown": 0.6781,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-01T15:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Watford",
+   "away": "Queens Park Rangers",
+   "fav": "Queens Park Rangers",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Watford — Queens Park Rangers|Больше 2.5|2027-01-01",
+  "built": "2026-12-27T15:03:46.591940+00:00",
+  "sport": "football",
+  "ev": "Watford — Queens Park Rangers",
+  "market": "Больше 2.5",
+  "shown": 0.4143,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-01T15:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Watford",
+   "away": "Queens Park Rangers",
+   "fav": "Queens Park Rangers",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Watford — Queens Park Rangers|Больше 3.5|2027-01-01",
+  "built": "2026-12-27T15:03:46.591940+00:00",
+  "sport": "football",
+  "ev": "Watford — Queens Park Rangers",
+  "market": "Больше 3.5",
+  "shown": 0.2087,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-01T15:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Watford",
+   "away": "Queens Park Rangers",
+   "fav": "Queens Park Rangers",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Watford — Queens Park Rangers|Да|2027-01-01",
+  "built": "2026-12-27T15:03:46.591940+00:00",
+  "sport": "football",
+  "ev": "Watford — Queens Park Rangers",
+  "market": "Да",
+  "shown": 0.4724,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-01T15:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Watford",
+   "away": "Queens Park Rangers",
+   "fav": "Queens Park Rangers",
+   "key": "btts"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|West Bromwich Albion — Stoke City|Победа West Bromwich Albion|2027-01-01",
+  "built": "2026-12-27T15:03:46.591940+00:00",
+  "sport": "football",
+  "ev": "West Bromwich Albion — Stoke City",
+  "market": "Победа West Bromwich Albion",
+  "shown": 0.5333,
+  "ext": 0.5405,
+  "odds": 1.85,
+  "iso": "2027-01-01T15:00:00Z",
+  "open_odds": 1.85,
+  "close_odds": 1.85,
+  "match": {
+   "home": "West Bromwich Albion",
+   "away": "Stoke City",
+   "fav": "West Bromwich Albion",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|West Bromwich Albion — Stoke City|Больше 1.5|2027-01-01",
+  "built": "2026-12-27T15:03:46.591940+00:00",
+  "sport": "football",
+  "ev": "West Bromwich Albion — Stoke City",
+  "market": "Больше 1.5",
+  "shown": 0.6618,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-01T15:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "West Bromwich Albion",
+   "away": "Stoke City",
+   "fav": "West Bromwich Albion",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|West Bromwich Albion — Stoke City|Больше 2.5|2027-01-01",
+  "built": "2026-12-27T15:03:46.591940+00:00",
+  "sport": "football",
+  "ev": "West Bromwich Albion — Stoke City",
+  "market": "Больше 2.5",
+  "shown": 0.3955,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-01T15:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "West Bromwich Albion",
+   "away": "Stoke City",
+   "fav": "West Bromwich Albion",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|West Bromwich Albion — Stoke City|Больше 3.5|2027-01-01",
+  "built": "2026-12-27T15:03:46.591940+00:00",
+  "sport": "football",
+  "ev": "West Bromwich Albion — Stoke City",
+  "market": "Больше 3.5",
+  "shown": 0.1942,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-01T15:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "West Bromwich Albion",
+   "away": "Stoke City",
+   "fav": "West Bromwich Albion",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|West Bromwich Albion — Stoke City|Да|2027-01-01",
+  "built": "2026-12-27T15:03:46.591940+00:00",
+  "sport": "football",
+  "ev": "West Bromwich Albion — Stoke City",
+  "market": "Да",
+  "shown": 0.4414,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-01T15:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "West Bromwich Albion",
+   "away": "Stoke City",
+   "fav": "West Bromwich Albion",
    "key": "btts"
   },
   "status": "pending",
