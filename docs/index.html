@@ -240,7 +240,7 @@
 </div>
 
 <script>
-const POOL={"updated": "29.12.2026 16:13 UTC", "book": "1xBet", "football": [], "football_pool": [], "tennis": [], "mma": [], "calib": {"all": {"n": 535, "hits": 297, "exp": 298.8, "brier": 0.226}, "1x2": {"n": 94, "hits": 45, "exp": 48.9, "brier": 0.244}, "ou": {"n": 269, "hits": 154, "exp": 149.0, "brier": 0.205}, "btts": {"n": 91, "hits": 53, "exp": 48.9, "brier": 0.26}, "tennis": {"n": 19, "hits": 13, "exp": 12.7, "brier": 0.177}, "mma": {"n": 62, "hits": 32, "exp": 39.3, "brier": 0.26}, "clv": {"n": 1740, "avg": 0.4, "pos": 532}}};
+const POOL={"updated": "30.12.2026 15:55 UTC", "book": "1xBet", "football": [], "football_pool": [], "tennis": [], "mma": [], "calib": {"all": {"n": 535, "hits": 297, "exp": 298.8, "brier": 0.226}, "1x2": {"n": 94, "hits": 45, "exp": 48.9, "brier": 0.244}, "ou": {"n": 269, "hits": 154, "exp": 149.0, "brier": 0.205}, "btts": {"n": 91, "hits": 53, "exp": 48.9, "brier": 0.26}, "tennis": {"n": 19, "hits": 13, "exp": 12.7, "brier": 0.177}, "mma": {"n": 62, "hits": 32, "exp": 39.3, "brier": 0.26}, "clv": {"n": 1760, "avg": 0.4, "pos": 541}}};
 const NOWMS=Date.now();
 function evMs(p){const t=p.iso?Date.parse(p.iso):(p.when?Date.parse(p.when.replace(' ','T')+':00Z'):NaN);return isNaN(t)?Infinity:t;}
 function notPast(p){return evMs(p)>NOWMS-90*60000;}
