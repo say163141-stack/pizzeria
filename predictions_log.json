@@ -96317,7 +96317,7 @@
   "odds": 1.92,
   "iso": "2027-01-16T22:00:00Z",
   "open_odds": 1.92,
-  "close_odds": 1.83,
+  "close_odds": 1.76,
   "match": {
    "a": "Steve Garcia Jr.",
    "b": "Yair Rodriguez",
@@ -99140,9 +99140,9 @@
    "fav": "Tottenham Hotspur",
    "key": "1x2"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": false,
+  "actual": "Tottenham Hotspur 1-1 Brighton and Hove Albion"
  },
  {
   "id": "football|Tottenham Hotspur — Brighton and Hove Albion|Больше 1.5|2026-12-29",
@@ -99162,9 +99162,9 @@
    "fav": "Tottenham Hotspur",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": true,
+  "actual": "Tottenham Hotspur 1-1 Brighton and Hove Albion"
  },
  {
   "id": "football|Tottenham Hotspur — Brighton and Hove Albion|Больше 2.5|2026-12-29",
@@ -99184,9 +99184,9 @@
    "fav": "Tottenham Hotspur",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": false,
+  "actual": "Tottenham Hotspur 1-1 Brighton and Hove Albion"
  },
  {
   "id": "football|Tottenham Hotspur — Brighton and Hove Albion|Больше 3.5|2026-12-29",
@@ -99206,9 +99206,9 @@
    "fav": "Tottenham Hotspur",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": false,
+  "actual": "Tottenham Hotspur 1-1 Brighton and Hove Albion"
  },
  {
   "id": "football|Tottenham Hotspur — Brighton and Hove Albion|Да|2026-12-29",
@@ -99228,9 +99228,9 @@
    "fav": "Tottenham Hotspur",
    "key": "btts"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": true,
+  "actual": "Tottenham Hotspur 1-1 Brighton and Hove Albion"
  },
  {
   "id": "football|Hull City — Leeds United|Победа Leeds United|2026-12-29",
@@ -99250,9 +99250,9 @@
    "fav": "Leeds United",
    "key": "1x2"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": true,
+  "actual": "Hull City 0-5 Leeds United"
  },
  {
   "id": "football|Hull City — Leeds United|Больше 1.5|2026-12-29",
@@ -99272,9 +99272,9 @@
    "fav": "Leeds United",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": true,
+  "actual": "Hull City 0-5 Leeds United"
  },
  {
   "id": "football|Hull City — Leeds United|Больше 2.5|2026-12-29",
@@ -99294,9 +99294,9 @@
    "fav": "Leeds United",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": true,
+  "actual": "Hull City 0-5 Leeds United"
  },
  {
   "id": "football|Hull City — Leeds United|Больше 3.5|2026-12-29",
@@ -99316,9 +99316,9 @@
    "fav": "Leeds United",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": true,
+  "actual": "Hull City 0-5 Leeds United"
  },
  {
   "id": "football|Hull City — Leeds United|Да|2026-12-29",
@@ -99338,9 +99338,9 @@
    "fav": "Leeds United",
    "key": "btts"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": false,
+  "actual": "Hull City 0-5 Leeds United"
  },
  {
   "id": "football|Middlesbrough — Bolton Wanderers|Победа Middlesbrough|2026-12-29",
@@ -100460,9 +100460,9 @@
    "fav": "Manchester City",
    "key": "1x2"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": false,
+  "actual": "Everton 0-0 Manchester City"
  },
  {
   "id": "football|Everton — Manchester City|Больше 1.5|2026-12-29",
@@ -100482,9 +100482,9 @@
    "fav": "Manchester City",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": false,
+  "actual": "Everton 0-0 Manchester City"
  },
  {
   "id": "football|Everton — Manchester City|Больше 2.5|2026-12-29",
@@ -100504,9 +100504,9 @@
    "fav": "Manchester City",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": false,
+  "actual": "Everton 0-0 Manchester City"
  },
  {
   "id": "football|Everton — Manchester City|Больше 3.5|2026-12-29",
@@ -100526,9 +100526,9 @@
    "fav": "Manchester City",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": false,
+  "actual": "Everton 0-0 Manchester City"
  },
  {
   "id": "football|Everton — Manchester City|Да|2026-12-29",
@@ -100548,9 +100548,9 @@
    "fav": "Manchester City",
    "key": "btts"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": false,
+  "actual": "Everton 0-0 Manchester City"
  },
  {
   "id": "football|Southampton — West Ham United|Победа West Ham United|2026-12-29",
@@ -100680,9 +100680,9 @@
    "fav": "Arsenal",
    "key": "1x2"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": true,
+  "actual": "Fulham 1-2 Arsenal"
  },
  {
   "id": "football|Fulham — Arsenal|Больше 1.5|2026-12-30",
@@ -100702,9 +100702,9 @@
    "fav": "Arsenal",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": true,
+  "actual": "Fulham 1-2 Arsenal"
  },
  {
   "id": "football|Fulham — Arsenal|Больше 2.5|2026-12-30",
@@ -100724,9 +100724,9 @@
    "fav": "Arsenal",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": true,
+  "actual": "Fulham 1-2 Arsenal"
  },
  {
   "id": "football|Fulham — Arsenal|Больше 3.5|2026-12-30",
@@ -100746,9 +100746,9 @@
    "fav": "Arsenal",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": false,
+  "actual": "Fulham 1-2 Arsenal"
  },
  {
   "id": "football|Fulham — Arsenal|Да|2026-12-30",
@@ -100768,9 +100768,9 @@
    "fav": "Arsenal",
    "key": "btts"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": true,
+  "actual": "Fulham 1-2 Arsenal"
  },
  {
   "id": "football|Crystal Palace — Bournemouth|Победа Bournemouth|2026-12-30",
@@ -100790,9 +100790,9 @@
    "fav": "Bournemouth",
    "key": "1x2"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": true,
+  "actual": "Crystal Palace 0-2 Bournemouth"
  },
  {
   "id": "football|Crystal Palace — Bournemouth|Больше 1.5|2026-12-30",
@@ -100812,9 +100812,9 @@
    "fav": "Bournemouth",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": true,
+  "actual": "Crystal Palace 0-2 Bournemouth"
  },
  {
   "id": "football|Crystal Palace — Bournemouth|Больше 2.5|2026-12-30",
@@ -100834,9 +100834,9 @@
    "fav": "Bournemouth",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": false,
+  "actual": "Crystal Palace 0-2 Bournemouth"
  },
  {
   "id": "football|Crystal Palace — Bournemouth|Больше 3.5|2026-12-30",
@@ -100856,9 +100856,9 @@
    "fav": "Bournemouth",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": false,
+  "actual": "Crystal Palace 0-2 Bournemouth"
  },
  {
   "id": "football|Crystal Palace — Bournemouth|Да|2026-12-30",
@@ -100878,9 +100878,9 @@
    "fav": "Bournemouth",
    "key": "btts"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": false,
+  "actual": "Crystal Palace 0-2 Bournemouth"
  },
  {
   "id": "football|Coventry City — Brentford|Победа Brentford|2026-12-30",
@@ -100900,9 +100900,9 @@
    "fav": "Brentford",
    "key": "1x2"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": true,
+  "actual": "Coventry City 1-3 Brentford"
  },
  {
   "id": "football|Coventry City — Brentford|Больше 1.5|2026-12-30",
@@ -100922,9 +100922,9 @@
    "fav": "Brentford",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": true,
+  "actual": "Coventry City 1-3 Brentford"
  },
  {
   "id": "football|Coventry City — Brentford|Больше 2.5|2026-12-30",
@@ -100944,9 +100944,9 @@
    "fav": "Brentford",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": true,
+  "actual": "Coventry City 1-3 Brentford"
  },
  {
   "id": "football|Coventry City — Brentford|Больше 3.5|2026-12-30",
@@ -100966,9 +100966,9 @@
    "fav": "Brentford",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": true,
+  "actual": "Coventry City 1-3 Brentford"
  },
  {
   "id": "football|Coventry City — Brentford|Да|2026-12-30",
@@ -100988,9 +100988,9 @@
    "fav": "Brentford",
    "key": "btts"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": true,
+  "actual": "Coventry City 1-3 Brentford"
  },
  {
   "id": "football|Manchester United — Sunderland|Победа Manchester United|2026-12-30",
@@ -101010,9 +101010,9 @@
    "fav": "Manchester United",
    "key": "1x2"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": true,
+  "actual": "Manchester United 2-0 Sunderland"
  },
  {
   "id": "football|Manchester United — Sunderland|Больше 1.5|2026-12-30",
@@ -101032,9 +101032,9 @@
    "fav": "Manchester United",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": true,
+  "actual": "Manchester United 2-0 Sunderland"
  },
  {
   "id": "football|Manchester United — Sunderland|Больше 2.5|2026-12-30",
@@ -101054,9 +101054,9 @@
    "fav": "Manchester United",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": false,
+  "actual": "Manchester United 2-0 Sunderland"
  },
  {
   "id": "football|Manchester United — Sunderland|Больше 3.5|2026-12-30",
@@ -101076,9 +101076,9 @@
    "fav": "Manchester United",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": false,
+  "actual": "Manchester United 2-0 Sunderland"
  },
  {
   "id": "football|Manchester United — Sunderland|Да|2026-12-30",
@@ -101098,9 +101098,9 @@
    "fav": "Manchester United",
    "key": "btts"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": false,
+  "actual": "Manchester United 2-0 Sunderland"
  },
  {
   "id": "football|Newcastle United — Nottingham Forest|Победа Newcastle United|2026-12-30",
@@ -101120,9 +101120,9 @@
    "fav": "Newcastle United",
    "key": "1x2"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": false,
+  "actual": "Newcastle United 2-2 Nottingham Forest"
  },
  {
   "id": "football|Newcastle United — Nottingham Forest|Больше 1.5|2026-12-30",
@@ -101142,9 +101142,9 @@
    "fav": "Newcastle United",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": true,
+  "actual": "Newcastle United 2-2 Nottingham Forest"
  },
  {
   "id": "football|Newcastle United — Nottingham Forest|Больше 2.5|2026-12-30",
@@ -101164,9 +101164,9 @@
    "fav": "Newcastle United",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": true,
+  "actual": "Newcastle United 2-2 Nottingham Forest"
  },
  {
   "id": "football|Newcastle United — Nottingham Forest|Больше 3.5|2026-12-30",
@@ -101186,9 +101186,9 @@
    "fav": "Newcastle United",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": true,
+  "actual": "Newcastle United 2-2 Nottingham Forest"
  },
  {
   "id": "football|Newcastle United — Nottingham Forest|Да|2026-12-30",
@@ -101208,9 +101208,9 @@
    "fav": "Newcastle United",
    "key": "btts"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": true,
+  "actual": "Newcastle United 2-2 Nottingham Forest"
  },
  {
   "id": "football|Aston Villa — Liverpool|Победа Liverpool|2026-12-30",
@@ -101230,9 +101230,9 @@
    "fav": "Liverpool",
    "key": "1x2"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": true,
+  "actual": "Aston Villa 2-5 Liverpool"
  },
  {
   "id": "football|Aston Villa — Liverpool|Больше 1.5|2026-12-30",
@@ -101252,9 +101252,9 @@
    "fav": "Liverpool",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": true,
+  "actual": "Aston Villa 2-5 Liverpool"
  },
  {
   "id": "football|Aston Villa — Liverpool|Больше 2.5|2026-12-30",
@@ -101274,9 +101274,9 @@
    "fav": "Liverpool",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": true,
+  "actual": "Aston Villa 2-5 Liverpool"
  },
  {
   "id": "football|Aston Villa — Liverpool|Больше 3.5|2026-12-30",
@@ -101296,9 +101296,9 @@
    "fav": "Liverpool",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": true,
+  "actual": "Aston Villa 2-5 Liverpool"
  },
  {
   "id": "football|Aston Villa — Liverpool|Да|2026-12-30",
@@ -101318,9 +101318,9 @@
    "fav": "Liverpool",
    "key": "btts"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": true,
+  "actual": "Aston Villa 2-5 Liverpool"
  },
  {
   "id": "football|Ipswich Town — Chelsea|Победа Chelsea|2026-12-30",
@@ -101340,9 +101340,9 @@
    "fav": "Chelsea",
    "key": "1x2"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": true,
+  "actual": "Ipswich Town 0-4 Chelsea"
  },
  {
   "id": "football|Ipswich Town — Chelsea|Больше 1.5|2026-12-30",
@@ -101362,9 +101362,9 @@
    "fav": "Chelsea",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": true,
+  "actual": "Ipswich Town 0-4 Chelsea"
  },
  {
   "id": "football|Ipswich Town — Chelsea|Больше 2.5|2026-12-30",
@@ -101384,9 +101384,9 @@
    "fav": "Chelsea",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": true,
+  "actual": "Ipswich Town 0-4 Chelsea"
  },
  {
   "id": "football|Ipswich Town — Chelsea|Больше 3.5|2026-12-30",
@@ -101406,9 +101406,9 @@
    "fav": "Chelsea",
    "key": "ou"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": true,
+  "actual": "Ipswich Town 0-4 Chelsea"
  },
  {
   "id": "football|Ipswich Town — Chelsea|Да|2026-12-30",
@@ -101428,9 +101428,9 @@
    "fav": "Chelsea",
    "key": "btts"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": false,
+  "actual": "Ipswich Town 0-4 Chelsea"
  },
  {
   "id": "football|Tottenham Hotspur — Brighton and Hove Albion|Победа Brighton and Hove Albion|2026-12-29",
@@ -101450,9 +101450,9 @@
    "fav": "Brighton and Hove Albion",
    "key": "1x2"
   },
-  "status": "pending",
-  "won": null,
-  "actual": null
+  "status": "graded",
+  "won": false,
+  "actual": "Tottenham Hotspur 1-1 Brighton and Hove Albion"
  },
  {
   "id": "football|Bristol City — Stoke City|Победа Stoke City|2026-12-29",
@@ -102697,7 +102697,7 @@
   "odds": 1.91,
   "iso": "2027-01-01T20:00:00Z",
   "open_odds": 1.91,
-  "close_odds": 1.91,
+  "close_odds": 1.9,
   "match": {
    "home": "Leeds United",
    "away": "Everton",
@@ -102741,7 +102741,7 @@
   "odds": 2.08,
   "iso": "2027-01-01T20:00:00Z",
   "open_odds": 2.08,
-  "close_odds": 2.08,
+  "close_odds": 2.23,
   "match": {
    "home": "Leeds United",
    "away": "Everton",
@@ -102807,7 +102807,7 @@
   "odds": 1.72,
   "iso": "2027-01-02T12:30:00Z",
   "open_odds": 1.72,
-  "close_odds": 1.72,
+  "close_odds": 1.86,
   "match": {
    "home": "Brighton and Hove Albion",
    "away": "Manchester United",
@@ -102873,7 +102873,7 @@
   "odds": null,
   "iso": "2027-01-02T12:30:00Z",
   "open_odds": null,
-  "close_odds": null,
+  "close_odds": 2.41,
   "match": {
    "home": "Brighton and Hove Albion",
    "away": "Manchester United",
@@ -102917,7 +102917,7 @@
   "odds": 1.21,
   "iso": "2027-01-02T15:00:00Z",
   "open_odds": 1.21,
-  "close_odds": 1.21,
+  "close_odds": 1.15,
   "match": {
    "home": "Arsenal",
    "away": "Ipswich Town",
@@ -102983,7 +102983,7 @@
   "odds": 2.23,
   "iso": "2027-01-02T15:00:00Z",
   "open_odds": 2.23,
-  "close_odds": 2.23,
+  "close_odds": 2.11,
   "match": {
    "home": "Arsenal",
    "away": "Ipswich Town",
@@ -103027,7 +103027,7 @@
   "odds": 1.7,
   "iso": "2027-01-02T15:00:00Z",
   "open_odds": 1.7,
-  "close_odds": 1.7,
+  "close_odds": 1.64,
   "match": {
    "home": "Brentford",
    "away": "Crystal Palace",
@@ -103137,7 +103137,7 @@
   "odds": 1.3,
   "iso": "2027-01-02T15:00:00Z",
   "open_odds": 1.3,
-  "close_odds": 1.3,
+  "close_odds": 1.27,
   "match": {
    "home": "Liverpool",
    "away": "Coventry City",
@@ -103203,7 +103203,7 @@
   "odds": 1.97,
   "iso": "2027-01-02T15:00:00Z",
   "open_odds": 1.97,
-  "close_odds": 1.97,
+  "close_odds": 1.95,
   "match": {
    "home": "Liverpool",
    "away": "Coventry City",
@@ -103357,7 +103357,7 @@
   "odds": 2.12,
   "iso": "2027-01-02T15:00:00Z",
   "open_odds": 2.12,
-  "close_odds": 2.12,
+  "close_odds": 2.06,
   "match": {
    "home": "Sunderland",
    "away": "Hull City",
@@ -103401,7 +103401,7 @@
   "odds": 2.27,
   "iso": "2027-01-02T15:00:00Z",
   "open_odds": 2.27,
-  "close_odds": 2.27,
+  "close_odds": 2.32,
   "match": {
    "home": "Sunderland",
    "away": "Hull City",
@@ -103511,7 +103511,7 @@
   "odds": 1.68,
   "iso": "2027-01-02T17:30:00Z",
   "open_odds": 1.68,
-  "close_odds": 1.68,
+  "close_odds": 1.64,
   "match": {
    "home": "Bournemouth",
    "away": "Aston Villa",
@@ -103561,6 +103561,4472 @@
    "away": "Aston Villa",
    "fav": "Bournemouth",
    "key": "btts"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Burnley — Sheffield United|Победа Sheffield United|2027-01-01",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Burnley — Sheffield United",
+  "market": "Победа Sheffield United",
+  "shown": 0.4222,
+  "ext": 0.4348,
+  "odds": 2.3,
+  "iso": "2027-01-01T17:30:00Z",
+  "open_odds": 2.3,
+  "close_odds": 2.3,
+  "match": {
+   "home": "Burnley",
+   "away": "Sheffield United",
+   "fav": "Sheffield United",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Burnley — Sheffield United|Больше 1.5|2027-01-01",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Burnley — Sheffield United",
+  "market": "Больше 1.5",
+  "shown": 0.8414,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-01T17:30:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Burnley",
+   "away": "Sheffield United",
+   "fav": "Sheffield United",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Burnley — Sheffield United|Больше 2.5|2027-01-01",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Burnley — Sheffield United",
+  "market": "Больше 2.5",
+  "shown": 0.6405,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-01T17:30:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Burnley",
+   "away": "Sheffield United",
+   "fav": "Sheffield United",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Burnley — Sheffield United|Больше 3.5|2027-01-01",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Burnley — Sheffield United",
+  "market": "Больше 3.5",
+  "shown": 0.4196,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-01T17:30:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Burnley",
+   "away": "Sheffield United",
+   "fav": "Sheffield United",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Burnley — Sheffield United|Да|2027-01-01",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Burnley — Sheffield United",
+  "market": "Да",
+  "shown": 0.6493,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-01T17:30:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Burnley",
+   "away": "Sheffield United",
+   "fav": "Sheffield United",
+   "key": "btts"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Cagliari — Genoa|Победа Cagliari|2027-01-02",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Cagliari — Genoa",
+  "market": "Победа Cagliari",
+  "shown": 0.3753,
+  "ext": 0.3509,
+  "odds": 2.85,
+  "iso": "2027-01-02T11:30:00Z",
+  "open_odds": 2.85,
+  "close_odds": 2.85,
+  "match": {
+   "home": "Cagliari",
+   "away": "Genoa",
+   "fav": "Cagliari",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Cagliari — Genoa|Больше 1.5|2027-01-02",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Cagliari — Genoa",
+  "market": "Больше 1.5",
+  "shown": 0.6373,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-02T11:30:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Cagliari",
+   "away": "Genoa",
+   "fav": "Cagliari",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Cagliari — Genoa|Больше 2.5|2027-01-02",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Cagliari — Genoa",
+  "market": "Больше 2.5",
+  "shown": 0.3828,
+  "ext": 0.3906,
+  "odds": 2.56,
+  "iso": "2027-01-02T11:30:00Z",
+  "open_odds": 2.56,
+  "close_odds": 2.56,
+  "match": {
+   "home": "Cagliari",
+   "away": "Genoa",
+   "fav": "Cagliari",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Cagliari — Genoa|Больше 3.5|2027-01-02",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Cagliari — Genoa",
+  "market": "Больше 3.5",
+  "shown": 0.1742,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-02T11:30:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Cagliari",
+   "away": "Genoa",
+   "fav": "Cagliari",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Cagliari — Genoa|Да|2027-01-02",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Cagliari — Genoa",
+  "market": "Да",
+  "shown": 0.3882,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-02T11:30:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Cagliari",
+   "away": "Genoa",
+   "fav": "Cagliari",
+   "key": "btts"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Rayo Vallecano — Atlético Madrid|Победа Atlético Madrid|2027-01-02",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Rayo Vallecano — Atlético Madrid",
+  "market": "Победа Atlético Madrid",
+  "shown": 0.5521,
+  "ext": 0.5714,
+  "odds": 1.75,
+  "iso": "2027-01-02T13:00:00Z",
+  "open_odds": 1.75,
+  "close_odds": 1.75,
+  "match": {
+   "home": "Rayo Vallecano",
+   "away": "Atlético Madrid",
+   "fav": "Atlético Madrid",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Rayo Vallecano — Atlético Madrid|Больше 1.5|2027-01-02",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Rayo Vallecano — Atlético Madrid",
+  "market": "Больше 1.5",
+  "shown": 0.7783,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-02T13:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Rayo Vallecano",
+   "away": "Atlético Madrid",
+   "fav": "Atlético Madrid",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Rayo Vallecano — Atlético Madrid|Больше 2.5|2027-01-02",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Rayo Vallecano — Atlético Madrid",
+  "market": "Больше 2.5",
+  "shown": 0.5555,
+  "ext": 0.5618,
+  "odds": 1.78,
+  "iso": "2027-01-02T13:00:00Z",
+  "open_odds": 1.78,
+  "close_odds": 1.78,
+  "match": {
+   "home": "Rayo Vallecano",
+   "away": "Atlético Madrid",
+   "fav": "Atlético Madrid",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Rayo Vallecano — Atlético Madrid|Больше 3.5|2027-01-02",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Rayo Vallecano — Atlético Madrid",
+  "market": "Больше 3.5",
+  "shown": 0.3206,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-02T13:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Rayo Vallecano",
+   "away": "Atlético Madrid",
+   "fav": "Atlético Madrid",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Rayo Vallecano — Atlético Madrid|Да|2027-01-02",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Rayo Vallecano — Atlético Madrid",
+  "market": "Да",
+  "shown": 0.5765,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-02T13:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Rayo Vallecano",
+   "away": "Atlético Madrid",
+   "fav": "Atlético Madrid",
+   "key": "btts"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Fiorentina — Lazio|Победа Lazio|2027-01-02",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Fiorentina — Lazio",
+  "market": "Победа Lazio",
+  "shown": 0.4681,
+  "ext": 0.4831,
+  "odds": 2.07,
+  "iso": "2027-01-02T14:00:00Z",
+  "open_odds": 2.07,
+  "close_odds": 2.07,
+  "match": {
+   "home": "Fiorentina",
+   "away": "Lazio",
+   "fav": "Lazio",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Fiorentina — Lazio|Больше 1.5|2027-01-02",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Fiorentina — Lazio",
+  "market": "Больше 1.5",
+  "shown": 0.6954,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-02T14:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Fiorentina",
+   "away": "Lazio",
+   "fav": "Lazio",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Fiorentina — Lazio|Больше 2.5|2027-01-02",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Fiorentina — Lazio",
+  "market": "Больше 2.5",
+  "shown": 0.5438,
+  "ext": 0.6024,
+  "odds": 1.66,
+  "iso": "2027-01-02T14:00:00Z",
+  "open_odds": 1.66,
+  "close_odds": 1.66,
+  "match": {
+   "home": "Fiorentina",
+   "away": "Lazio",
+   "fav": "Lazio",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Fiorentina — Lazio|Больше 3.5|2027-01-02",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Fiorentina — Lazio",
+  "market": "Больше 3.5",
+  "shown": 0.225,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-02T14:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Fiorentina",
+   "away": "Lazio",
+   "fav": "Lazio",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Fiorentina — Lazio|Да|2027-01-02",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Fiorentina — Lazio",
+  "market": "Да",
+  "shown": 0.492,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-02T14:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Fiorentina",
+   "away": "Lazio",
+   "fav": "Lazio",
+   "key": "btts"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Torino — Venezia|Победа Torino|2027-01-02",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Torino — Venezia",
+  "market": "Победа Torino",
+  "shown": 0.4355,
+  "ext": 0.4219,
+  "odds": 2.37,
+  "iso": "2027-01-02T14:00:00Z",
+  "open_odds": 2.37,
+  "close_odds": 2.37,
+  "match": {
+   "home": "Torino",
+   "away": "Venezia",
+   "fav": "Torino",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Torino — Venezia|Больше 1.5|2027-01-02",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Torino — Venezia",
+  "market": "Больше 1.5",
+  "shown": 0.8152,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-02T14:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Torino",
+   "away": "Venezia",
+   "fav": "Torino",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Torino — Venezia|Больше 2.5|2027-01-02",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Torino — Venezia",
+  "market": "Больше 2.5",
+  "shown": 0.522,
+  "ext": 0.4808,
+  "odds": 2.08,
+  "iso": "2027-01-02T14:00:00Z",
+  "open_odds": 2.08,
+  "close_odds": 2.08,
+  "match": {
+   "home": "Torino",
+   "away": "Venezia",
+   "fav": "Torino",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Torino — Venezia|Больше 3.5|2027-01-02",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Torino — Venezia",
+  "market": "Больше 3.5",
+  "shown": 0.375,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-02T14:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Torino",
+   "away": "Venezia",
+   "fav": "Torino",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Torino — Venezia|Да|2027-01-02",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Torino — Venezia",
+  "market": "Да",
+  "shown": 0.5947,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-02T14:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Torino",
+   "away": "Venezia",
+   "fav": "Torino",
+   "key": "btts"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Levante — Valencia|Победа Levante|2027-01-02",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Levante — Valencia",
+  "market": "Победа Levante",
+  "shown": 0.3809,
+  "ext": 0.3636,
+  "odds": 2.75,
+  "iso": "2027-01-02T15:15:00Z",
+  "open_odds": 2.75,
+  "close_odds": 2.75,
+  "match": {
+   "home": "Levante",
+   "away": "Valencia",
+   "fav": "Levante",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Levante — Valencia|Больше 1.5|2027-01-02",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Levante — Valencia",
+  "market": "Больше 1.5",
+  "shown": 0.7594,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-02T15:15:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Levante",
+   "away": "Valencia",
+   "fav": "Levante",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Levante — Valencia|Больше 2.5|2027-01-02",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Levante — Valencia",
+  "market": "Больше 2.5",
+  "shown": 0.4906,
+  "ext": 0.4762,
+  "odds": 2.1,
+  "iso": "2027-01-02T15:15:00Z",
+  "open_odds": 2.1,
+  "close_odds": 2.1,
+  "match": {
+   "home": "Levante",
+   "away": "Valencia",
+   "fav": "Levante",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Levante — Valencia|Больше 3.5|2027-01-02",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Levante — Valencia",
+  "market": "Больше 3.5",
+  "shown": 0.2959,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-02T15:15:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Levante",
+   "away": "Valencia",
+   "fav": "Levante",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Levante — Valencia|Да|2027-01-02",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Levante — Valencia",
+  "market": "Да",
+  "shown": 0.5364,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-02T15:15:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Levante",
+   "away": "Valencia",
+   "fav": "Levante",
+   "key": "btts"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Brest — Marseille|Победа Marseille|2027-01-02",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Brest — Marseille",
+  "market": "Победа Marseille",
+  "shown": 0.3767,
+  "ext": 0.3774,
+  "odds": 2.65,
+  "iso": "2027-01-02T16:00:00Z",
+  "open_odds": 2.65,
+  "close_odds": 2.65,
+  "match": {
+   "home": "Brest",
+   "away": "Marseille",
+   "fav": "Marseille",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|AS Roma — Frosinone|Победа AS Roma|2027-01-02",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "AS Roma — Frosinone",
+  "market": "Победа AS Roma",
+  "shown": 0.6909,
+  "ext": 0.6757,
+  "odds": 1.48,
+  "iso": "2027-01-02T17:00:00Z",
+  "open_odds": 1.48,
+  "close_odds": 1.48,
+  "match": {
+   "home": "AS Roma",
+   "away": "Frosinone",
+   "fav": "AS Roma",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|AS Roma — Frosinone|Больше 1.5|2027-01-02",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "AS Roma — Frosinone",
+  "market": "Больше 1.5",
+  "shown": 0.8567,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-02T17:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "AS Roma",
+   "away": "Frosinone",
+   "fav": "AS Roma",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|AS Roma — Frosinone|Больше 2.5|2027-01-02",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "AS Roma — Frosinone",
+  "market": "Больше 2.5",
+  "shown": 0.6664,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-02T17:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "AS Roma",
+   "away": "Frosinone",
+   "fav": "AS Roma",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|AS Roma — Frosinone|Больше 3.5|2027-01-02",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "AS Roma — Frosinone",
+  "market": "Больше 3.5",
+  "shown": 0.4487,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-02T17:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "AS Roma",
+   "away": "Frosinone",
+   "fav": "AS Roma",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|AS Roma — Frosinone|Да|2027-01-02",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "AS Roma — Frosinone",
+  "market": "Да",
+  "shown": 0.4667,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-02T17:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "AS Roma",
+   "away": "Frosinone",
+   "fav": "AS Roma",
+   "key": "btts"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Real Sociedad — CA Osasuna|Победа Real Sociedad|2027-01-02",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Real Sociedad — CA Osasuna",
+  "market": "Победа Real Sociedad",
+  "shown": 0.5614,
+  "ext": 0.5917,
+  "odds": 1.69,
+  "iso": "2027-01-02T17:30:00Z",
+  "open_odds": 1.69,
+  "close_odds": 1.69,
+  "match": {
+   "home": "Real Sociedad",
+   "away": "CA Osasuna",
+   "fav": "Real Sociedad",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Real Sociedad — CA Osasuna|Больше 1.5|2027-01-02",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Real Sociedad — CA Osasuna",
+  "market": "Больше 1.5",
+  "shown": 0.7496,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-02T17:30:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Real Sociedad",
+   "away": "CA Osasuna",
+   "fav": "Real Sociedad",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Real Sociedad — CA Osasuna|Больше 2.5|2027-01-02",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Real Sociedad — CA Osasuna",
+  "market": "Больше 2.5",
+  "shown": 0.5587,
+  "ext": 0.5882,
+  "odds": 1.7,
+  "iso": "2027-01-02T17:30:00Z",
+  "open_odds": 1.7,
+  "close_odds": 1.7,
+  "match": {
+   "home": "Real Sociedad",
+   "away": "CA Osasuna",
+   "fav": "Real Sociedad",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Real Sociedad — CA Osasuna|Больше 3.5|2027-01-02",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Real Sociedad — CA Osasuna",
+  "market": "Больше 3.5",
+  "shown": 0.2838,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-02T17:30:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Real Sociedad",
+   "away": "CA Osasuna",
+   "fav": "Real Sociedad",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Real Sociedad — CA Osasuna|Да|2027-01-02",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Real Sociedad — CA Osasuna",
+  "market": "Да",
+  "shown": 0.5456,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-02T17:30:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Real Sociedad",
+   "away": "CA Osasuna",
+   "fav": "Real Sociedad",
+   "key": "btts"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Monza — AC Milan|Победа AC Milan|2027-01-02",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Monza — AC Milan",
+  "market": "Победа AC Milan",
+  "shown": 0.5238,
+  "ext": 0.5291,
+  "odds": 1.89,
+  "iso": "2027-01-02T19:45:00Z",
+  "open_odds": 1.89,
+  "close_odds": 1.89,
+  "match": {
+   "home": "Monza",
+   "away": "AC Milan",
+   "fav": "AC Milan",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Monza — AC Milan|Больше 1.5|2027-01-02",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Monza — AC Milan",
+  "market": "Больше 1.5",
+  "shown": 0.7946,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-02T19:45:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Monza",
+   "away": "AC Milan",
+   "fav": "AC Milan",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Monza — AC Milan|Больше 2.5|2027-01-02",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Monza — AC Milan",
+  "market": "Больше 2.5",
+  "shown": 0.5499,
+  "ext": 0.5405,
+  "odds": 1.85,
+  "iso": "2027-01-02T19:45:00Z",
+  "open_odds": 1.85,
+  "close_odds": 1.85,
+  "match": {
+   "home": "Monza",
+   "away": "AC Milan",
+   "fav": "AC Milan",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Monza — AC Milan|Больше 3.5|2027-01-02",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Monza — AC Milan",
+  "market": "Больше 3.5",
+  "shown": 0.3435,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-02T19:45:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Monza",
+   "away": "AC Milan",
+   "fav": "AC Milan",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Monza — AC Milan|Да|2027-01-02",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Monza — AC Milan",
+  "market": "Да",
+  "shown": 0.5835,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-02T19:45:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Monza",
+   "away": "AC Milan",
+   "fav": "AC Milan",
+   "key": "btts"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Espanyol — Barcelona|Победа Barcelona|2027-01-02",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Espanyol — Barcelona",
+  "market": "Победа Barcelona",
+  "shown": 0.8319,
+  "ext": 0.8333,
+  "odds": 1.2,
+  "iso": "2027-01-02T20:00:00Z",
+  "open_odds": 1.2,
+  "close_odds": 1.2,
+  "match": {
+   "home": "Espanyol",
+   "away": "Barcelona",
+   "fav": "Barcelona",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|AS Monaco — Nice|Победа AS Monaco|2027-01-02",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "AS Monaco — Nice",
+  "market": "Победа AS Monaco",
+  "shown": 0.5202,
+  "ext": 0.495,
+  "odds": 2.02,
+  "iso": "2027-01-02T20:00:00Z",
+  "open_odds": 2.02,
+  "close_odds": 2.02,
+  "match": {
+   "home": "AS Monaco",
+   "away": "Nice",
+   "fav": "AS Monaco",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|AS Monaco — Nice|Больше 1.5|2027-01-02",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "AS Monaco — Nice",
+  "market": "Больше 1.5",
+  "shown": 0.8164,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-02T20:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "AS Monaco",
+   "away": "Nice",
+   "fav": "AS Monaco",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|AS Monaco — Nice|Больше 2.5|2027-01-02",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "AS Monaco — Nice",
+  "market": "Больше 2.5",
+  "shown": 0.6005,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-02T20:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "AS Monaco",
+   "away": "Nice",
+   "fav": "AS Monaco",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|AS Monaco — Nice|Больше 3.5|2027-01-02",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "AS Monaco — Nice",
+  "market": "Больше 3.5",
+  "shown": 0.3769,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-02T20:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "AS Monaco",
+   "away": "Nice",
+   "fav": "AS Monaco",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|AS Monaco — Nice|Да|2027-01-02",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "AS Monaco — Nice",
+  "market": "Да",
+  "shown": 0.5023,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-02T20:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "AS Monaco",
+   "away": "Nice",
+   "fav": "AS Monaco",
+   "key": "btts"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Toulouse — Angers|Победа Toulouse|2027-01-02",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Toulouse — Angers",
+  "market": "Победа Toulouse",
+  "shown": 0.6338,
+  "ext": 0.6494,
+  "odds": 1.54,
+  "iso": "2027-01-02T20:00:00Z",
+  "open_odds": 1.54,
+  "close_odds": 1.54,
+  "match": {
+   "home": "Toulouse",
+   "away": "Angers",
+   "fav": "Toulouse",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Toulouse — Angers|Больше 1.5|2027-01-02",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Toulouse — Angers",
+  "market": "Больше 1.5",
+  "shown": 0.6947,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-02T20:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Toulouse",
+   "away": "Angers",
+   "fav": "Toulouse",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Toulouse — Angers|Больше 2.5|2027-01-02",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Toulouse — Angers",
+  "market": "Больше 2.5",
+  "shown": 0.434,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-02T20:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Toulouse",
+   "away": "Angers",
+   "fav": "Toulouse",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Toulouse — Angers|Больше 3.5|2027-01-02",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Toulouse — Angers",
+  "market": "Больше 3.5",
+  "shown": 0.2243,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-02T20:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Toulouse",
+   "away": "Angers",
+   "fav": "Toulouse",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Toulouse — Angers|Да|2027-01-02",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Toulouse — Angers",
+  "market": "Да",
+  "shown": 0.4619,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-02T20:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Toulouse",
+   "away": "Angers",
+   "fav": "Toulouse",
+   "key": "btts"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Lorient — Auxerre|Победа Lorient|2027-01-02",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Lorient — Auxerre",
+  "market": "Победа Lorient",
+  "shown": 0.5765,
+  "ext": 0.5917,
+  "odds": 1.69,
+  "iso": "2027-01-02T20:00:00Z",
+  "open_odds": 1.69,
+  "close_odds": 1.69,
+  "match": {
+   "home": "Lorient",
+   "away": "Auxerre",
+   "fav": "Lorient",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Lorient — Auxerre|Больше 1.5|2027-01-02",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Lorient — Auxerre",
+  "market": "Больше 1.5",
+  "shown": 0.802,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-02T20:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Lorient",
+   "away": "Auxerre",
+   "fav": "Lorient",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Lorient — Auxerre|Больше 2.5|2027-01-02",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Lorient — Auxerre",
+  "market": "Больше 2.5",
+  "shown": 0.5786,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-02T20:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Lorient",
+   "away": "Auxerre",
+   "fav": "Lorient",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Lorient — Auxerre|Больше 3.5|2027-01-02",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Lorient — Auxerre",
+  "market": "Больше 3.5",
+  "shown": 0.3545,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-02T20:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Lorient",
+   "away": "Auxerre",
+   "fav": "Lorient",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Lorient — Auxerre|Да|2027-01-02",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Lorient — Auxerre",
+  "market": "Да",
+  "shown": 0.5966,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-02T20:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Lorient",
+   "away": "Auxerre",
+   "fav": "Lorient",
+   "key": "btts"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Troyes — Rennes|Победа Rennes|2027-01-02",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Troyes — Rennes",
+  "market": "Победа Rennes",
+  "shown": 0.4846,
+  "ext": 0.4854,
+  "odds": 2.06,
+  "iso": "2027-01-02T20:00:00Z",
+  "open_odds": 2.06,
+  "close_odds": 2.06,
+  "match": {
+   "home": "Troyes",
+   "away": "Rennes",
+   "fav": "Rennes",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Inter Milan — Sassuolo|Победа Inter Milan|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Inter Milan — Sassuolo",
+  "market": "Победа Inter Milan",
+  "shown": 0.778,
+  "ext": 0.8,
+  "odds": 1.25,
+  "iso": "2027-01-03T11:30:00Z",
+  "open_odds": 1.25,
+  "close_odds": 1.25,
+  "match": {
+   "home": "Inter Milan",
+   "away": "Sassuolo",
+   "fav": "Inter Milan",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Inter Milan — Sassuolo|Больше 1.5|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Inter Milan — Sassuolo",
+  "market": "Больше 1.5",
+  "shown": 0.8115,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-03T11:30:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Inter Milan",
+   "away": "Sassuolo",
+   "fav": "Inter Milan",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Inter Milan — Sassuolo|Больше 2.5|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Inter Milan — Sassuolo",
+  "market": "Больше 2.5",
+  "shown": 0.593,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-03T11:30:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Inter Milan",
+   "away": "Sassuolo",
+   "fav": "Inter Milan",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Inter Milan — Sassuolo|Больше 3.5|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Inter Milan — Sassuolo",
+  "market": "Больше 3.5",
+  "shown": 0.4677,
+  "ext": 0.5208,
+  "odds": 1.92,
+  "iso": "2027-01-03T11:30:00Z",
+  "open_odds": 1.92,
+  "close_odds": 1.92,
+  "match": {
+   "home": "Inter Milan",
+   "away": "Sassuolo",
+   "fav": "Inter Milan",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Inter Milan — Sassuolo|Да|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Inter Milan — Sassuolo",
+  "market": "Да",
+  "shown": 0.5548,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-03T11:30:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Inter Milan",
+   "away": "Sassuolo",
+   "fav": "Inter Milan",
+   "key": "btts"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Villarreal — Sevilla|Победа Villarreal|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Villarreal — Sevilla",
+  "market": "Победа Villarreal",
+  "shown": 0.5099,
+  "ext": 0.5025,
+  "odds": 1.99,
+  "iso": "2027-01-03T13:00:00Z",
+  "open_odds": 1.99,
+  "close_odds": 1.99,
+  "match": {
+   "home": "Villarreal",
+   "away": "Sevilla",
+   "fav": "Villarreal",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Villarreal — Sevilla|Больше 1.5|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Villarreal — Sevilla",
+  "market": "Больше 1.5",
+  "shown": 0.8451,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-03T13:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Villarreal",
+   "away": "Sevilla",
+   "fav": "Villarreal",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Villarreal — Sevilla|Больше 2.5|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Villarreal — Sevilla",
+  "market": "Больше 2.5",
+  "shown": 0.6133,
+  "ext": 0.5952,
+  "odds": 1.68,
+  "iso": "2027-01-03T13:00:00Z",
+  "open_odds": 1.68,
+  "close_odds": 1.68,
+  "match": {
+   "home": "Villarreal",
+   "away": "Sevilla",
+   "fav": "Villarreal",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Villarreal — Sevilla|Больше 3.5|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Villarreal — Sevilla",
+  "market": "Больше 3.5",
+  "shown": 0.4265,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-03T13:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Villarreal",
+   "away": "Sevilla",
+   "fav": "Villarreal",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Villarreal — Sevilla|Да|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Villarreal — Sevilla",
+  "market": "Да",
+  "shown": 0.6247,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-03T13:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Villarreal",
+   "away": "Sevilla",
+   "fav": "Villarreal",
+   "key": "btts"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Chelsea — Newcastle United|Победа Chelsea|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Chelsea — Newcastle United",
+  "market": "Победа Chelsea",
+  "shown": 0.5333,
+  "ext": 0.5405,
+  "odds": 1.85,
+  "iso": "2027-01-03T14:00:00Z",
+  "open_odds": 1.85,
+  "close_odds": 1.85,
+  "match": {
+   "home": "Chelsea",
+   "away": "Newcastle United",
+   "fav": "Chelsea",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Chelsea — Newcastle United|Больше 1.5|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Chelsea — Newcastle United",
+  "market": "Больше 1.5",
+  "shown": 0.9012,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-03T14:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Chelsea",
+   "away": "Newcastle United",
+   "fav": "Chelsea",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Chelsea — Newcastle United|Больше 2.5|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Chelsea — Newcastle United",
+  "market": "Больше 2.5",
+  "shown": 0.7477,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-03T14:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Chelsea",
+   "away": "Newcastle United",
+   "fav": "Chelsea",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Chelsea — Newcastle United|Больше 3.5|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Chelsea — Newcastle United",
+  "market": "Больше 3.5",
+  "shown": 0.4549,
+  "ext": 0.4049,
+  "odds": 2.47,
+  "iso": "2027-01-03T14:00:00Z",
+  "open_odds": 2.47,
+  "close_odds": 2.47,
+  "match": {
+   "home": "Chelsea",
+   "away": "Newcastle United",
+   "fav": "Chelsea",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Chelsea — Newcastle United|Да|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Chelsea — Newcastle United",
+  "market": "Да",
+  "shown": 0.7298,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-03T14:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Chelsea",
+   "away": "Newcastle United",
+   "fav": "Chelsea",
+   "key": "btts"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Udinese — Atalanta BC|Победа Atalanta BC|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Udinese — Atalanta BC",
+  "market": "Победа Atalanta BC",
+  "shown": 0.4478,
+  "ext": 0.463,
+  "odds": 2.16,
+  "iso": "2027-01-03T14:00:00Z",
+  "open_odds": 2.16,
+  "close_odds": 2.16,
+  "match": {
+   "home": "Udinese",
+   "away": "Atalanta BC",
+   "fav": "Atalanta BC",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Udinese — Atalanta BC|Больше 1.5|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Udinese — Atalanta BC",
+  "market": "Больше 1.5",
+  "shown": 0.7737,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-03T14:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Udinese",
+   "away": "Atalanta BC",
+   "fav": "Atalanta BC",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Udinese — Atalanta BC|Больше 2.5|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Udinese — Atalanta BC",
+  "market": "Больше 2.5",
+  "shown": 0.5704,
+  "ext": 0.5882,
+  "odds": 1.7,
+  "iso": "2027-01-03T14:00:00Z",
+  "open_odds": 1.7,
+  "close_odds": 1.7,
+  "match": {
+   "home": "Udinese",
+   "away": "Atalanta BC",
+   "fav": "Atalanta BC",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Udinese — Atalanta BC|Больше 3.5|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Udinese — Atalanta BC",
+  "market": "Больше 3.5",
+  "shown": 0.3143,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-03T14:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Udinese",
+   "away": "Atalanta BC",
+   "fav": "Atalanta BC",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Udinese — Atalanta BC|Да|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Udinese — Atalanta BC",
+  "market": "Да",
+  "shown": 0.571,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-03T14:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Udinese",
+   "away": "Atalanta BC",
+   "fav": "Atalanta BC",
+   "key": "btts"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Como — Lecce|Победа Como|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Como — Lecce",
+  "market": "Победа Como",
+  "shown": 0.7759,
+  "ext": 0.7752,
+  "odds": 1.29,
+  "iso": "2027-01-03T14:00:00Z",
+  "open_odds": 1.29,
+  "close_odds": 1.29,
+  "match": {
+   "home": "Como",
+   "away": "Lecce",
+   "fav": "Como",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Como — Lecce|Больше 1.5|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Como — Lecce",
+  "market": "Больше 1.5",
+  "shown": 0.7822,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-03T14:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Como",
+   "away": "Lecce",
+   "fav": "Como",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Como — Lecce|Больше 2.5|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Como — Lecce",
+  "market": "Больше 2.5",
+  "shown": 0.5494,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-03T14:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Como",
+   "away": "Lecce",
+   "fav": "Como",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Como — Lecce|Больше 3.5|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Como — Lecce",
+  "market": "Больше 3.5",
+  "shown": 0.3967,
+  "ext": 0.4348,
+  "odds": 2.3,
+  "iso": "2027-01-03T14:00:00Z",
+  "open_odds": 2.3,
+  "close_odds": 2.3,
+  "match": {
+   "home": "Como",
+   "away": "Lecce",
+   "fav": "Como",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Como — Lecce|Да|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Como — Lecce",
+  "market": "Да",
+  "shown": 0.3743,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-03T14:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Como",
+   "away": "Lecce",
+   "fav": "Como",
+   "key": "btts"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Le Mans FC — Lyon|Победа Lyon|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Le Mans FC — Lyon",
+  "market": "Победа Lyon",
+  "shown": 0.4967,
+  "ext": 0.4975,
+  "odds": 2.01,
+  "iso": "2027-01-03T14:00:00Z",
+  "open_odds": 2.01,
+  "close_odds": 2.01,
+  "match": {
+   "home": "Le Mans FC",
+   "away": "Lyon",
+   "fav": "Lyon",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Real Madrid — Getafe|Победа Real Madrid|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Real Madrid — Getafe",
+  "market": "Победа Real Madrid",
+  "shown": 0.8779,
+  "ext": 0.9091,
+  "odds": 1.1,
+  "iso": "2027-01-03T15:15:00Z",
+  "open_odds": 1.1,
+  "close_odds": 1.1,
+  "match": {
+   "home": "Real Madrid",
+   "away": "Getafe",
+   "fav": "Real Madrid",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Real Madrid — Getafe|Больше 1.5|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Real Madrid — Getafe",
+  "market": "Больше 1.5",
+  "shown": 0.6043,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-03T15:15:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Real Madrid",
+   "away": "Getafe",
+   "fav": "Real Madrid",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Real Madrid — Getafe|Больше 2.5|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Real Madrid — Getafe",
+  "market": "Больше 2.5",
+  "shown": 0.3337,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-03T15:15:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Real Madrid",
+   "away": "Getafe",
+   "fav": "Real Madrid",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Real Madrid — Getafe|Больше 3.5|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Real Madrid — Getafe",
+  "market": "Больше 3.5",
+  "shown": 0.3928,
+  "ext": 0.5236,
+  "odds": 1.91,
+  "iso": "2027-01-03T15:15:00Z",
+  "open_odds": 1.91,
+  "close_odds": 1.91,
+  "match": {
+   "home": "Real Madrid",
+   "away": "Getafe",
+   "fav": "Real Madrid",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Real Madrid — Getafe|Да|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Real Madrid — Getafe",
+  "market": "Да",
+  "shown": 0.2945,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-03T15:15:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Real Madrid",
+   "away": "Getafe",
+   "fav": "Real Madrid",
+   "key": "btts"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Paris FC — Le Havre|Победа Paris FC|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Paris FC — Le Havre",
+  "market": "Победа Paris FC",
+  "shown": 0.7188,
+  "ext": 0.7299,
+  "odds": 1.37,
+  "iso": "2027-01-03T16:15:00Z",
+  "open_odds": 1.37,
+  "close_odds": 1.37,
+  "match": {
+   "home": "Paris FC",
+   "away": "Le Havre",
+   "fav": "Paris FC",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Paris FC — Le Havre|Больше 1.5|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Paris FC — Le Havre",
+  "market": "Больше 1.5",
+  "shown": 0.7112,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-03T16:15:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Paris FC",
+   "away": "Le Havre",
+   "fav": "Paris FC",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Paris FC — Le Havre|Больше 2.5|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Paris FC — Le Havre",
+  "market": "Больше 2.5",
+  "shown": 0.4543,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-03T16:15:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Paris FC",
+   "away": "Le Havre",
+   "fav": "Paris FC",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Paris FC — Le Havre|Больше 3.5|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Paris FC — Le Havre",
+  "market": "Больше 3.5",
+  "shown": 0.2408,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-03T16:15:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Paris FC",
+   "away": "Le Havre",
+   "fav": "Paris FC",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Paris FC — Le Havre|Да|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Paris FC — Le Havre",
+  "market": "Да",
+  "shown": 0.4184,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-03T16:15:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Paris FC",
+   "away": "Le Havre",
+   "fav": "Paris FC",
+   "key": "btts"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Lille — Strasbourg|Победа Lille|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Lille — Strasbourg",
+  "market": "Победа Lille",
+  "shown": 0.5183,
+  "ext": 0.5155,
+  "odds": 1.94,
+  "iso": "2027-01-03T16:15:00Z",
+  "open_odds": 1.94,
+  "close_odds": 1.94,
+  "match": {
+   "home": "Lille",
+   "away": "Strasbourg",
+   "fav": "Lille",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Lille — Strasbourg|Больше 1.5|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Lille — Strasbourg",
+  "market": "Больше 1.5",
+  "shown": 0.7892,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-03T16:15:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Lille",
+   "away": "Strasbourg",
+   "fav": "Lille",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Lille — Strasbourg|Больше 2.5|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Lille — Strasbourg",
+  "market": "Больше 2.5",
+  "shown": 0.5595,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-03T16:15:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Lille",
+   "away": "Strasbourg",
+   "fav": "Lille",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Lille — Strasbourg|Больше 3.5|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Lille — Strasbourg",
+  "market": "Больше 3.5",
+  "shown": 0.3357,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-03T16:15:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Lille",
+   "away": "Strasbourg",
+   "fav": "Lille",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Lille — Strasbourg|Да|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Lille — Strasbourg",
+  "market": "Да",
+  "shown": 0.5611,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-03T16:15:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Lille",
+   "away": "Strasbourg",
+   "fav": "Lille",
+   "key": "btts"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Manchester City — Tottenham Hotspur|Победа Manchester City|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Manchester City — Tottenham Hotspur",
+  "market": "Победа Manchester City",
+  "shown": 0.6084,
+  "ext": 0.578,
+  "odds": 1.73,
+  "iso": "2027-01-03T16:30:00Z",
+  "open_odds": 1.73,
+  "close_odds": 1.73,
+  "match": {
+   "home": "Manchester City",
+   "away": "Tottenham Hotspur",
+   "fav": "Manchester City",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Manchester City — Tottenham Hotspur|Больше 1.5|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Manchester City — Tottenham Hotspur",
+  "market": "Больше 1.5",
+  "shown": 0.871,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-03T16:30:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Manchester City",
+   "away": "Tottenham Hotspur",
+   "fav": "Manchester City",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Manchester City — Tottenham Hotspur|Больше 2.5|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Manchester City — Tottenham Hotspur",
+  "market": "Больше 2.5",
+  "shown": 0.6915,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-03T16:30:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Manchester City",
+   "away": "Tottenham Hotspur",
+   "fav": "Manchester City",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Manchester City — Tottenham Hotspur|Больше 3.5|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Manchester City — Tottenham Hotspur",
+  "market": "Больше 3.5",
+  "shown": 0.4359,
+  "ext": 0.4132,
+  "odds": 2.42,
+  "iso": "2027-01-03T16:30:00Z",
+  "open_odds": 2.42,
+  "close_odds": 2.42,
+  "match": {
+   "home": "Manchester City",
+   "away": "Tottenham Hotspur",
+   "fav": "Manchester City",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Manchester City — Tottenham Hotspur|Да|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Manchester City — Tottenham Hotspur",
+  "market": "Да",
+  "shown": 0.452,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-03T16:30:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Manchester City",
+   "away": "Tottenham Hotspur",
+   "fav": "Manchester City",
+   "key": "btts"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Parma — Napoli|Победа Napoli|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Parma — Napoli",
+  "market": "Победа Napoli",
+  "shown": 0.6718,
+  "ext": 0.6944,
+  "odds": 1.44,
+  "iso": "2027-01-03T17:00:00Z",
+  "open_odds": 1.44,
+  "close_odds": 1.44,
+  "match": {
+   "home": "Parma",
+   "away": "Napoli",
+   "fav": "Napoli",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Parma — Napoli|Больше 1.5|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Parma — Napoli",
+  "market": "Больше 1.5",
+  "shown": 0.748,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-03T17:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Parma",
+   "away": "Napoli",
+   "fav": "Napoli",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Parma — Napoli|Больше 2.5|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Parma — Napoli",
+  "market": "Больше 2.5",
+  "shown": 0.558,
+  "ext": 0.5882,
+  "odds": 1.7,
+  "iso": "2027-01-03T17:00:00Z",
+  "open_odds": 1.7,
+  "close_odds": 1.7,
+  "match": {
+   "home": "Parma",
+   "away": "Napoli",
+   "fav": "Napoli",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Parma — Napoli|Больше 3.5|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Parma — Napoli",
+  "market": "Больше 3.5",
+  "shown": 0.2818,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-03T17:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Parma",
+   "away": "Napoli",
+   "fav": "Napoli",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Parma — Napoli|Да|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Parma — Napoli",
+  "market": "Да",
+  "shown": 0.5239,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-03T17:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Parma",
+   "away": "Napoli",
+   "fav": "Napoli",
+   "key": "btts"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Real Racing Club de Santander — Athletic Bilbao|Победа Athletic Bilbao|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Real Racing Club de Santander — Athletic Bilbao",
+  "market": "Победа Athletic Bilbao",
+  "shown": 0.5283,
+  "ext": 0.5525,
+  "odds": 1.81,
+  "iso": "2027-01-03T17:30:00Z",
+  "open_odds": 1.81,
+  "close_odds": 1.81,
+  "match": {
+   "home": "Real Racing Club de Santander",
+   "away": "Athletic Bilbao",
+   "fav": "Athletic Bilbao",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Real Racing Club de Santander — Athletic Bilbao|Больше 1.5|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Real Racing Club de Santander — Athletic Bilbao",
+  "market": "Больше 1.5",
+  "shown": 0.8082,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-03T17:30:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Real Racing Club de Santander",
+   "away": "Athletic Bilbao",
+   "fav": "Athletic Bilbao",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Real Racing Club de Santander — Athletic Bilbao|Больше 2.5|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Real Racing Club de Santander — Athletic Bilbao",
+  "market": "Больше 2.5",
+  "shown": 0.5879,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-03T17:30:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Real Racing Club de Santander",
+   "away": "Athletic Bilbao",
+   "fav": "Athletic Bilbao",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Real Racing Club de Santander — Athletic Bilbao|Больше 3.5|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Real Racing Club de Santander — Athletic Bilbao",
+  "market": "Больше 3.5",
+  "shown": 0.4162,
+  "ext": 0.4444,
+  "odds": 2.25,
+  "iso": "2027-01-03T17:30:00Z",
+  "open_odds": 2.25,
+  "close_odds": 2.25,
+  "match": {
+   "home": "Real Racing Club de Santander",
+   "away": "Athletic Bilbao",
+   "fav": "Athletic Bilbao",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Real Racing Club de Santander — Athletic Bilbao|Да|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Real Racing Club de Santander — Athletic Bilbao",
+  "market": "Да",
+  "shown": 0.6111,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-03T17:30:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Real Racing Club de Santander",
+   "away": "Athletic Bilbao",
+   "fav": "Athletic Bilbao",
+   "key": "btts"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Málaga — Elche CF|Победа Málaga|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Málaga — Elche CF",
+  "market": "Победа Málaga",
+  "shown": 0.3642,
+  "ext": 0.3831,
+  "odds": 2.61,
+  "iso": "2027-01-03T17:30:00Z",
+  "open_odds": 2.61,
+  "close_odds": 2.61,
+  "match": {
+   "home": "Málaga",
+   "away": "Elche CF",
+   "fav": "Málaga",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Málaga — Elche CF|Больше 1.5|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Málaga — Elche CF",
+  "market": "Больше 1.5",
+  "shown": 0.691,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-03T17:30:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Málaga",
+   "away": "Elche CF",
+   "fav": "Málaga",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Málaga — Elche CF|Больше 2.5|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Málaga — Elche CF",
+  "market": "Больше 2.5",
+  "shown": 0.5095,
+  "ext": 0.5525,
+  "odds": 1.81,
+  "iso": "2027-01-03T17:30:00Z",
+  "open_odds": 1.81,
+  "close_odds": 1.81,
+  "match": {
+   "home": "Málaga",
+   "away": "Elche CF",
+   "fav": "Málaga",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Málaga — Elche CF|Больше 3.5|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Málaga — Elche CF",
+  "market": "Больше 3.5",
+  "shown": 0.2207,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-03T17:30:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Málaga",
+   "away": "Elche CF",
+   "fav": "Málaga",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Málaga — Elche CF|Да|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Málaga — Elche CF",
+  "market": "Да",
+  "shown": 0.4602,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-03T17:30:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Málaga",
+   "away": "Elche CF",
+   "fav": "Málaga",
+   "key": "btts"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Bologna — Juventus|Победа Juventus|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Bologna — Juventus",
+  "market": "Победа Juventus",
+  "shown": 0.478,
+  "ext": 0.4785,
+  "odds": 2.09,
+  "iso": "2027-01-03T19:45:00Z",
+  "open_odds": 2.09,
+  "close_odds": 2.09,
+  "match": {
+   "home": "Bologna",
+   "away": "Juventus",
+   "fav": "Juventus",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Bologna — Juventus|Больше 1.5|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Bologna — Juventus",
+  "market": "Больше 1.5",
+  "shown": 0.6742,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-03T19:45:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Bologna",
+   "away": "Juventus",
+   "fav": "Juventus",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Bologna — Juventus|Больше 2.5|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Bologna — Juventus",
+  "market": "Больше 2.5",
+  "shown": 0.4363,
+  "ext": 0.4505,
+  "odds": 2.22,
+  "iso": "2027-01-03T19:45:00Z",
+  "open_odds": 2.22,
+  "close_odds": 2.22,
+  "match": {
+   "home": "Bologna",
+   "away": "Juventus",
+   "fav": "Juventus",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Bologna — Juventus|Больше 3.5|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Bologna — Juventus",
+  "market": "Больше 3.5",
+  "shown": 0.2051,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-03T19:45:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Bologna",
+   "away": "Juventus",
+   "fav": "Juventus",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Bologna — Juventus|Да|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Bologna — Juventus",
+  "market": "Да",
+  "shown": 0.4554,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-03T19:45:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Bologna",
+   "away": "Juventus",
+   "fav": "Juventus",
+   "key": "btts"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|RC Lens — Paris Saint Germain|Победа Paris Saint Germain|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "RC Lens — Paris Saint Germain",
+  "market": "Победа Paris Saint Germain",
+  "shown": 0.5978,
+  "ext": 0.5988,
+  "odds": 1.67,
+  "iso": "2027-01-03T19:45:00Z",
+  "open_odds": 1.67,
+  "close_odds": 1.67,
+  "match": {
+   "home": "RC Lens",
+   "away": "Paris Saint Germain",
+   "fav": "Paris Saint Germain",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|RC Lens — Paris Saint Germain|Больше 1.5|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "RC Lens — Paris Saint Germain",
+  "market": "Больше 1.5",
+  "shown": 0.6769,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-03T19:45:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "RC Lens",
+   "away": "Paris Saint Germain",
+   "fav": "Paris Saint Germain",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|RC Lens — Paris Saint Germain|Больше 2.5|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "RC Lens — Paris Saint Germain",
+  "market": "Больше 2.5",
+  "shown": 0.4129,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-03T19:45:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "RC Lens",
+   "away": "Paris Saint Germain",
+   "fav": "Paris Saint Germain",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|RC Lens — Paris Saint Germain|Больше 3.5|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "RC Lens — Paris Saint Germain",
+  "market": "Больше 3.5",
+  "shown": 0.2076,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-03T19:45:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "RC Lens",
+   "away": "Paris Saint Germain",
+   "fav": "Paris Saint Germain",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|RC Lens — Paris Saint Germain|Да|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "RC Lens — Paris Saint Germain",
+  "market": "Да",
+  "shown": 0.4099,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-03T19:45:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "RC Lens",
+   "away": "Paris Saint Germain",
+   "fav": "Paris Saint Germain",
+   "key": "btts"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Celta Vigo — Deportivo La Coruña|Победа Celta Vigo|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Celta Vigo — Deportivo La Coruña",
+  "market": "Победа Celta Vigo",
+  "shown": 0.5171,
+  "ext": 0.5155,
+  "odds": 1.94,
+  "iso": "2027-01-03T20:00:00Z",
+  "open_odds": 1.94,
+  "close_odds": 1.94,
+  "match": {
+   "home": "Celta Vigo",
+   "away": "Deportivo La Coruña",
+   "fav": "Celta Vigo",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Celta Vigo — Deportivo La Coruña|Больше 1.5|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Celta Vigo — Deportivo La Coruña",
+  "market": "Больше 1.5",
+  "shown": 0.7838,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-03T20:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Celta Vigo",
+   "away": "Deportivo La Coruña",
+   "fav": "Celta Vigo",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Celta Vigo — Deportivo La Coruña|Больше 2.5|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Celta Vigo — Deportivo La Coruña",
+  "market": "Больше 2.5",
+  "shown": 0.5056,
+  "ext": 0.4808,
+  "odds": 2.08,
+  "iso": "2027-01-03T20:00:00Z",
+  "open_odds": 2.08,
+  "close_odds": 2.08,
+  "match": {
+   "home": "Celta Vigo",
+   "away": "Deportivo La Coruña",
+   "fav": "Celta Vigo",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Celta Vigo — Deportivo La Coruña|Больше 3.5|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Celta Vigo — Deportivo La Coruña",
+  "market": "Больше 3.5",
+  "shown": 0.3281,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-03T20:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Celta Vigo",
+   "away": "Deportivo La Coruña",
+   "fav": "Celta Vigo",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Celta Vigo — Deportivo La Coruña|Да|2027-01-03",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Celta Vigo — Deportivo La Coruña",
+  "market": "Да",
+  "shown": 0.558,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-03T20:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Celta Vigo",
+   "away": "Deportivo La Coruña",
+   "fav": "Celta Vigo",
+   "key": "btts"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Real Betis — Alavés|Победа Real Betis|2027-01-04",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Real Betis — Alavés",
+  "market": "Победа Real Betis",
+  "shown": 0.5837,
+  "ext": 0.5848,
+  "odds": 1.71,
+  "iso": "2027-01-04T20:00:00Z",
+  "open_odds": 1.71,
+  "close_odds": 1.71,
+  "match": {
+   "home": "Real Betis",
+   "away": "Alavés",
+   "fav": "Real Betis",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Venezia — AS Roma|Победа AS Roma|2027-01-05",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Venezia — AS Roma",
+  "market": "Победа AS Roma",
+  "shown": 0.6448,
+  "ext": 0.6369,
+  "odds": 1.57,
+  "iso": "2027-01-05T17:30:00Z",
+  "open_odds": 1.57,
+  "close_odds": 1.57,
+  "match": {
+   "home": "Venezia",
+   "away": "AS Roma",
+   "fav": "AS Roma",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Venezia — AS Roma|Больше 1.5|2027-01-05",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Venezia — AS Roma",
+  "market": "Больше 1.5",
+  "shown": 0.84,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-05T17:30:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Venezia",
+   "away": "AS Roma",
+   "fav": "AS Roma",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Venezia — AS Roma|Больше 2.5|2027-01-05",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Venezia — AS Roma",
+  "market": "Больше 2.5",
+  "shown": 0.6178,
+  "ext": 0.6135,
+  "odds": 1.63,
+  "iso": "2027-01-05T17:30:00Z",
+  "open_odds": 1.63,
+  "close_odds": 1.63,
+  "match": {
+   "home": "Venezia",
+   "away": "AS Roma",
+   "fav": "AS Roma",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Venezia — AS Roma|Больше 3.5|2027-01-05",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Venezia — AS Roma",
+  "market": "Больше 3.5",
+  "shown": 0.4172,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-05T17:30:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Venezia",
+   "away": "AS Roma",
+   "fav": "AS Roma",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Venezia — AS Roma|Да|2027-01-05",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Venezia — AS Roma",
+  "market": "Да",
+  "shown": 0.4776,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-05T17:30:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Venezia",
+   "away": "AS Roma",
+   "fav": "AS Roma",
+   "key": "btts"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Genoa — Monza|Победа Genoa|2027-01-05",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Genoa — Monza",
+  "market": "Победа Genoa",
+  "shown": 0.4081,
+  "ext": 0.4098,
+  "odds": 2.44,
+  "iso": "2027-01-05T17:30:00Z",
+  "open_odds": 2.44,
+  "close_odds": 2.44,
+  "match": {
+   "home": "Genoa",
+   "away": "Monza",
+   "fav": "Genoa",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Genoa — Monza|Больше 1.5|2027-01-05",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Genoa — Monza",
+  "market": "Больше 1.5",
+  "shown": 0.7265,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-05T17:30:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Genoa",
+   "away": "Monza",
+   "fav": "Genoa",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Genoa — Monza|Больше 2.5|2027-01-05",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Genoa — Monza",
+  "market": "Больше 2.5",
+  "shown": 0.4649,
+  "ext": 0.463,
+  "odds": 2.16,
+  "iso": "2027-01-05T17:30:00Z",
+  "open_odds": 2.16,
+  "close_odds": 2.16,
+  "match": {
+   "home": "Genoa",
+   "away": "Monza",
+   "fav": "Genoa",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Genoa — Monza|Больше 3.5|2027-01-05",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Genoa — Monza",
+  "market": "Больше 3.5",
+  "shown": 0.2572,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-05T17:30:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Genoa",
+   "away": "Monza",
+   "fav": "Genoa",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Genoa — Monza|Да|2027-01-05",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Genoa — Monza",
+  "market": "Да",
+  "shown": 0.5227,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-05T17:30:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Genoa",
+   "away": "Monza",
+   "fav": "Genoa",
+   "key": "btts"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Arsenal — Brentford|Победа Arsenal|2027-01-05",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Arsenal — Brentford",
+  "market": "Победа Arsenal",
+  "shown": 0.6323,
+  "ext": 0.6329,
+  "odds": 1.58,
+  "iso": "2027-01-05T19:30:00Z",
+  "open_odds": 1.58,
+  "close_odds": 1.58,
+  "match": {
+   "home": "Arsenal",
+   "away": "Brentford",
+   "fav": "Arsenal",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Arsenal — Brentford|Больше 1.5|2027-01-05",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Arsenal — Brentford",
+  "market": "Больше 1.5",
+  "shown": 0.6998,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-05T19:30:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Arsenal",
+   "away": "Brentford",
+   "fav": "Arsenal",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Arsenal — Brentford|Больше 2.5|2027-01-05",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Arsenal — Brentford",
+  "market": "Больше 2.5",
+  "shown": 0.5771,
+  "ext": 0.6061,
+  "odds": 1.65,
+  "iso": "2027-01-05T19:30:00Z",
+  "open_odds": 1.65,
+  "close_odds": 1.65,
+  "match": {
+   "home": "Arsenal",
+   "away": "Brentford",
+   "fav": "Arsenal",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Arsenal — Brentford|Больше 3.5|2027-01-05",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Arsenal — Brentford",
+  "market": "Больше 3.5",
+  "shown": 0.2293,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-05T19:30:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Arsenal",
+   "away": "Brentford",
+   "fav": "Arsenal",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Arsenal — Brentford|Да|2027-01-05",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Arsenal — Brentford",
+  "market": "Да",
+  "shown": 0.4151,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-05T19:30:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Arsenal",
+   "away": "Brentford",
+   "fav": "Arsenal",
+   "key": "btts"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Everton — Aston Villa|Победа Aston Villa|2027-01-05",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Everton — Aston Villa",
+  "market": "Победа Aston Villa",
+  "shown": 0.3898,
+  "ext": 0.3984,
+  "odds": 2.51,
+  "iso": "2027-01-05T19:30:00Z",
+  "open_odds": 2.51,
+  "close_odds": 2.51,
+  "match": {
+   "home": "Everton",
+   "away": "Aston Villa",
+   "fav": "Aston Villa",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Everton — Aston Villa|Больше 1.5|2027-01-05",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Everton — Aston Villa",
+  "market": "Больше 1.5",
+  "shown": 0.7759,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-05T19:30:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Everton",
+   "away": "Aston Villa",
+   "fav": "Aston Villa",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Everton — Aston Villa|Больше 2.5|2027-01-05",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Everton — Aston Villa",
+  "market": "Больше 2.5",
+  "shown": 0.5504,
+  "ext": 0.5525,
+  "odds": 1.81,
+  "iso": "2027-01-05T19:30:00Z",
+  "open_odds": 1.81,
+  "close_odds": 1.81,
+  "match": {
+   "home": "Everton",
+   "away": "Aston Villa",
+   "fav": "Aston Villa",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Everton — Aston Villa|Больше 3.5|2027-01-05",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Everton — Aston Villa",
+  "market": "Больше 3.5",
+  "shown": 0.3173,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-05T19:30:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Everton",
+   "away": "Aston Villa",
+   "fav": "Aston Villa",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Everton — Aston Villa|Да|2027-01-05",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Everton — Aston Villa",
+  "market": "Да",
+  "shown": 0.5558,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-05T19:30:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Everton",
+   "away": "Aston Villa",
+   "fav": "Aston Villa",
+   "key": "btts"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Brighton and Hove Albion — Bournemouth|Победа Brighton and Hove Albion|2027-01-05",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Brighton and Hove Albion — Bournemouth",
+  "market": "Победа Brighton and Hove Albion",
+  "shown": 0.569,
+  "ext": 0.5682,
+  "odds": 1.76,
+  "iso": "2027-01-05T19:30:00Z",
+  "open_odds": 1.76,
+  "close_odds": 1.76,
+  "match": {
+   "home": "Brighton and Hove Albion",
+   "away": "Bournemouth",
+   "fav": "Brighton and Hove Albion",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Brighton and Hove Albion — Bournemouth|Больше 1.5|2027-01-05",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Brighton and Hove Albion — Bournemouth",
+  "market": "Больше 1.5",
+  "shown": 0.8079,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-05T19:30:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Brighton and Hove Albion",
+   "away": "Bournemouth",
+   "fav": "Brighton and Hove Albion",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Brighton and Hove Albion — Bournemouth|Больше 2.5|2027-01-05",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Brighton and Hove Albion — Bournemouth",
+  "market": "Больше 2.5",
+  "shown": 0.591,
+  "ext": 0.5917,
+  "odds": 1.69,
+  "iso": "2027-01-05T19:30:00Z",
+  "open_odds": 1.69,
+  "close_odds": 1.69,
+  "match": {
+   "home": "Brighton and Hove Albion",
+   "away": "Bournemouth",
+   "fav": "Brighton and Hove Albion",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Brighton and Hove Albion — Bournemouth|Больше 3.5|2027-01-05",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Brighton and Hove Albion — Bournemouth",
+  "market": "Больше 3.5",
+  "shown": 0.3635,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-05T19:30:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Brighton and Hove Albion",
+   "away": "Bournemouth",
+   "fav": "Brighton and Hove Albion",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Brighton and Hove Albion — Bournemouth|Да|2027-01-05",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Brighton and Hove Albion — Bournemouth",
+  "market": "Да",
+  "shown": 0.5673,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-05T19:30:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Brighton and Hove Albion",
+   "away": "Bournemouth",
+   "fav": "Brighton and Hove Albion",
+   "key": "btts"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Nottingham Forest — Hull City|Победа Nottingham Forest|2027-01-05",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Nottingham Forest — Hull City",
+  "market": "Победа Nottingham Forest",
+  "shown": 0.6108,
+  "ext": 0.6098,
+  "odds": 1.64,
+  "iso": "2027-01-05T19:30:00Z",
+  "open_odds": 1.64,
+  "close_odds": 1.64,
+  "match": {
+   "home": "Nottingham Forest",
+   "away": "Hull City",
+   "fav": "Nottingham Forest",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Nottingham Forest — Hull City|Больше 1.5|2027-01-05",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Nottingham Forest — Hull City",
+  "market": "Больше 1.5",
+  "shown": 0.7286,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-05T19:30:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Nottingham Forest",
+   "away": "Hull City",
+   "fav": "Nottingham Forest",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Nottingham Forest — Hull City|Больше 2.5|2027-01-05",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Nottingham Forest — Hull City",
+  "market": "Больше 2.5",
+  "shown": 0.5087,
+  "ext": 0.5155,
+  "odds": 1.94,
+  "iso": "2027-01-05T19:30:00Z",
+  "open_odds": 1.94,
+  "close_odds": 1.94,
+  "match": {
+   "home": "Nottingham Forest",
+   "away": "Hull City",
+   "fav": "Nottingham Forest",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Nottingham Forest — Hull City|Больше 3.5|2027-01-05",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Nottingham Forest — Hull City",
+  "market": "Больше 3.5",
+  "shown": 0.2596,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-05T19:30:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Nottingham Forest",
+   "away": "Hull City",
+   "fav": "Nottingham Forest",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Nottingham Forest — Hull City|Да|2027-01-05",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Nottingham Forest — Hull City",
+  "market": "Да",
+  "shown": 0.4458,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-05T19:30:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Nottingham Forest",
+   "away": "Hull City",
+   "fav": "Nottingham Forest",
+   "key": "btts"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|AC Milan — Fiorentina|Победа AC Milan|2027-01-05",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "AC Milan — Fiorentina",
+  "market": "Победа AC Milan",
+  "shown": 0.5501,
+  "ext": 0.5464,
+  "odds": 1.83,
+  "iso": "2027-01-05T19:45:00Z",
+  "open_odds": 1.83,
+  "close_odds": 1.83,
+  "match": {
+   "home": "AC Milan",
+   "away": "Fiorentina",
+   "fav": "AC Milan",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|AC Milan — Fiorentina|Больше 1.5|2027-01-05",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "AC Milan — Fiorentina",
+  "market": "Больше 1.5",
+  "shown": 0.787,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-05T19:45:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "AC Milan",
+   "away": "Fiorentina",
+   "fav": "AC Milan",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|AC Milan — Fiorentina|Больше 2.5|2027-01-05",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "AC Milan — Fiorentina",
+  "market": "Больше 2.5",
+  "shown": 0.5507,
+  "ext": 0.5495,
+  "odds": 1.82,
+  "iso": "2027-01-05T19:45:00Z",
+  "open_odds": 1.82,
+  "close_odds": 1.82,
+  "match": {
+   "home": "AC Milan",
+   "away": "Fiorentina",
+   "fav": "AC Milan",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|AC Milan — Fiorentina|Больше 3.5|2027-01-05",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "AC Milan — Fiorentina",
+  "market": "Больше 3.5",
+  "shown": 0.3326,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-05T19:45:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "AC Milan",
+   "away": "Fiorentina",
+   "fav": "AC Milan",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|AC Milan — Fiorentina|Да|2027-01-05",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "AC Milan — Fiorentina",
+  "market": "Да",
+  "shown": 0.5275,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-05T19:45:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "AC Milan",
+   "away": "Fiorentina",
+   "fav": "AC Milan",
+   "key": "btts"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Sunderland — Liverpool|Победа Liverpool|2027-01-05",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Sunderland — Liverpool",
+  "market": "Победа Liverpool",
+  "shown": 0.5646,
+  "ext": 0.5747,
+  "odds": 1.74,
+  "iso": "2027-01-05T20:15:00Z",
+  "open_odds": 1.74,
+  "close_odds": 1.74,
+  "match": {
+   "home": "Sunderland",
+   "away": "Liverpool",
+   "fav": "Liverpool",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Sunderland — Liverpool|Больше 1.5|2027-01-05",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Sunderland — Liverpool",
+  "market": "Больше 1.5",
+  "shown": 0.7815,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-05T20:15:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Sunderland",
+   "away": "Liverpool",
+   "fav": "Liverpool",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Sunderland — Liverpool|Больше 2.5|2027-01-05",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Sunderland — Liverpool",
+  "market": "Больше 2.5",
+  "shown": 0.5647,
+  "ext": 0.5682,
+  "odds": 1.76,
+  "iso": "2027-01-05T20:15:00Z",
+  "open_odds": 1.76,
+  "close_odds": 1.76,
+  "match": {
+   "home": "Sunderland",
+   "away": "Liverpool",
+   "fav": "Liverpool",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Sunderland — Liverpool|Больше 3.5|2027-01-05",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Sunderland — Liverpool",
+  "market": "Больше 3.5",
+  "shown": 0.3249,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-05T20:15:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Sunderland",
+   "away": "Liverpool",
+   "fav": "Liverpool",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Sunderland — Liverpool|Да|2027-01-05",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Sunderland — Liverpool",
+  "market": "Да",
+  "shown": 0.5803,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-05T20:15:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Sunderland",
+   "away": "Liverpool",
+   "fav": "Liverpool",
+   "key": "btts"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Juventus — Torino|Победа Juventus|2027-01-06",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Juventus — Torino",
+  "market": "Победа Juventus",
+  "shown": 0.652,
+  "ext": 0.6494,
+  "odds": 1.54,
+  "iso": "2027-01-06T11:30:00Z",
+  "open_odds": 1.54,
+  "close_odds": 1.54,
+  "match": {
+   "home": "Juventus",
+   "away": "Torino",
+   "fav": "Juventus",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Juventus — Torino|Больше 1.5|2027-01-06",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Juventus — Torino",
+  "market": "Больше 1.5",
+  "shown": 0.7898,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-06T11:30:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Juventus",
+   "away": "Torino",
+   "fav": "Juventus",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Juventus — Torino|Больше 2.5|2027-01-06",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Juventus — Torino",
+  "market": "Больше 2.5",
+  "shown": 0.5346,
+  "ext": 0.5291,
+  "odds": 1.89,
+  "iso": "2027-01-06T11:30:00Z",
+  "open_odds": 1.89,
+  "close_odds": 1.89,
+  "match": {
+   "home": "Juventus",
+   "away": "Torino",
+   "fav": "Juventus",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Juventus — Torino|Больше 3.5|2027-01-06",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Juventus — Torino",
+  "market": "Больше 3.5",
+  "shown": 0.3366,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-06T11:30:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Juventus",
+   "away": "Torino",
+   "fav": "Juventus",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Juventus — Torino|Да|2027-01-06",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Juventus — Torino",
+  "market": "Да",
+  "shown": 0.4752,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-06T11:30:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Juventus",
+   "away": "Torino",
+   "fav": "Juventus",
+   "key": "btts"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Frosinone — Bologna|Победа Frosinone|2027-01-06",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Frosinone — Bologna",
+  "market": "Победа Frosinone",
+  "shown": 0.4057,
+  "ext": 0.4,
+  "odds": 2.5,
+  "iso": "2027-01-06T14:00:00Z",
+  "open_odds": 2.5,
+  "close_odds": 2.5,
+  "match": {
+   "home": "Frosinone",
+   "away": "Bologna",
+   "fav": "Frosinone",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Frosinone — Bologna|Больше 1.5|2027-01-06",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Frosinone — Bologna",
+  "market": "Больше 1.5",
+  "shown": 0.758,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-06T14:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Frosinone",
+   "away": "Bologna",
+   "fav": "Frosinone",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Frosinone — Bologna|Больше 2.5|2027-01-06",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Frosinone — Bologna",
+  "market": "Больше 2.5",
+  "shown": 0.5154,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-06T14:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Frosinone",
+   "away": "Bologna",
+   "fav": "Frosinone",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Frosinone — Bologna|Больше 3.5|2027-01-06",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Frosinone — Bologna",
+  "market": "Больше 3.5",
+  "shown": 0.4056,
+  "ext": 0.4292,
+  "odds": 2.33,
+  "iso": "2027-01-06T14:00:00Z",
+  "open_odds": 2.33,
+  "close_odds": 2.33,
+  "match": {
+   "home": "Frosinone",
+   "away": "Bologna",
+   "fav": "Frosinone",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Frosinone — Bologna|Да|2027-01-06",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Frosinone — Bologna",
+  "market": "Да",
+  "shown": 0.5384,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-06T14:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Frosinone",
+   "away": "Bologna",
+   "fav": "Frosinone",
+   "key": "btts"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Lecce — Parma|Победа Lecce|2027-01-06",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Lecce — Parma",
+  "market": "Победа Lecce",
+  "shown": 0.4806,
+  "ext": 0.4878,
+  "odds": 2.05,
+  "iso": "2027-01-06T14:00:00Z",
+  "open_odds": 2.05,
+  "close_odds": 2.05,
+  "match": {
+   "home": "Lecce",
+   "away": "Parma",
+   "fav": "Lecce",
+   "key": "1x2"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Lecce — Parma|Больше 1.5|2027-01-06",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Lecce — Parma",
+  "market": "Больше 1.5",
+  "shown": 0.6725,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-06T14:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Lecce",
+   "away": "Parma",
+   "fav": "Lecce",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Lecce — Parma|Больше 2.5|2027-01-06",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Lecce — Parma",
+  "market": "Больше 2.5",
+  "shown": 0.4587,
+  "ext": 0.4695,
+  "odds": 2.13,
+  "iso": "2027-01-06T14:00:00Z",
+  "open_odds": 2.13,
+  "close_odds": 2.13,
+  "match": {
+   "home": "Lecce",
+   "away": "Parma",
+   "fav": "Lecce",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Lecce — Parma|Больше 3.5|2027-01-06",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Lecce — Parma",
+  "market": "Больше 3.5",
+  "shown": 0.2036,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-06T14:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Lecce",
+   "away": "Parma",
+   "fav": "Lecce",
+   "key": "ou"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "football|Lecce — Parma|Да|2027-01-06",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "football",
+  "ev": "Lecce — Parma",
+  "market": "Да",
+  "shown": 0.47,
+  "ext": null,
+  "odds": null,
+  "iso": "2027-01-06T14:00:00Z",
+  "open_odds": null,
+  "close_odds": null,
+  "match": {
+   "home": "Lecce",
+   "away": "Parma",
+   "fav": "Lecce",
+   "key": "btts"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "mma|Daniel Rodriguez — Roberto Soldic|Победа: Roberto Soldic|2027-01-16",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "mma",
+  "ev": "Daniel Rodriguez — Roberto Soldic",
+  "market": "Победа: Roberto Soldic",
+  "shown": 0.7819,
+  "ext": 0.7819,
+  "odds": 1.23,
+  "iso": "2027-01-16T22:00:00Z",
+  "open_odds": 1.23,
+  "close_odds": 1.23,
+  "match": {
+   "a": "Daniel Rodriguez",
+   "b": "Roberto Soldic",
+   "fav": "Roberto Soldic",
+   "key": "ml"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "mma|Carlos Prates — Michael Morales|Победа: Carlos Prates|2027-01-31",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "mma",
+  "ev": "Carlos Prates — Michael Morales",
+  "market": "Победа: Carlos Prates",
+  "shown": 0.5603,
+  "ext": 0.591,
+  "odds": 1.64,
+  "iso": "2027-01-31T04:30:00Z",
+  "open_odds": 1.64,
+  "close_odds": 1.64,
+  "match": {
+   "a": "Carlos Prates",
+   "b": "Michael Morales",
+   "fav": "Carlos Prates",
+   "key": "ml"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "mma|Joshua Van — Manel Kape|Победа: Joshua Van|2027-01-31",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "mma",
+  "ev": "Joshua Van — Manel Kape",
+  "market": "Победа: Joshua Van",
+  "shown": 0.5631,
+  "ext": 0.555,
+  "odds": 1.74,
+  "iso": "2027-01-31T05:00:00Z",
+  "open_odds": 1.74,
+  "close_odds": 1.74,
+  "match": {
+   "a": "Joshua Van",
+   "b": "Manel Kape",
+   "fav": "Joshua Van",
+   "key": "ml"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "mma|Bogdan Guskov — Robert Whittaker|Победа: Robert Whittaker|2027-02-06",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "mma",
+  "ev": "Bogdan Guskov — Robert Whittaker",
+  "market": "Победа: Robert Whittaker",
+  "shown": 0.5861,
+  "ext": 0.5623,
+  "odds": 1.72,
+  "iso": "2027-02-06T20:00:00Z",
+  "open_odds": 1.72,
+  "close_odds": 1.72,
+  "match": {
+   "a": "Bogdan Guskov",
+   "b": "Robert Whittaker",
+   "fav": "Robert Whittaker",
+   "key": "ml"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "mma|Benoit Saint-Denis — Quillan Salkilld|Победа: Quillan Salkilld|2027-02-06",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "mma",
+  "ev": "Benoit Saint-Denis — Quillan Salkilld",
+  "market": "Победа: Quillan Salkilld",
+  "shown": 0.6629,
+  "ext": 0.7252,
+  "odds": 1.33,
+  "iso": "2027-02-06T22:00:00Z",
+  "open_odds": 1.33,
+  "close_odds": 1.33,
+  "match": {
+   "a": "Benoit Saint-Denis",
+   "b": "Quillan Salkilld",
+   "fav": "Quillan Salkilld",
+   "key": "ml"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "mma|Jorge Masvidal — Mike Perry|Победа: Mike Perry|2027-02-21",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "mma",
+  "ev": "Jorge Masvidal — Mike Perry",
+  "market": "Победа: Mike Perry",
+  "shown": 0.5542,
+  "ext": 0.6093,
+  "odds": 1.59,
+  "iso": "2027-02-21T04:30:00Z",
+  "open_odds": 1.59,
+  "close_odds": 1.59,
+  "match": {
+   "a": "Jorge Masvidal",
+   "b": "Mike Perry",
+   "fav": "Mike Perry",
+   "key": "ml"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "mma|Nassourdine Imavov — Sean Strickland|Победа: Sean Strickland|2027-02-21",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "mma",
+  "ev": "Nassourdine Imavov — Sean Strickland",
+  "market": "Победа: Sean Strickland",
+  "shown": 0.5196,
+  "ext": 0.5117,
+  "odds": 1.88,
+  "iso": "2027-02-21T05:00:00Z",
+  "open_odds": 1.88,
+  "close_odds": 1.88,
+  "match": {
+   "a": "Nassourdine Imavov",
+   "b": "Sean Strickland",
+   "fav": "Sean Strickland",
+   "key": "ml"
+  },
+  "status": "pending",
+  "won": null,
+  "actual": null
+ },
+ {
+  "id": "mma|Francis Ngannou — Jon Jones|Победа: Jon Jones|2028-01-01",
+  "built": "2027-01-01T16:21:38.820511+00:00",
+  "sport": "mma",
+  "ev": "Francis Ngannou — Jon Jones",
+  "market": "Победа: Jon Jones",
+  "shown": 0.5466,
+  "ext": 0.5,
+  "odds": 1.93,
+  "iso": "2028-01-01T00:00:00Z",
+  "open_odds": 1.93,
+  "close_odds": 1.93,
+  "match": {
+   "a": "Francis Ngannou",
+   "b": "Jon Jones",
+   "fav": "Jon Jones",
+   "key": "ml"
   },
   "status": "pending",
   "won": null,
